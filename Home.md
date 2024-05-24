@@ -21,8 +21,8 @@ In diesem Wiki soll Schritt für Schritt erklärt werden, wie alle zum persönli
 ### Benötigte Software:
 * Linux oder Windows (Mac kann mangels Mac nicht getestet werden)  
 * Arduino IDE 1.6.6 oder neuer 
-* AVR Boards 1.6.9 oder neuer 
 * attiny Boards 1.0.2 von David A. Mellis  
+* TinyWireM Library von Adafruit (über die IDE installierbar)
 * Serial Terminal Software, z.B. Tera Term (Windows) oder CuteCom (Linux)
 * Optional: Cura (oder anderen Slicer) zum Drucken des Gehäuses
 
