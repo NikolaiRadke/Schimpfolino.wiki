@@ -24,6 +24,16 @@ In diesem Wiki soll Schritt für Schritt erklärt werden, wie alle zum persönli
 * AVR Boards 1.6.9 oder neuer 
 * attiny Boards 1.0.2 von David A. Mellis  
 * Serial Terminal Software, z.B. Tera Term (Windows) oder CuteCom (Linux)
+* Optional: Cura (oder anderen Slicer) zum Drucken des Gehäuses
+
+### Benötigtes Werkzeug:
+* Lötkolben
+* Lötzinn
+* Optional: Kreuzpinzette zum Halten der Bauteile
+* Optional: Multimeter zum Testen und zur Fehlersuche. Ist nicht unbedingt notwendig, aber immer fürchterlich praktisch.
+* Optional: Feile zum Anpassen des Gehäusedeckels
+
+Und hier gehts [los](Was-kann-Schimpfolino).  
 
 ## Inhalt
   
