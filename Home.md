@@ -8,7 +8,7 @@ Mehr Neues? [Hier.](https://github.com/NikolaiRadke/Schimpfolino/wiki/Neues-im-W
   
 Wieder eine sachliche Debatte verloren, weil du kein Schimpfwort parat hast? Oder blamiert, weil *Du Doofmann* einfach nicht zünden wollte? Ja, das ist schlimm, vor allem, wenn der Konter umso mehr sitzt. Zeit, den Spieß umzudrehen! Werde unbesiegbar und habe immer eine Beleidung parat!  
 
-Schimpfolino besteht aus einem Display und einem Knopf und ist sofort einsatzbereit. Kein Schnicknack. Handlich, klein, batteriesparend und sehr leicht zu bauen. Und Kindgerecht sind seine Beleidigungen auch.  
+Schimpfolino besteht aus einem Display und einem Knopf und ist sofort einsatzbereit. Kein Schnicknack. Handlich, klein, batteriesparend und sehr leicht zu bauen. Und kindgerecht sind seine Beleidigungen auch, obwohl er so ein Halunke ist!  
 
 ![Schimpfolino](https://www.nikolairadke.de/schimpfolino/schimpfolino_case.png)
 
