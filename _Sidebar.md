@@ -1,1 +1,8 @@
 ![NOKO](http://www.nikolairadke.de/Nokolino/nokolino_sidebar.png)
+
+
+**Navigation**
+
+[Home](Home)  
+[Was kann Schimpfolino?](Was-kann-Schimpfolino)  
+[Benötige Bauteile](Bauteile)  
