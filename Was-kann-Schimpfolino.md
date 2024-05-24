@@ -1,10 +1,10 @@
 # Wer oder was ist überhaupt Schimpfolino?
 
-Ein Schimpfwortgenerator in einer beliebigen Hülle. Ein ATtiny, der auf Knopfdruck zufallsbasiert Wörter aus dem EEPROM liest, diese zusammensetzt und auf dem Display ausgibt, um anschließend nach zehn Sekunden in den Tiefschlaf zu gehen.Das ist aber profan. Also: Schimpfolino ist also ein dauerschimpfendes Monster in einer [Nokolino](https://github.com/NikolaiRadke/Nokolino)-Hülle zum selber bauen.  
+Ein Schimpfwortgenerator in einer beliebigen Hülle. Ein ATtiny, der auf Knopfdruck zufallsbasiert Wörter aus dem EEPROM liest, diese zusammensetzt und auf dem Display ausgibt, um anschließend nach zehn Sekunden in den Tiefschlaf zu gehen.Das ist aber profan. Also: Schimpfolino ist also ein dauerschimpfendes Monster in einer [Nokolino](https://github.com/NikolaiRadke/Nokolino)-Hülle zum selber bauen.    
   
 ### Was ist daran so besonders?
   
-Berechtigte Frage. Display, ATtiny, EEPROM und ein Knopf - das ist in der Tat nichts besonderes. Aaaaaber: Die Idee macht es. Ein witziges, bei zig Probanden getestetes und als toll befundenes Gerät, das leicht zu bauen ist. Der wahre Schatz aber liegt im EEPROM: 8kb seltsame Wörter, das sind 800 Worte a zehn Zeichen, die allesamt witzig und dennoch jugendfrei und somit stilvoll sind. 
+Berechtigte Frage. Display, ATtiny, EEPROM und ein Knopf - das ist in der Tat nichts besonderes. Aaaaaber: Die Idee macht es. Ein witziges, bei zig Probanden getestetes und als toll befundenes Gerät, das leicht zu bauen ist. Der wahre Schatz aber liegt im EEPROM: 8kb seltsame Wörter, das sind 800 Worte a zehn Zeichen, die allesamt witzig und dennoch jugendfrei und somit stilvoll sind. Wenige Bauteile, viele Wörter. Das konzentrierte Böse.
 
 ### Kann ich eigene Worte hinzufügen oder ganz neue verwenden?
 
