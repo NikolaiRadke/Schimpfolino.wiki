@@ -8,5 +8,13 @@ Berechtigte Frage. Display, ATtiny, EEPROM und ein Knopf - das ist in der Tat ni
 
 ### Kann ich eigene Worte hinzufügen oder ganz neue verwenden?
 
-Ja, das geht und wird im Kapitel [EEPROM](https://github.com/NikolaiRadke/Schimpfolino/wiki/EEPROM) beschrieben. Vorweg: Momentant passt alles in einen 64kBit-Chip (8kb). Unterstützt werden bis zu 512kBit (64kb). Soviel passt in einen C64 und entspricht einer Kapazität von 65536 (-1 für andere Daten) = 65535 Wörtern. Da ist Kreativität gefragt.
+Ja, das geht und wird im Kapitel [EEPROM](https://github.com/NikolaiRadke/Schimpfolino/wiki/EEPROM) beschrieben. Vorweg: Momentant passt alles in einen 64kBit-Chip (8kb). Unterstützt werden bis zu 512kBit (64kb). Soviel passt in einen C64 und entspricht einer Kapazität von 6553 Wörtern. Da ist Kreativität gefragt...
 
+### Und die Batterie?
+  
+Im Schimpfolino verrichtet eine CR2032-Batterie (ca. 300mAh) den Dienst. Im Standby braucht Schimpfolino ca. 9uA. Da hält die Batterie alleine schon ca. 4 Jahre. Im Betrieb braucht er 5mA, er kann also 2,5 Tage pausenlos schimpfen.
+
+
+## Weiter geht's
+  
+Genau. Weiter geht es mit der Beschreibung des [Bauteile](Bauteile).
