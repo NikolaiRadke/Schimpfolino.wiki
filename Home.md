@@ -41,5 +41,4 @@ Und hier gehts [los](Was-kann-Schimpfolino).
   
 [Home](Home)  
 [Was kann Schimpfolino?](Was-kann-Schimpfolino)  
-[Anleitung](Anleitung)  
 [Benötige Bauteile](Bauteile)  
