@@ -32,6 +32,7 @@ In diesem Wiki soll Schritt für Schritt erklärt werden, wie alle zum persönli
 * Optional: Kreuzpinzette zum Halten der Bauteile
 * Optional: Multimeter zum Testen und zur Fehlersuche. Ist nicht unbedingt notwendig, aber immer fürchterlich praktisch.
 * Optional: Feile zum Anpassen des Gehäusedeckels
+* Optional: Heißklebepistole zum fixieren der Platine im Gehäuse
 
 Und hier gehts [los](Was-kann-Schimpfolino).  
 
