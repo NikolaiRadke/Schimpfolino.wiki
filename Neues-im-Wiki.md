@@ -4,4 +4,5 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2024  
   
+* **24.05.2024** Die Github-Seiten sind fertig. Nun ist das Wiki dran.  
 * **17.05.2024** Das Wiki wurde eröffnet und wird nun befüllt.  
