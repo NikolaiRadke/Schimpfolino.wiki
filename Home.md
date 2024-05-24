@@ -29,6 +29,7 @@ In diesem Wiki soll Schritt für Schritt erklärt werden, wie alle zum persönli
 ### Benötigtes Werkzeug:
 * Lötkolben
 * Lötzinn
+* Seitenschneider zum Kürzen der Batteriehalterpins
 * Optional: Kreuzpinzette zum Halten der Bauteile
 * Optional: Multimeter zum Testen und zur Fehlersuche. Ist nicht unbedingt notwendig, aber immer fürchterlich praktisch.
 * Optional: Feile zum Anpassen des Gehäusedeckels
