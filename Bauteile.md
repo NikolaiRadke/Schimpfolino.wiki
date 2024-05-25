@@ -11,6 +11,20 @@ Die Grundlage das Schimpfolinos. Auf der **Vorderseite** werden das Display und 
 
 ### ATtiny, EEPROM, Sockel
 ![Chips](https://www.nikolairadke.de/schimpfolino/chips.jpg)  
+
+**ATtiny45/85**  
+Ein Microcontroller aus dem Hause ATMEL, eng verwandt mit den **Arduinos**: Ebenso einfach zu programmieren, robust, stromsparend und sehr SEHR klein - ideal für ein kleines Monster oder andere kleinere Projekte. Schimpfolino braucht den **ATtiny85** (8kb Flash, 512 Bytes RAM, 512 Bytes EEPROM), oder den kleineren Bruder, der **ATtiny45** (4kb Flash, 256 Bytes RAM, 256 Bytes EEPROM). Der preisliche Unterschied liegt wenigen Cent. Wird auf ein EEPROM verzichtet (und somit auf viele Pöbelleien), wird ein ATtiny85 benötigt, da der Flashspeicher einen 4kB großen Wortschatz aufnehmen kann.  
   
+Wer sich dafür interessiert oder ein paar Änderungen vornehmen möchte, kann dies gerne (auf eigene Gefahr!) tun. Die Kompilierung der Schimpfolino-Software und das Flashen wird ausführlich auch für Programmierunkundige im späteren Kapitel [ATtiny programmieren](Attiny_programmieren) beschrieben. 
+  
+**24LC64**
+Das Gehirn des Schimpfolinos. Ein **EEPROM**-Speicherchip, der über den **I2C-Bus** an an ATtiny angebunden wird. Das ist technisch zwar interessant, aber in erster Linie praktisch, da nur zwei Pins benötigt werden. Ein EEPROM kann wiederbeschrieben werden und behält auch ohne Strom den Speicher. Diese Chips werden auch z.B. in USB-Sticks verwendet.  
+
+Der 24LC64 besitzt **64 Kilobit** = 8 Kilobyte Speicher, das sind 8193 Byte. Schimpfolino benötigt 8000 Bytes für die Schimpfwörter plus 10 weitere Bytes, um Adressen zu speichern. Alles passt also hervorragend hinein. Wer mehr Wörter möchte (und alle 10 Millionen Kombinationen durchgeklickt hat), benötigt einen größeren Speicher, also einen 24LC128, 24LC256 oder gar einen 24LC512, was 32KByte Speicher entspricht. Es sind auch noch größere EEPROMs erhältlich, allerdings werden diese nicht von Schimpfolino unterstützt, da sie eine andere Adressierung benötigen. Zudem müssen den geneigten ErbauerInnen auch soviele Wörter einfallen.
+
+**Sockel**
+Handelsübliche **DIP-8** Sockel mit, ja richtig geraten, acht Pins. Warum? Wenn die Software geändert werden oder die Schimpfwörter getauscht oder ergänzt werden sollen, geht das aufgelötet nur sehr sehr schlecht. Ca. 4 Cent pro Stück eröffnen ungeahnte Möglichkeiten.  
+
+ 
 
 
