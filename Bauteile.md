@@ -32,4 +32,4 @@ Das **SD1306** Display ist 0,96 Zoll groß und leuchtet, dankt *OLED**-Technik i
 Auch dieses Bauteil wird, wie das EEPROM, über den **I2C-Bus** mit dem ATtiny verbunden, und zwar an den selben beiden Pins. Sie sind auch hierzulande preisgünstig zu bekommen.  
  
 ### Taster  
-
+![Taster](https://www.nikolairadke.de/schimpfolino/taster.jpg)  
