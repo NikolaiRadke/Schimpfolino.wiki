@@ -25,6 +25,6 @@ Der 24LC64 besitzt **64 Kilobit** = 8 Kilobyte Speicher, das sind 8192 Byte. Sch
 **Sockel**
 Handelsübliche **DIP-8** Sockel mit, ja richtig geraten, acht Pins. Warum? Wenn die Software geändert werden oder die Schimpfwörter getauscht oder ergänzt werden sollen, geht das aufgelötet nur sehr sehr schlecht. Ca. 4 Cent pro Stück eröffnen ungeahnte Möglichkeiten.  
 
- 
-
+### Display
+![Display](https://www.nikolairadke.de/schimpfolino/display.jpg)  
 
