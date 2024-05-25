@@ -34,4 +34,6 @@ Auch dieses Bauteil wird, wie das EEPROM, über den **I2C-Bus** mit dem ATtiny v
 ### Taster  
 ![Taster](https://www.nikolairadke.de/schimpfolino/taster.jpg)  
   
-Zur Bedienung braucht Schimpfolino einen **6x6mm Kurzhubtaster**. Sollte er in einem Gehäuse stecken, wie z.B. in die Variante in diesem Wiki mit Nokolino-Gehäuse, so sollte der Taster lang genug sein, um auch aus dem Gehäue gucken zu können. Dafür braucht es eine Höhe von *9,5mm*. Ohne Gehäuse reicht auch ein flacher Taster.  
+Zur Bedienung braucht Schimpfolino einen **6x6mm Kurzhubtaster**. Sollte er in einem Gehäuse stecken, wie z.B. in die Variante in diesem Wiki mit Nokolino-Gehäuse, so sollte der Taster lang genug sein, um auch aus dem Gehäue gucken zu können. Dafür braucht es eine Höhe von **9,5mm**. Ohne Gehäuse reicht auch ein flacher Taster.  
+
+### Batterie und Fach
