@@ -50,3 +50,5 @@ Und hier gehts [los](Was-kann-Schimpfolino).
 [Benötige Bauteile](Bauteile)  
 [ATtiny](ATtiny)  
 [EEPROM](EEPROM)  
+[Bauanleitung](Bauanleitung)  
+  
