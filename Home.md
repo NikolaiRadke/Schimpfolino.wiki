@@ -42,3 +42,4 @@ Und hier gehts [los](Was-kann-Schimpfolino).
 [Home](Home)  
 [Was kann Schimpfolino?](Was-kann-Schimpfolino)  
 [Benötige Bauteile](Bauteile)  
+[ATtiny](ATtiny)  
