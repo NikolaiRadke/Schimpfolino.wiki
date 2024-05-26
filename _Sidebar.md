@@ -6,3 +6,4 @@
 [Home](Home)  
 [Was kann Schimpfolino?](Was-kann-Schimpfolino)  
 [Benötige Bauteile](Bauteile)  
+[ATtiny](ATtiny)  
