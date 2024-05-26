@@ -1,3 +1,3 @@
 # Bauanleitung
   
-Boah, spät morgen.
+Boah, spät. Morgen.
