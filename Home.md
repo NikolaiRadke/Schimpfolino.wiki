@@ -35,6 +35,13 @@ In diesem Wiki soll Schritt für Schritt erklärt werden, wie alle zum persönli
 * Optional: Feile zum Anpassen des Gehäusedeckels
 * Optional: Heißklebepistole zum fixieren der Platine im Gehäuse
 
+### Zum Bespielen der Chips:
+* Ein Arduino Uno/Nano/Wasauchimmer
+* Dazu passendes USB-Kabel
+* Ein Steckbrett (Breadboard)
+* Dupond-Stecker
+* Ein 10uA Elko
+
 Und hier gehts [los](Was-kann-Schimpfolino).  
 
 ## Inhalt
