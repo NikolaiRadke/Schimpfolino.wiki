@@ -7,5 +7,5 @@
 [Was kann Schimpfolino?](Was-kann-Schimpfolino)  
 [Benötige Bauteile](Bauteile)  
 [ATtiny](ATtiny)  
-[EEPROM](EEPROM)
+[EEPROM](EEPROM)  
 [Bauanleitung](Bauanleitung)
