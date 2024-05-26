@@ -45,4 +45,4 @@ Das Batteriefach ist ein preisgünstiges Standardbauteil mit **20mm* Pinabstand.
 Ein Foto spare ich mir - weißes Pad auf weißen Grund. Ein doppelseitiges Klebepad, z.B. von einer bekannten Firma mit drei M im Namen. Braucht eine Stärke von **3mm**, die Maße können mit einer Schere auf ca. **25mm x 15mm** gestutzt werden. Natürlich geht auch Montageband o.ä., es kann aber auch etwas anderes sein, da es zur Abstützung des Displays zur Platine und zum isolieren der Lötpins des Batteriefaches, das sonst die Displayrückseite berührt, dient.  
 
 ## Auf geht's in die Monsterwerkstatt!
-Zunächst sollen ATtiny und das EEPROM beschrieben werden. Beginnen wir mit dem ATTiny [hier](ATtiny).
+Zunächst sollen ATtiny und das EEPROM beschrieben werden. Beginnen wir mit dem ATtiny [hier](ATtiny).
