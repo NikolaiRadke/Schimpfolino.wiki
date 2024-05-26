@@ -8,3 +8,4 @@
 [Benötige Bauteile](Bauteile)  
 [ATtiny](ATtiny)  
 [EEPROM](EEPROM)
+[Bauanleitung](Bauanleitung)
