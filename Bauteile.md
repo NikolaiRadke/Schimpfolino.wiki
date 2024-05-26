@@ -37,4 +37,7 @@ Auch dieses Bauteil wird, wie das EEPROM, über den **I2C-Bus** mit dem ATtiny v
 Zur Bedienung braucht Schimpfolino einen **6x6mm Kurzhubtaster**. Sollte er in einem Gehäuse stecken, wie z.B. in die Variante in diesem Wiki mit Nokolino-Gehäuse, so sollte der Taster lang genug sein, um auch aus dem Gehäue gucken zu können. Dafür braucht es eine Höhe von **9,5mm**. Ohne Gehäuse reicht auch ein flacher Taster.  
 
 ### Batterie und Fach
-![Batterie](https://www.nikolairadke.de/schimpfolino/batterie.jpg)
+![Batterie](https://www.nikolairadke.de/schimpfolino/batterie.jpg)  
+  
+Das Batteriefach ist ein preisgünstiges Standardbauteil mit **20mm* Pinabstand. Darauf achten, dass es sich leicht befüllen lässt, sollte Schimpfolino eine harte Haut bekommen. Die passende Batterie ist eine **CR2032**, sie es wirklich überall zu kaufen gibt und lange hält.  
+
