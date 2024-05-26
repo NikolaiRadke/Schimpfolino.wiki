@@ -49,3 +49,4 @@ Und hier gehts [los](Was-kann-Schimpfolino).
 [Was kann Schimpfolino?](Was-kann-Schimpfolino)  
 [Benötige Bauteile](Bauteile)  
 [ATtiny](ATtiny)  
+[EEPROM](EEPROM)  
