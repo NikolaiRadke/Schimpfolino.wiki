@@ -15,3 +15,13 @@ Die **Sockel** sind leicht mithilfe einer **Kreuzpinzette** anzulöten. Die **So
 Zunächst müssen die **Pins vom Batteriefach** mit einem Seitenschneider gekürzt werden. Nicht zu knapp, sonst fällt es ab. (Ui, das reimt sich). Dann wird das **Klebepad** auf die Rückseite des **Displays** geklebt:
 
 ![Display mit Pad](https://www.nikolairadke.de/schimpfolino/display_pad.jpg)  
+
+Das Display wird nun auf die Platine geklebt und die Pins oben in die vorgesehenen Lötstellen geführt. Dabei bedeckt das Pad die vorher gekürzten Pins des Batteriefachs und gleicht dabei den Höhenunterschied zu den Pinsockeln aus. Fürchterlich praktisch.  
+
+Jetzt wird nun der **Taster** eingelötet.
+
+### Zum Abschluss
+
+Jetzt werden die Chips in die Sockel mit **Markierung** nach **unten** gesetzt. **Links** der **ATTiny**, **rechts** das **EEPROM**. Dann **Batterie** einsetzten, umdrehen und... sich zur Begrüßung **Beleidigen** lassen.  
+
+**Fertig.**  
