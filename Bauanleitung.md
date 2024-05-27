@@ -20,7 +20,7 @@ Jetzt wird nun der **Taster** eingelötet.
 
 ### Zum Abschluss
 
-Jetzt werden die Chips in die Sockel mit **Markierung** nach **unten** gesetzt. **Links** der **ATTiny**, **rechts** das **EEPROM**. Dann **Batterie** einsetzten, umdrehen und... sich zur Begrüßung **Beleidigen** lassen.  
+Jetzt werden die Chips in die Sockel mit **Markierung** nach **unten** gesetzt. **Links** der **ATTiny**, **rechts** das **EEPROM**. Dann **Batterie** einsetzten, umdrehen und... sich zur Begrüßung **beleidigen** lassen.  
 
 ![Oben](https://www.nikolairadke.de/schimpfolino/schimpfolino_nackt.png) ![Hinten](https://www.nikolairadke.de/schimpfolino/schimpfolino_hinten.png)  
 
