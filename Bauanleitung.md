@@ -1,8 +1,6 @@
 # Bauanleitung
   
-Es darf gelötet werden. Nun werden die einzelnen Bauteile auf und unter die Platine gelötet: Zunächst **unten** die beiden **Sockel**, dann das Batteriefach. **Oben** werden das **Display** und der **Taster** angebaut. Und so soll es dann aussehen:
-
-![Oben](https://www.nikolairadke.de/schimpfolino/schimpfolino_nackt.png) ![Hinten](https://www.nikolairadke.de/schimpfolino/schimpfolino_hinten.png)  
+Es darf gelötet werden. Nun werden die einzelnen Bauteile auf und unter die Platine gelötet: Zunächst **unten** die beiden **Sockel**, dann das Batteriefach. **Oben** werden das **Display** und der **Taster** angebaut.
   
 ### Rückseite
 
@@ -23,6 +21,8 @@ Jetzt wird nun der **Taster** eingelötet.
 ### Zum Abschluss
 
 Jetzt werden die Chips in die Sockel mit **Markierung** nach **unten** gesetzt. **Links** der **ATTiny**, **rechts** das **EEPROM**. Dann **Batterie** einsetzten, umdrehen und... sich zur Begrüßung **Beleidigen** lassen.  
+
+![Oben](https://www.nikolairadke.de/schimpfolino/schimpfolino_nackt.png) ![Hinten](https://www.nikolairadke.de/schimpfolino/schimpfolino_hinten.png)  
 
 **Fertig.**  
 
