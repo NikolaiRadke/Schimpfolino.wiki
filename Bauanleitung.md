@@ -25,3 +25,7 @@ Jetzt wird nun der **Taster** eingelötet.
 Jetzt werden die Chips in die Sockel mit **Markierung** nach **unten** gesetzt. **Links** der **ATTiny**, **rechts** das **EEPROM**. Dann **Batterie** einsetzten, umdrehen und... sich zur Begrüßung **Beleidigen** lassen.  
 
 **Fertig.**  
+
+## Weiter?
+
+Schimpfolino ist nun einsatzbereit. Momentan ist er klein, handlich, böse und somit alltagstauglich. Wenn es noch eine Hülle sein sollte, um ihn noch gemeiner zu machen, So soll es [weitergehen](Gehause).
