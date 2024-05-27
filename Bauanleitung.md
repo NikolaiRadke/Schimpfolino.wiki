@@ -14,4 +14,4 @@ Die **Sockel** sind leicht mithilfe einer **Kreuzpinzette** anzulöten. Die **So
 
 Zunächst müssen die **Pins vom Batteriefach** mit einem Seitenschneider gekürzt werden. Nicht zu knapp, sonst fällt es ab. (Ui, das reimt sich). Dann wird das **Klebepad** auf die Rückseite des **Displays** geklebt:
 
-![Display mit Pad]https://www.nikolairadke.de/schimpfolino/display_pad.jpg)  
+![Display mit Pad](https://www.nikolairadke.de/schimpfolino/display_pad.jpg)  
