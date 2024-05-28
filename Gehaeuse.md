@@ -26,3 +26,7 @@ Um Herz und Hirn der 10 Millionen Beschimpfungen einzubauen, braucht es nur eine
 6. Deckel ruff, fertig ist die Laube.  
 
 ![Schimpfolino Innen](https://www.nikolairadke.de/schimpfolino/gehaeuse_pfusch.jpg) ![Fertig!](https://www.nikolairadke.de/schimpfolino/fertig.jpg)  
+
+## Fertig!
+  
+Da ist er, der *lästige Schmalznascher*! Ich hoffe, das bauen hat Spaß gemacht und das Ergebnis gefällt. Wer seine Erfahrungen beim Bau teilen möchte, kann das sehr gerne tun. Mehr dazu im folgenden Kapitel [Mitmachen!](https://github.com/NikolaiRadke/Schimpfolino/wiki/Mitmachen)
