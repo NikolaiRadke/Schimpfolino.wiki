@@ -13,10 +13,13 @@ Schimpfolino besteht aus einem Display und einem Knopf und ist sofort einsatzber
 ![Schimpfolino](https://www.nikolairadke.de/schimpfolino/schimpfolino_case.png) ![Nackt](https://www.nikolairadke.de/schimpfolino/schimpfolino_nackt.png)
 
 ### Voraussetzungen  
-Schimpfolino ist in **ein paar Minuten** zusammengelötet. Wer Erfahrung mit ATtinys und anderen Mikrocontrollern hat, sollte auch sowohl den ATtiny als auch das EEPROM in ein paar Minuten beschreiben können. Teuer ist das alles nicht: Ohne Platine fallen Materialkosten von ca. **8€** an. Wie man an die Platinen kommt, wird im Wiki erklärt. Wer es nicht abwarten kann, schaut [hier](https://github.com/NikolaiRadke/Schimpfolino/wiki/Bauteile). Bei weiteren Fragen zu den Platinen können geneigte MonsterbauerInnen mich gerne kontaktieren.  
+Schimpfolino ist in **ein paar Minuten** zusammengelötet. Wer Erfahrung mit ATtinys und anderen Mikrocontrollern hat, sollte sowohl den ATtiny als auch das EEPROM in ein paar Minuten beschreiben können. Teuer ist das alles nicht: Ohne Platine fallen Materialkosten von ca. **8€** an. Wie man an die Platinen kommt, wird im Wiki erklärt. Wer es nicht abwarten kann, schaut [hier](Bauteile)
+
+(https://github.com/NikolaiRadke/Schimpfolino/wiki/Bauteile). Bei weiteren Fragen zu den Platinen können geneigte MonsterbauerInnen mich gerne kontaktieren.  
   
 ### Über dieses Wiki
-In diesem Wiki soll Schritt für Schritt erklärt werden, wie alle zum persönlichen Schimpfolino gelangen können. Struktur und auch Texte ähneln dem Nokolino-Wiki, zur Wiedererkennung, aus Bewährtheitsgründen und natürlich aus Tippfaulheit. Ahem. Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusammenzusetzen und den ATtiny und das EEPROM zu programmieren. Das sollte, sofern alles vorhanden ist, etwa eine halbe Stunde in Anspruch nehmen. So kann Schimpfoline erst einmal ausführlich getestet und in seiner schier unendlichen Schlagfertigkeit bewundert werden.  
+
+In diesem Wiki soll Schritt für Schritt erklärt werden, wie alle zum persönlichen Schimpfolino gelangen können. Struktur und auch Texte ähneln dem Nokolino-Wiki, zur Wiedererkennung, aus Bewährtheitsgründen und natürlich aus Tippfaulheit. Ahem. Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusammenzusetzen und den ATtiny und das EEPROM zu programmieren. Das sollte, sofern alles vorhanden ist, etwa eine halbe Stunde in Anspruch nehmen. So kann Schimpfolino erst einmal ausführlich getestet und in seiner schier unendlichen Schlagfertigkeit bewundert werden.  
 
 ### Benötigte Software:
 * Linux oder Windows (Mac kann mangels Mac nicht getestet werden)  
