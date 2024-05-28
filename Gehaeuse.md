@@ -25,4 +25,4 @@ Um Herz und Hirn der 10 Millionen Beschimpfungen einzubauen, braucht es nur eine
 5. Batterie einsetzen, testen.  
 6. Deckel ruff, fertig ist die Laube.  
 
-![Schimpfolino Innen](https://www.nikolairadke.de/schimpfolino/gehaeuse_pfusch.jpg)  
+![Schimpfolino Innen](https://www.nikolairadke.de/schimpfolino/gehaeuse_pfusch.jpg) ![Fertig!](https://www.nikolairadke.de/schimpfolino/fertig.jpg)  
