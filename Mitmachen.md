@@ -10,6 +10,6 @@ Was ich nicht brauche, sind einzelne Wortvorschläge: *Hast Du schon Pilleman*? 
 
 Feedback ist immer erwünscht: [kontakt@nikolairadke.de](mailto:kontakt@nikolairadke.de).  
 
-## ...und zum Schluss
+## Und zum Schluss...   
 ...geht hier zu den [Danksagungen](Danke). 
 
