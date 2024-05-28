@@ -24,3 +24,5 @@ Um Herz und Hirn der 10 Millionen Beschimpfungen einzubauen, braucht es nur eine
 4. Die Ränder verkleben, so dass das Innenleben gut fest sitzt. Zumindest in meinem Falle gilt das Pfuschergesetz *mehr ist mehr*. Darauf achten, dass die Klappenränder frei bleiben und Batterie und Chips noch entnehmbar sind.
 5. Batterie einsetzen, testen.  
 6. Deckel ruff, fertig ist die Laube.  
+
+![Schimpfolino Innen](https://www.nikolairadke.de/schimpfolino/gehaeuse_pfusch.jpg)  
