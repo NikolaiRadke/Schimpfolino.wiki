@@ -7,7 +7,11 @@ Zunächst werden alle Bauteile vorgestellt, um Schimpfolinos Innenleben losschim
 ### Platine
 ![Platine](https://www.nikolairadke.de/schimpfolino/platinen.jpg)  
   
-Die Grundlage das Schimpfolinos. Auf der **Vorderseite** werden das Display und der Taster verlötet, auf der **Rückseite** der ATtiny und das EEPROM mit den Sockeln sowie das Batteriefach. Wo es die Platine gibt, wird im [nächsten Kapitel](Platinen) beschrieben.  
+Die Grundlage das Schimpfolinos. Auf der **Vorderseite** werden das Display und der Taster verlötet, auf der **Rückseite** der ATtiny und das EEPROM mit den Sockeln sowie das Batteriefach.
+  
+Wo gibt es die Platinen? Wer ein wenig Zeit hat, bekommt für sehr wenig Geld einen kleinen Satz Platinen in China, z.B. bei [JLCPB](http://jlcpcb.com]. Der Versand dauert natürlich einer Weile. Heimische Anbieter können natürlich noch mit solchen Preisen konkurrieren, einige sind aber dennoch günstig und schnell, z.B. [Aisler](https://aisler.net/). 
+  
+Die Bestellung ist leicht: die Datei **gerber.zip** aus dem Verzeichnis ''' schematics ''' auf der jeweiligen Webseite hochladen und es folgt prompt ein Angebot. Wer sich damit schwer tut, kann mich auch kontaktieren. Ich habe immer eine Handvoll Platinen auf Vorrat.  
 
 ### ATtiny, EEPROM, Sockel
 ![Chips](https://www.nikolairadke.de/schimpfolino/chips.jpg)  
