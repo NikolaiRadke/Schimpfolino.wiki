@@ -7,7 +7,20 @@ Im Verzeichnis ´´´ case/ ´´´ liegen die Dateien **schimpfolino_case_nokoli
 ![Schimpfolino_Nokolino](https://www.nikolairadke.de/schimpfolino/schimpfolino_case_nokolino.png) ![Schimpfolino_Nokolino](https://www.nikolairadke.de/schimpfolino/schimpfolino_case_nokolino_cover.png)  
 
 Es ist bei weitem keine Meisterleistung, da ich CAD schlicht und ergreifend nicht kann. Dafür kann ich 800 beknackte Wörter finden. Aber es reicht für ein Schimpfemonster.  
+
+## 3D-Druck
   
 Die Dateien können nacheinander im heimischen Drucker oder woanders (Tipp: Büchereien haben oft 3D-Drucker!) gedruckt werden. Im Slicer der Wahl, wie z.B. **Cura** zu G-Code umwandeln und drucken. Das ist eigentlich zeimlich leicht und wirklich kein Hexenwerk. So sieht das Gehäuse dann aus meinem **Wanhao D6** aus schwarzem **PLA** aus. Schwarz? Ja, eine böse Farbe. Furchtbar böse für ein solch böses Gadget! Natürlich sind auch andere Farben und anderes Filament erlaubt.  
 
 ![Schimpfolino Gehäuse](https://www.nikolairadke.de/schimpfolino/gehaeuse_blank.jpg)  
+
+## Einbau
+
+Um Herz und Hirn der 10 Millionen Beschimpfungen einzubauen, braucht es nur eine **Heißklebepistole**.
+
+1. Batterie entnehmen. (Wegen der Sicherheit, ja ja!)
+2. In die vier Ecken einen kleinen Tropfen Hießkleber setzten.
+3. Innenleben so einstecken, dass der Taster gut aus dem Gehäuse schaut und das Display (ungefähr) mit dem Gehäuse abschließt.
+4. Die Ränder verkleben, so dass das Innenleben gut fest sitzt. Zumindest in meinem Falle gilt das Pfuschergesetz *mehr ist mehr*. Darauf achten, dass die Klappenränder frei bleiben und Batterie und Chips noch entnehmbar sind.
+5. Batterie einsetzen, testen.  
+6. Deckel ruff, fertig ist die Laube.  
