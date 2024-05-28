@@ -12,4 +12,6 @@
 [Gehäuse](Gehaeuse)  
 [Mitmachen!](Mitmachen)  
 [Danke](Danke)  
+
+*Fotos: Nikolai Radke*  
   
