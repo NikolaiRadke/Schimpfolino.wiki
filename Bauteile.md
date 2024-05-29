@@ -22,7 +22,7 @@ Ein Microcontroller aus dem Hause Atmel, eng verwandt mit den **Arduinos**: Eben
 Wer sich dafür interessiert oder ein paar Änderungen vornehmen möchte, kann dies gerne (auf eigene Gefahr!) tun. Die Kompilierung der Schimpfolino-Software und das Flashen wird ausführlich auch für Programmierunkundige im späteren Kapitel [ATtiny programmieren](Attiny_programmieren) beschrieben. 
   
 **24LC64**  
-Das Gehirn des Schimpfolinos. Ein **EEPROM**-Speicherchip, der über den **I2C-Bus** an an ATtiny angebunden wird. Das ist technisch zwar interessant, aber in erster Linie praktisch, da nur zwei Pins benötigt werden. Ein EEPROM kann wiederbeschrieben werden und behält auch ohne Strom den Speicher. Diese Chips werden auch z.B. in USB-Sticks verwendet.  
+Das Gehirn des Schimpfolinos. Ein **EEPROM**-Speicherchip, der über den **I2C-Bus** an an ATtiny angebunden wird. Das ist technisch zwar interessant, aber in erster Linie praktisch, da nur zwei Pins benötigt werden. Ein EEPROM kann wiederbeschrieben werden und behält auch ohne Strom den Speicher. Diese Art von Speicher wird auch z.B. in USB-Sticks verwendet.  
 
 Der 24LC64 besitzt **64 Kilobit** = 8 Kilobyte Speicher, das sind 8192 Byte. Schimpfolino benötigt 8000 Bytes für die Schimpfwörter plus 10 weitere Bytes, um Adressen zu speichern. Alles passt also hervorragend hinein. Wer mehr Wörter möchte (und alle 10 Millionen Kombinationen durchgeklickt hat), benötigt einen größeren Speicher, also einen 24LC128, 24LC256 oder gar einen 24LC512, was 32KByte Speicher entspricht. Es sind auch noch größere EEPROMs erhältlich, allerdings werden diese nicht von Schimpfolino unterstützt, da sie eine andere Adressierung benötigen. Zudem müssen den geneigten ErbauerInnen auch soviele Wörter einfallen.
 
