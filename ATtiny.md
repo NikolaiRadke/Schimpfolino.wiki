@@ -59,7 +59,7 @@ Nach einigen Sekunden ist der Bootloader gebrannt und der ATtiny kann mit eigene
   
 ## Schimpfolino-Firmware flashen
 
-Jetzt fehlt noch der entsprechende Sketch, der jetzt installiert werden soll. Dazu wird zunächst **Schimpfolino.ino** in der IDE geöffnet. Soll auf ein EEPROM verzichtet werden, soll **Schimpfolino_noeeprom.ino** die richtige Wahl sein. Mit ``` Sketch -> Mit Programmer hochladen ```. Wird nun der ATtiny bespielt. Dabei sollten LEDs das Arduinos hektisch blinken. Fertig.   
+Jetzt fehlt noch der entsprechende Sketch, der jetzt installiert werden soll. Dazu wird **Schimpfolino.ino** in der IDE geöffnet. Soll auf ein EEPROM verzichtet werden, so soll **Schimpfolino_noeeprom.ino** die richtige Wahl sein. Mit ``` Sketch -> Mit Programmer hochladen ```. Wird nun der ATtiny bespielt. Dabei sollten LEDs das Arduinos hektisch blinken. Fertig.   
     
 Die Software ist mit meines Erachtens monstertypisch böse genug und muss nicht verändert oder angepasst werden.  
     
