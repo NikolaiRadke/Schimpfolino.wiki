@@ -25,7 +25,7 @@ Um Herz und Hirn der 10 Millionen Beschimpfungen einzubauen, braucht es nur eine
 3. Innenleben so einstecken, dass der Taster gut aus dem Gehäuse schaut und das Display (ungefähr) mit dem Gehäuse abschließt.
 4. Die Ränder verkleben, so dass das Innenleben gut fest sitzt. Zumindest in meinem Falle gilt das Pfuschergesetz *mehr ist mehr*. Darauf achten, dass die Klappenränder frei bleiben und Batterie und Chips noch entnehmbar sind.
 5. Batterie einsetzen, testen.  
-6. Deckel drauf. Und zwar so, dass die Aussparung über dem Batteriefachliegt, es ist nämlich etwas zu hoch. Fertig ist die Laube.  
+6. Deckel drauf. Und zwar so, dass die Aussparung über dem Batteriefach liegt, es ist nämlich etwas zu hoch. Fertig ist die Laube.  
 
 ![Schimpfolino Innen](https://www.nikolairadke.de/schimpfolino/gehaeuse_pfusch.jpg) ![Fertig!](https://www.nikolairadke.de/schimpfolino/fertig.jpg)  
 
