@@ -14,7 +14,7 @@ Die Dateien können nacheinander im heimischen Drucker oder woanders (Tipp: Büc
   
 So sieht das Gehäuse dann aus meinem **Wanhao D6** aus schwarzem **PLA** aus. Schwarz? Ja, eine böse Farbe. Furchtbar böse für ein solch böses Gadget! Natürlich sind auch andere Farben und anderes Filament erlaubt.  
 
-![Schimpfolino Gehäuse](https://www.nikolairadke.de/schimpfolino/gehaeuse_blank.jpg)  
+![Schimpfolino Gehäuse](https://www.nikolairadke.de/schimpfolino/gehaeuse_blank2.jpg)  
 
 ## Einbau
 
