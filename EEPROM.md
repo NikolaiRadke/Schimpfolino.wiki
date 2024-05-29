@@ -30,6 +30,6 @@ Fertig. So einfach ist das.
 Wer eigene Wörter erstellen oder hinzufügen will, sofern das EEPROM Platz hat und groß genug ist, geht wie folgt vor: Jedes Wort hat genau **zehn Zeichen**, bei kürzeren Wörtern ist das Auffüllen mit Leerzeichen Pflicht! Einfach alle hintereinander wegschreiben. der Sketch wird die Anzahl automatisch berechnen und diese im EEPROM speichern. Das letzte Zeichen einer Datei muss ein **!** sein.  
   
 ## Fortfahren
-Jetzt geht's an Eingemachte. Die Software ist bereit, der Lötkolben wird geschwungen! Und zwar [hier](Bauanleitung).  
+Jetzt geht's ans Eingemachte. Die Software ist bereit, der Lötkolben wird geschwungen! Und zwar [hier](Bauanleitung).  
 
   
