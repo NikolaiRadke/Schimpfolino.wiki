@@ -1,6 +1,6 @@
 # Wer oder was ist überhaupt Schimpfolino?
 
-Ein Schimpfwortgenerator in einer beliebigen Hülle. Ein ATtiny, der auf Knopfdruck zufallsbasiert Wörter aus dem EEPROM liest, diese zusammensetzt und auf dem Display ausgibt, um anschließend nach zehn Sekunden in den Tiefschlaf zu gehen.Das ist aber profan. Also: Schimpfolino ist also ein dauerschimpfendes Monster in einer [Nokolino](https://github.com/NikolaiRadke/Nokolino)-Hülle zum selber bauen.    
+Ein Schimpfwortgenerator in einer beliebigen Hülle. Ein ATtiny, der auf Knopfdruck zufallsbasiert Wörter aus dem EEPROM liest, diese zusammensetzt und auf dem Display ausgibt, um anschließend nach zehn Sekunden in den Tiefschlaf zu gehen. Das klingt aber profan. Also: Schimpfolino ist ein dauerschimpfendes Monster in einer [Nokolino](https://github.com/NikolaiRadke/Nokolino)-Hülle zum selber bauen.    
   
 ### Was ist daran so besonders?
   
