@@ -59,11 +59,11 @@ Nach einigen Sekunden ist der Bootloader gebrannt und der ATtiny kann mit eigene
   
 ## Schimpfolino-Firmware flashen
 
-Jetzt fehlt noch der entsprechende Sketch, der jetzt installiert werden soll. Dazu wird **Schimpfolino.ino** in der IDE geöffnet. Soll auf ein EEPROM verzichtet werden, so soll **Schimpfolino_noeeprom.ino** die richtige Wahl sein. Mit ``` Sketch -> Mit Programmer hochladen ```. Wird nun der ATtiny bespielt. Dabei sollten LEDs das Arduinos hektisch blinken. Fertig.   
+Jetzt fehlt noch der entsprechende Sketch, der jetzt installiert werden soll. Dazu wird **Schimpfolino.ino** in der IDE geöffnet. Soll auf ein EEPROM verzichtet werden, so soll **Schimpfolino_noeeprom.ino** die richtige Wahl sein. Mit ``` Sketch -> Mit Programmer hochladen ``` wird nun der ATtiny bespielt. Dabei sollten LEDs das Arduinos hektisch blinken. Fertig.   
     
 Die Software ist mit meines Erachtens monstertypisch böse genug und muss nicht verändert oder angepasst werden.  
     
-Das Hochladen funktioniert natürlich auch mit jedem anderen Sketch. Wer mag kann sich jetzt an den AtmelL-Winzlingen austoben und z.B. einen mächtigen Blink-Sketch (mit entsprechender Hardware) ausprobieren. Ansonsten kann die Verbindung nun getrennt und der ATtiny entfernt werden. 
+Das Hochladen funktioniert natürlich auch mit jedem anderen Sketch. Wer mag kann sich auch an dem AtmelL-Winzling austoben und z.B. einen mächtigen Blink-Sketch (mit entsprechender Hardware) ausprobieren. Ansonsten kann die Verbindung nun getrennt und der ATtiny entfernt werden. 
   
 ### Hinweise für Linux-Nutzer
 Bei einigen Debian-basierten Distributionen wie Ubuntu oder Mint kann eine Fehlermeldung beim Hochladen des Sketches auf den Attiny auftreten:  
