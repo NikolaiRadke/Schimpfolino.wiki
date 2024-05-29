@@ -1,10 +1,10 @@
 # EEPROM flashen
 
-Nachdem Schimpfolinos ATtiny-Hirn programmiert wurde, soll nun das EEPROM, also sein Gedächnis, gefüllt werden. Mit 800 völlig sinnfreien Wörtern.  Dazu muss der **24LC64** mit dem *Arduino** aus dem vorherigen Kapitel verbunden werden. Also genau wie eben, nur ganz anders. Und ohne Elko.  
+Nachdem Schimpfolinos ATtiny-Hirn programmiert wurde, soll nun das EEPROM, also sein Gedächnis, gefüllt werden, mit 800 völlig sinnfreien Wörtern. Dazu muss der **24LC64** mit dem **Arduino** aus dem vorherigen Kapitel verbunden werden. Also genau wie eben, nur ganz anders. Und ohne Elko.  
 
 Benötigt wird also:
 * Der Sketch **eeprom_writer.ino**.
-* Ein Arduino Uno/Nane/Wasauchimmer.
+* Ein Arduino Uno/Nano/Wasauchimmer.
 * Eine serielle Terminalsoftware, z.B. *Tera Term* (Windows) oder *CuteCom* (Linux).
 
 ### Den Arduino mit dem EEPROM verbinden
@@ -20,7 +20,7 @@ Benötigt wird also:
 2. den Sketch **eeprom_writer.ino** in der Arduino IDE öffnen und auf den Arduino laden.
 3. Die Terminalsoftware öffnen mit folgenden Einstellungen: **9600 Baud, 8-N-1** und ein Delay von **10ms** nach jedem Zeichen. EEPROMs sind langsam. Kein Linefeed (LF) oder Carriage Return (CR).
 4. Der Verbindung mit dem Arduino am angeschlossenen Port öffnen (COM? unter Windows, wird im Gerätemanager oder der IDE angezeigt | /dev/ttyACM0 for Arduino Uno oder /dev/ttyUSB? für Linux).  
-5. Der Arduino sagt über den seriellen Terminal, was eeprom_writer tut. Nun sollen die Dateien **eeprom1.txt** bis **eeprom5.txt** nacheinander hochgeladen werden. 
+5. Der Arduino sagt über den seriellen Terminal, was eeprom_writer tut. Nun sollen die Dateien **eeprom1.txt** bis **eeprom5.txt** aus dem Verzeichnis ``` src/eeprom/ ``` nacheinander hochgeladen werden. 
 6. Verbindung trennen und das EEPROM entnehmen.  
   
 Fertig. So einfach ist das.  
