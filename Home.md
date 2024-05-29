@@ -21,7 +21,7 @@ Schimpfolino ist in **ein paar Minuten** zusammengelötet. Wer Erfahrung mit ATt
 
 In diesem Wiki soll Schritt für Schritt erklärt werden, wie alle zum persönlichen Schimpfolino gelangen können. Struktur und auch Texte ähneln dem Nokolino-Wiki, zur Wiedererkennung, aus Bewährtheitsgründen und natürlich aus Tippfaulheit. Ahem. 
 
-Natürlich ist es möglich, zunächst alle relevanten Teile gemäß Schaltplan **Schimpfplino.pdf** im Ordner ``` schematics/ ``` auf einem Steckbrett zusammenzusetzen und den ATtiny und das EEPROM zu programmieren. Das sollte, sofern alles vorhanden ist, etwa eine halbe Stunde in Anspruch nehmen. So kann Schimpfolino erst einmal ausführlich getestet und in seiner schier unendlichen Schlagfertigkeit bewundert werden.  Muss aber nicht sein, alles sollte auch Out-of-The-Box funktionieren und jeder kann sofort mit dem Bauen loslegen.
+Natürlich ist es möglich, zunächst alle relevanten Teile gemäß Schaltplan **Schimpfplino.pdf** im Ordner ``` schematics/ ``` auf einem Steckbrett zusammenzusetzen und den ATtiny und das EEPROM zu programmieren. Das sollte, sofern alles vorhanden ist, etwa eine halbe Stunde in Anspruch nehmen. So kann Schimpfolino erst einmal ausführlich getestet und in seiner schier unendlichen Schlagfertigkeit bewundert werden.  Muss aber nicht sein, alles sollte auch out-of-the-box funktionieren und jeder kann sofort mit dem Bauen loslegen.
 
 ### Benötigte Software:
 * Linux oder Windows (Mac kann mangels Mac nicht getestet werden)  
