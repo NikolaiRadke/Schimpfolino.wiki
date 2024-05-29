@@ -4,7 +4,7 @@ Wer Schimpfolino nicht nackig mag, weil es dann doch zu obszön ist, kann mit ei
 
 Im Verzeichnis ``` case/ ``` liegen die Dateien **schimpfolino_case_nokolino.stl** und **schimpfolino_case_nokolino_cover.stl**. Die erste Datei ist der Nokolinokörper, die zweite Datei der Deckel, der (erstaunlicher weise) haargenau passt und fest schließt. 
 
-![Schimpfolino_Nokolino](https://www.nikolairadke.de/schimpfolino/schimpfolino_case_nokolino.png) ![Schimpfolino_Nokolino](https://www.nikolairadke.de/schimpfolino/schimpfolino_case_nokolino_cover.png)  
+![Schimpfolino_Nokolino](https://www.nikolairadke.de/schimpfolino/schimpfolino_case_nokolino.png) ![Schimpfolino_Nokolino](https://www.nikolairadke.de/schimpfolino/schimpfolino_case_nokolino_cover2.png)  
 
 Es ist bei weitem keine Meisterleistung, da ich CAD schlicht und ergreifend nicht kann. Dafür kann ich 800 beknackte Wörter finden. Aber es reicht für ein Schimpfemonster-Design.
 
