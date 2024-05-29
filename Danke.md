@@ -2,8 +2,9 @@
 
 Ein Danke geht an:
   
-* **Elise Lindner** - für lustige Wörter
-* **Elisabeth Seidl** - für Grafiken  
+* **Elise Lindner** - für lustige Wörter.
+* **Elisabeth Seidl** - für Grafiken.  
+* **Jan Fanslau** - Filament und ein paar Ideen.
   
 Verwenderte Ressourcen:  
   
