@@ -31,22 +31,22 @@ Handelsübliche **DIP-8** Sockel mit, ja richtig geraten, acht Pins. Warum? Wenn
 
 ### Display
 ![Display](https://www.nikolairadke.de/schimpfolino/display.jpg)  
-Das **SD1306** Display ist 0,96 Zoll groß und leuchtet, dankt *OLED**-Technik im Dunkeln und ist auch draußen ablesbar, um immer bei jeder Witterung ein Spruch parat zu haben. Es ist mittlerweile zu einem echten Bastler-Standartteil geworden, das Internet (ja, DAS Internet) ist voll von Bauanleitungen und Maker-Ideen, die sich dieses Displays bedienen. Da darf Schimpfolino nicht fehlen. Die Auflösung von **128x64** Pixeln reicht für die Textdarstellung wunderbar aus.  
+Das **SD1306** Display ist 0,96 Zoll groß und leuchtet, dankt **OLED**-Technik im Dunkeln und ist auch draußen ablesbar, um immer bei jeder Witterung ein Spruch parat zu haben. Es ist mittlerweile zu einem echten Bastler-Standardteil geworden, das Internet (ja, DAS Internet) ist voll von Bauanleitungen und Maker-Ideen, die sich dieses Displays bedienen. Da darf Schimpfolino nicht fehlen. Die Auflösung von **128x64** Pixeln reicht für die Textdarstellung wunderbar aus.  
 
 Auch dieses Bauteil wird, wie das EEPROM, über den **I2C-Bus** mit dem ATtiny verbunden, und zwar an den selben beiden Pins. Sie sind auch hierzulande preisgünstig zu bekommen.  
  
 ### Taster  
 ![Taster](https://www.nikolairadke.de/schimpfolino/taster.jpg)
   
-Zur Bedienung braucht Schimpfolino einen **6x6mm Kurzhubtaster**. Sollte er in einem Gehäuse stecken, wie z.B. in die Variante in diesem Wiki mit Nokolino-Gehäuse, so sollte der Taster lang genug sein, um auch aus dem Gehäue gucken zu können. Dafür braucht es eine Höhe von **9,5mm**. Ohne Gehäuse reicht auch ein flacher Taster.  
+Zur Bedienung braucht Schimpfolino einen **6x6mm Kurzhubtaster**. Sollte er in einem Gehäuse stecken, wie z.B. in dee Variante in diesem Wiki mit Nokolino-Gehäuse, so sollte der Taster lang genug sein, um auch aus dem Gehäue ragen zu können. Dafür braucht es eine Höhe von **9,5mm**. Ohne Gehäuse reicht auch ein flacher Taster.  
 
 ### Batterie und Fach
 ![Batterie](https://www.nikolairadke.de/schimpfolino/batterie.jpg)  
   
-Das Batteriefach ist ein preisgünstiges Standardbauteil mit **20mm* Pinabstand. Darauf achten, dass es sich leicht befüllen lässt, sollte Schimpfolino eine harte Haut bekommen. Die passende Batterie ist eine **CR2032**, sie es wirklich überall zu kaufen gibt und lange hält.  
+Das Batteriefach ist ein preisgünstiges Standardbauteil mit **20mm* Pinabstand. Darauf achten, dass es sich leicht befüllen lässt, sollte Schimpfolino eine harte Haut bekommen. Die passende Batterie ist eine **CR2032**, die es wirklich überall zu kaufen gibt und lange hält.  
 
 ### Klebepad
-Ein Foto spare ich mir - weißes Pad auf weißen Grund. Ein doppelseitiges Klebepad, z.B. von einer bekannten Firma mit drei M im Namen. Braucht eine Stärke von **3mm**, die Maße können mit einer Schere auf ca. **25mm x 15mm** gestutzt werden. Natürlich geht auch Montageband o.ä., es kann aber auch etwas anderes sein, da es zur Abstützung des Displays zur Platine und zum Isolieren der Lötpins des Batteriefaches, das sonst die Displayrückseite berührt, dient.  
+Ein Foto spare ich mir - weißes Pad auf weißen Grund. Ein doppelseitiges Klebepad, z.B. von einer bekannten Firma mit drei M im Namen. Braucht eine Stärke von **3mm**, die Maße können mit einer Schere auf ca. **25mm x 15mm** gestutzt werden. Natürlich geht auch Montageband o.ä., es kann aber auch etwas anderes sein. Es zur Abstützung des Displays zur Platine und zum Isolieren der Lötpins des Batteriefaches, das sonst die Displayrückseite berührt, dienen.
 
 ## Auf geht's in die Monsterwerkstatt!
-Zunächst sollen ATtiny und das EEPROM beschrieben werden. Beginnen wir mit dem ATtiny [hier](ATtiny).
+Zunächst sollen ATtiny und das EEPROM beschrieben werden. Begonnen wird mit dem ATtiny [hier](ATtiny).
