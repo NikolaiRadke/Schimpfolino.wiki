@@ -46,7 +46,7 @@ Zur Bedienung braucht Schimpfolino einen **6x6mm Kurzhubtaster**. Sollte er in e
 Das Batteriefach ist ein preisgünstiges Standardbauteil mit **20mm* Pinabstand. Darauf achten, dass es sich leicht befüllen lässt, sollte Schimpfolino eine harte Haut bekommen. Die passende Batterie ist eine **CR2032**, die es wirklich überall zu kaufen gibt und lange hält.  
 
 ### Klebepad
-Ein Foto spare ich mir - weißes Pad auf weißen Grund. Ein doppelseitiges Klebepad, z.B. von einer bekannten Firma mit drei M im Namen. Braucht eine Stärke von **3mm**, die Maße können mit einer Schere auf ca. **25mm x 15mm** gestutzt werden. Natürlich geht auch Montageband o.ä., es kann aber auch etwas anderes sein. Es zur Abstützung des Displays zur Platine und zum Isolieren der Lötpins des Batteriefaches, das sonst die Displayrückseite berührt, dienen.
+Ein Foto spare ich mir - weißes Pad auf weißen Grund. Ein doppelseitiges Klebepad, z.B. von einer bekannten Firma mit drei M im Namen. Braucht eine Stärke von **3mm**, die Maße können mit einer Schere auf ca. **25mm x 15mm** gestutzt werden. Natürlich geht auch Montageband o.ä., es kann aber auch etwas anderes sein. Es soll zur Abstützung des Displays zur Platine und zum Isolieren der Lötpins des Batteriefaches, das sonst die Displayrückseite berührt, dienen.
 
 ## Auf geht's in die Monsterwerkstatt!
 Zunächst sollen ATtiny und das EEPROM beschrieben werden. Begonnen wird mit dem ATtiny [hier](ATtiny).
