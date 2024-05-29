@@ -10,7 +10,9 @@ Es ist bei weitem keine Meisterleistung, da ich CAD schlicht und ergreifend nich
 
 ## 3D-Druck
   
-Die Dateien können nacheinander im heimischen Drucker oder woanders (Tipp: Büchereien haben oft 3D-Drucker!) gedruckt werden. Im Slicer der Wahl, wie z.B. **Cura** zu G-Code umwandeln und drucken. Das ist eigentlich zeimlich leicht und wirklich kein Hexenwerk. So sieht das Gehäuse dann aus meinem **Wanhao D6** aus schwarzem **PLA** aus. Schwarz? Ja, eine böse Farbe. Furchtbar böse für ein solch böses Gadget! Natürlich sind auch andere Farben und anderes Filament erlaubt.  
+Die Dateien können nacheinander im heimischen Drucker oder woanders (Tipp: Büchereien haben oft 3D-Drucker!) gedruckt werden. Im Slicer der Wahl, wie z.B. **Cura** zu G-Code umwandeln und drucken. Das ist eigentlich zeimlich leicht und wirklich kein Hexenwerk.  
+  
+So sieht das Gehäuse dann aus meinem **Wanhao D6** aus schwarzem **PLA** aus. Schwarz? Ja, eine böse Farbe. Furchtbar böse für ein solch böses Gadget! Natürlich sind auch andere Farben und anderes Filament erlaubt.  
 
 ![Schimpfolino Gehäuse](https://www.nikolairadke.de/schimpfolino/gehaeuse_blank.jpg)  
 
