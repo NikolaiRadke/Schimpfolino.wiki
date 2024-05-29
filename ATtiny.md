@@ -3,7 +3,7 @@ Schimpfolinos böses, durchtriebenes Hirn, ein **ATtiny85** oder der (unwesentli
 
 
 
-Wer sich nicht auskennt und keinen entsprechenden Programmer zur Hand hat, dem sei hier geholfen: Der ATtiny lässt sich mit Hilfe eines **Arduinos**, **Arduino-IDE** und eines **10µF-Elkos** leicht programmieren.
+Wer sich nicht auskennt und keinen entsprechenden Programmer zur Hand hat, sei hier geholfen: Der ATtiny lässt sich mit Hilfe eines **Arduinos**, **Arduino-IDE** und eines **10µF-Elkos** leicht programmieren.
 
 ### Arduino-IDE vorbereiten  
   
