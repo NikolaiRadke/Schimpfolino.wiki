@@ -14,8 +14,8 @@ Schimpfolino besteht aus einem Display und einem Knopf und ist sofort einsatzber
 
 ### Voraussetzungen  
 Schimpfolino ist in **ein paar Minuten** zusammengelötet. Wer Erfahrung mit ATtinys und anderen Mikrocontrollern hat, sollte sowohl den ATtiny als auch das EEPROM in ein paar Minuten beschreiben können. Teuer ist das alles nicht: Ohne Platine fallen Materialkosten von ca. **8€** an. Wie man an die Platinen kommt, wird im Wiki erklärt. Wer es nicht abwarten kann, schaut [hier](Bauteile).
-
-(https://github.com/NikolaiRadke/Schimpfolino/wiki/Bauteile). Bei weiteren Fragen zu den Platinen können geneigte MonsterbauerInnen mich gerne kontaktieren.  
+  
+Bei weiteren Fragen zu den Platinen können geneigte MonsterbauerInnen mich gerne kontaktieren.  
   
 ### Über dieses Wiki
 
