@@ -1,7 +1,7 @@
 Das ist das Wiki zu Schimpfolino, dem handlichen und völlig unnützen Beleidigungs-Gadget.
 
 Was ist neu?  
-**28.05.2021** Das Wiki ist fertig! Jetzt kommen Fehlerkorrekturen an die Reihe.  
+**02.06.2021** Das Wiki ist fertig!
 Mehr Neues? [Hier.](https://github.com/NikolaiRadke/Schimpfolino/wiki/Neues-im-Wiki)   
 
 # Erschaffe eine mächtige Waffe!
