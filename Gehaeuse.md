@@ -1,6 +1,6 @@
 # Gehäuse
 
-Wer Schimpfolino nicht nackig mag, weil es dann doch zu obszön ist, kann mit einem Gehäuse im **Nokolino-Design** aus dem 3D-Drucker geholfen werden.  
+Wer Schimpfolino nicht nackig mag, weil es dann doch zu obszön ist, dem oder der kann mit einem Gehäuse im **Nokolino-Design** aus dem 3D-Drucker geholfen werden.  
 
 Im Verzeichnis ``` case/ ``` liegen die Dateien **schimpfolino_case_nokolino.stl** und **schimpfolino_case_nokolino_cover.stl**. Die erste Datei ist der Nokolinokörper, die zweite Datei der Deckel, der (erstaunlicher weise) haargenau passt und fest schließt. 
 
@@ -10,7 +10,7 @@ Es ist bei weitem keine Meisterleistung, da ich CAD schlicht und ergreifend nich
 
 ## 3D-Druck
   
-Die Dateien können nacheinander im heimischen Drucker oder woanders (Tipp: Büchereien haben oft 3D-Drucker!) gedruckt werden. Im Slicer der Wahl, wie z.B. **Cura** zu G-Code umwandeln und drucken. Das ist eigentlich zeimlich leicht und wirklich kein Hexenwerk.  
+Die Dateien können nacheinander im heimischen Drucker oder woanders (Tipp: Büchereien haben oft 3D-Drucker!) gedruckt werden. Im Slicer der Wahl, wie z.B. **Cura** zu G-Code umwandeln und drucken. Das ist eigentlich ziemlich leicht und wirklich kein Hexenwerk.  
   
 So sieht das Gehäuse dann aus meinem **Wanhao D6** aus schwarzem **PLA** aus. Schwarz? Ja, eine böse Farbe. Furchtbar böse für ein solch böses Gadget! Natürlich sind auch andere Farben und anderes Filament erlaubt.  
 
@@ -31,4 +31,4 @@ Um Herz und Hirn der 10 Millionen Beschimpfungen einzubauen, braucht es nur eine
 
 ## Fertig!
   
-Da ist er, der *lästige Schmalznascher*! Ich hoffe, das bauen hat Spaß gemacht und das Ergebnis gefällt. Wer seine Erfahrungen beim Bau teilen möchte, kann das sehr gerne tun. Mehr dazu im folgenden Kapitel [Mitmachen!](https://github.com/NikolaiRadke/Schimpfolino/wiki/Mitmachen)
+Da ist er, der *lästige Schmalznascher*! Ich hoffe, das Bauen hat Spaß gemacht und das Ergebnis gefällt. Wer seine Erfahrungen beim Bau teilen möchte, kann das sehr gerne tun. Mehr dazu im folgenden Kapitel [Mitmachen!](https://github.com/NikolaiRadke/Schimpfolino/wiki/Mitmachen)
