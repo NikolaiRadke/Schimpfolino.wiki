@@ -31,7 +31,7 @@ Handelsübliche **DIP-8** Sockel mit, ja richtig geraten, acht Pins. Warum? Wenn
 
 ### Display
 ![Display](https://www.nikolairadke.de/schimpfolino/display.jpg)  
-Das **SD1306** Display ist 0,96 Zoll groß und leuchtet, dankt **OLED**-Technik im Dunkeln und ist auch draußen ablesbar, um immer bei jeder Witterung ein Spruch parat zu haben. Es ist mittlerweile zu einem echten Bastler-Standardteil geworden, das Internet (ja, DAS Internet) ist voll von Bauanleitungen und Maker-Ideen, die sich dieses Displays bedienen. Da darf Schimpfolino nicht fehlen. Die Auflösung von **128x64** Pixeln reicht für die Textdarstellung wunderbar aus. 
+Das **SD1306** Display ist 0,96 Zoll groß und leuchtet, dank **OLED**-Technik, im Dunkeln und ist auch draußen ablesbar, um immer bei jeder Witterung ein Spruch parat zu haben. Es ist mittlerweile zu einem echten Bastler-Standardteil geworden, das Internet (ja, DAS Internet) ist voll von Bauanleitungen und Maker-Ideen, die sich dieses Displays bedienen. Da darf Schimpfolino nicht fehlen. Die Auflösung von **128x64** Pixeln reicht für die Textdarstellung wunderbar aus. 
   
 Auch dieses Bauteil wird, wie das EEPROM, über den **I2C-Bus** mit dem ATtiny verbunden, und zwar an den selben beiden Pins. Sie sind auch hierzulande preisgünstig zu bekommen.  
   
@@ -41,7 +41,7 @@ Es sind auch Displays mit dem **SH1106**-Chipsatz erhältlich, die äußerlich n
 ### Taster  
 ![Taster](https://www.nikolairadke.de/schimpfolino/taster.jpg)
   
-Zur Bedienung braucht Schimpfolino einen **6x6mm Kurzhubtaster**. Sollte er in einem Gehäuse stecken, wie z.B. in dee Variante in diesem Wiki mit Nokolino-Gehäuse, so sollte der Taster lang genug sein, um auch aus dem Gehäue ragen zu können. Dafür braucht es eine Höhe von **9,5mm**. Ohne Gehäuse reicht auch ein flacher Taster.  
+Zur Bedienung braucht Schimpfolino einen **6x6mm Kurzhubtaster**. Sollte er in einem Gehäuse stecken, wie z.B. in der Variante in diesem Wiki mit Nokolino-Gehäuse, so sollte der Taster lang genug sein, um auch aus dem Gehäue ragen zu können. Dafür braucht es eine Höhe von **9,5mm**. Ohne Gehäuse reicht auch ein flacher Taster.  
 
 ### Batterie und Fach
 ![Batterie](https://www.nikolairadke.de/schimpfolino/batterie.jpg)  
