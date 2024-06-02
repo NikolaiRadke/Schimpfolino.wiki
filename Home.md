@@ -38,7 +38,7 @@ Natürlich ist es möglich, zunächst alle relevanten Teile gemäß Schaltplan *
 * Optional: Kreuzpinzette zum Halten der Bauteile
 * Optional: Multimeter zum Testen und zur Fehlersuche. Ist nicht unbedingt notwendig, aber immer fürchterlich praktisch.
 * Optional: Feile zum Anpassen des Gehäusedeckels
-* Optional: Heißklebepistole zum fixieren der Platine im Gehäuse
+* Optional: Heißklebepistole zum Fixieren der Platine im Gehäuse
 
 ### Zum Bespielen der Chips:
 * Ein Arduino Uno/Nano/Wasauchimmer mit USB-Kabel
