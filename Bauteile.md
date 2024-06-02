@@ -11,7 +11,7 @@ Die Grundlage das Schimpfolinos. Auf der **Vorderseite** werden das Display und 
   
 Wo gibt es die Platinen? Wer ein wenig Zeit hat, bekommt für sehr wenig Geld einen kleinen Satz Platinen in China, z.B. bei [JLCPB](http://jlcpcb.com). Der Versand dauert natürlich einer Weile. Heimische Anbieter können natürlich nicht mit solchen Preisen konkurrieren, einige sind aber dennoch günstig und schnell, z.B. [Aisler](https://aisler.net/). 
   
-Die Bestellung ist leicht: die Datei **gerber.zip** aus dem Verzeichnis ``` schematics/ ``` auf der jeweiligen Webseite hochladen und es folgt prompt ein Angebot. Wer sich damit schwer tut, kann mich auch kontaktieren. Ich habe immer eine handvoll Platinen auf Vorrat.  
+Die Bestellung ist leicht: die Datei **gerber.zip** aus dem Verzeichnis ``` schematics/ ``` auf der jeweiligen Webseite hochladen und es folgt prompt ein Angebot. Wer sich damit schwer tut, kann mich auch kontaktieren. Ich habe immer eine Handvoll Platinen auf Vorrat.  
 
 ### ATtiny, EEPROM, Sockel
 ![Chips](https://www.nikolairadke.de/schimpfolino/chips.jpg)  
@@ -24,7 +24,7 @@ Wer sich dafür interessiert oder ein paar Änderungen vornehmen möchte, kann d
 **24LC64**  
 Das Gehirn des Schimpfolinos. Ein **EEPROM**-Speicherchip, der über den **I2C-Bus** an an ATtiny angebunden wird. Das ist technisch zwar interessant, aber in erster Linie praktisch, da nur zwei Pins benötigt werden. Ein EEPROM kann wiederbeschrieben werden und behält auch ohne Strom den Speicher. Diese Art von Speicher wird auch z.B. in USB-Sticks verwendet.  
 
-Der 24LC64 besitzt **64 Kilobit** = 8 Kilobyte Speicher, das sind 8192 Byte. Schimpfolino benötigt 8000 Bytes für die Schimpfwörter plus 10 weitere Bytes, um Adressen zu speichern. Alles passt also hervorragend hinein. Wer mehr Wörter möchte (und alle 10 Millionen Kombinationen durchgeklickt hat), benötigt einen größeren Speicher, also einen 24LC128, 24LC256 oder gar einen 24LC512, was 32KByte Speicher entspricht. Es sind auch noch größere EEPROMs erhältlich, allerdings werden diese nicht von Schimpfolino unterstützt, da sie eine andere Adressierung benötigen. Zudem müssen den geneigten ErbauerInnen auch soviele Wörter einfallen.
+Der 24LC64 besitzt **64 Kilobit** = 8 Kilobyte Speicher, das sind 8192 Byte. Schimpfolino benötigt 8000 Bytes für die Schimpfwörter plus 10 weitere Bytes, um Adressen zu speichern. Alles passt also hervorragend hinein. Wer mehr Wörter möchte (und alle 10 Millionen Kombinationen durchgeklickt hat), benötigt einen größeren Speicher, also einen 24LC128, 24LC256 oder gar einen 24LC512, was 32KByte Speicher entspricht. Es sind auch noch größere EEPROMs erhältlich, allerdings werden diese nicht von Schimpfolino unterstützt, da sie eine andere Adressierung benötigen. Zudem müssen den geneigten ErbauerInnen auch so viele Wörter einfallen.
 
 **Sockel**  
 Handelsübliche **DIP-8** Sockel mit, ja richtig geraten, acht Pins. Warum? Wenn die Software geändert werden oder die Schimpfwörter getauscht oder ergänzt werden sollen, geht das aufgelötet nur sehr sehr schlecht. Ca. 4 Cent pro Stück eröffnen ungeahnte Möglichkeiten.  
