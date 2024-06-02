@@ -9,7 +9,7 @@ Benötigt wird also:
 
 ### Den Arduino mit dem EEPROM verbinden
 
-1. Den Arduino vom Computer trennen
+1. Den Arduino vom Computer trennen.
 2. Den Arduino mit dem EEPROM wie unten dargestellt verbinden. Das ganze ist eine **I2C**-Verbindung. Wer ein anderes Board verwenden will, verbindet **SDA** mit **Pin 5** und **SCL** mit **Pin 6** des EEPROMs.  
   
 ![EEPROM verbinden](https://www.nikolairadke.de/schimpfolino/eeprom_verbinden.jpg)  
