@@ -4,6 +4,7 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2024  
   
+* **02.06.2024** Fertig! Zumindest, bis ich wieder was finde...
 * **28.05.2024** Das Wiki ist fertig! Jetzt folgen Fehlerkorrekturen.  
 * **26.05.2024** Und wieder einige Seiten hinzugefügt.  
 * **24.05.2024** Die Github-Seiten sind fertig. Nun ist das Wiki dran.  
