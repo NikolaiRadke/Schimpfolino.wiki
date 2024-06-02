@@ -14,7 +14,7 @@ Zunächst müssen die **Pins vom Batteriefach** mit einem Seitenschneider gekür
 
 ![Display mit Pad](https://www.nikolairadke.de/schimpfolino/display_pad.jpg)  
 
-Das Display wird nun auf die Platine geklebt und die Pins oben in die vorgesehenen Lötstellen geführ bund verlötet. Dabei bedeckt das Pad die vorher gekürzten Pins des Batteriefachs und gleicht dabei den Höhenunterschied zu den Pinsockeln aus. Krass.  
+Das Display wird nun auf die Platine geklebt und die Pins oben in die vorgesehenen Lötstellen geführt und verlötet. Dabei bedeckt das Pad die vorher gekürzten Pins des Batteriefachs und gleicht dabei den Höhenunterschied zu den Pinsockeln aus. Krass.  
 
 Jetzt wird nun der **Taster** eingelötet.
 
