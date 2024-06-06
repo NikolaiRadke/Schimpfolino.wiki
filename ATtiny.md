@@ -46,7 +46,7 @@ Bei manchen **Klonen** wird *Pin 1* nicht mit *Pin 53* verbunden, sondern mit *P
 
 ### Bootloader flashen  
   
-Der ATtiny benötigt einen Bootloader, um starten zu können. Dabei wird auch die Frequenz festgelegt. Nokolinos ATtiny läuft mit 8 Mhz und dem internen Taktgeber.  
+Der ATtiny benötigt einen Bootloader, um richtig laufen zu können. Naja, eigentlich ist es gar kein Bootloader, die IDE nennt es nur so. Rein technisch werden nur die Fuses (interne Sicherungen) gesetzt bzw. "programmiert". Dabei wird auch die Taktfrequenz festgelegt. Nokolinos ATtiny läuft mit 8 Mhz und dem internen Taktgeber.  
 
 1. Den Arduino wieder mit dem PC verbinden. Unter ``` Werkzeuge > Port ``` ggf. wieder den verbundenen Port anpassen.
 2. Unter ``` Werkzeuge > Programmer > Arduino as ISP ``` einstellen.  
