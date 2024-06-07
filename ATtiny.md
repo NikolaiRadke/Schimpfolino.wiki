@@ -63,7 +63,7 @@ Schimpfolino benötigt **TinyWireM**, um über **I2C** mit dem Display und dem E
 
 1. ``` Sketch > Bibliothek einbinden > Bibliotheken verwalten ``` auswählen, oder das dritte Symbol von oben anklicken.
 2. ``` TinyWireM ``` in das Suchfeld eingeben.  
-3. ``` TinyWireM von Adafruit ``` auswählen und auf ``` Installiern ``` klicken.
+3. ``` TinyWireM von Adafruit ``` auswählen und auf ``` Installieren ``` klicken.
   
 ## Schimpfolino-Firmware flashen
 
