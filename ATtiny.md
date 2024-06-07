@@ -72,7 +72,7 @@ Schimpfolino benötigt **TinyWireM**, um über **I2C** mit dem Display und dem E
 Jetzt fehlt noch der entsprechende Sketch, der jetzt installiert werden soll:
 * **Schimpfolino.ino**: Der Standardsketch mit für ATtiny45/85 mit EEPROM **(empfohlen)**.
 * **Schimpfolino_wire.ino**: Der selbe Funktionsumfang, 500 Byte größer und kommt **ohne TinyWireM** aus.
-* **Schimpfolino_noeeprom.ino**: Nur für ATtiny85 mit 4kByte großem Wortschatz **ohne EEPROM**. 
+* **Schimpfolino_noeeprom.ino**: Nur für ATtiny85 mit 4kByte großem Wortschatz **mit oder ohne EEPROM**. 
 
 Den Sketch des Vertrauens in der IDE öffnen. Mit ``` Sketch -> Mit Programmer hochladen ``` wird nun der ATtiny bespielt. Dabei sollten die LEDs das Arduinos hektisch blinken. Fertig.   
     
