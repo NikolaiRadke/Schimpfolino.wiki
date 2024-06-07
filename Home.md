@@ -1,7 +1,7 @@
 Das ist das Wiki zu Schimpfolino, dem handlichen und völlig unnützen Beleidigungs-Gadget.
 
 Was ist neu?  
-**02.06.2024** Das Wiki ist fertig!
+**07.06.2024** Verwendet wird nun **ATTinyCore** von Spence Konde.  
 Mehr Neues? [Hier.](https://github.com/NikolaiRadke/Schimpfolino/wiki/Neues-im-Wiki)   
 
 # Erschaffe eine mächtige Waffe!
