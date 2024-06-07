@@ -11,12 +11,12 @@ Zunächst muss die ATtiny-Unterstützung installiert werden.
   
 1. Unter ``` Datei > Einstellungen ``` im Feld ``` Zusätzliche Bordverwalter-URLs ``` folgende URL eingetragen werden:
   
-``` https://raw.githubusercontent.com/damellis/attiny/ide-1.6.x-boards-manager/package_damellis_attiny_index.json ```  
+``` http://drazzy.com/package_drazzy.com_index.json ```  
   
 2. Mit *OK* bestätigen.  
 3. IDE neu starten.  
 4. Im Menü ``` Werkzeuge > Board > Board-Verwaltung... ``` den Boardverwalter starten.  
-5. ``` ATtiny Microcontrollers (1.0.2) ``` suchen und auf ``` Installieren ``` klicken.  
+5. ``` ATTinyCore von Spenvce Konde ``` suchen und auf ``` Installieren ``` klicken.  
 
 Nun ist die ATtiny-Unterstützung installiert. Jetzt muss der Arduino vorbereitet werden.  
 
