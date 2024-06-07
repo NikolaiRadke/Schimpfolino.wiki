@@ -64,7 +64,9 @@ Schimpfolino benötigt **TinyWireM**, um über **I2C** mit dem Display und dem E
 1. ``` Sketch > Bibliothek einbinden > Bibliotheken verwalten ``` auswählen, oder das dritte Symbol von oben anklicken.
 2. ``` TinyWireM ``` in das Suchfeld eingeben.  
 3. ``` TinyWireM von Adafruit ``` auswählen und auf ``` Installieren ``` klicken.
-  
+
+*NEIN! Ich will das auf keinen Fall und bestehe auf Wire.h!* Na gut, dann diesen Schritt überspringen und unterhalb fortfahren.    
+
 ## Schimpfolino-Firmware flashen
 
 Jetzt fehlt noch der entsprechende Sketch, der jetzt installiert werden soll. Dazu wird **Schimpfolino.ino** in der IDE geöffnet. Soll auf ein EEPROM verzichtet werden, so soll **Schimpfolino_noeeprom.ino** die richtige Wahl sein. Mit ``` Sketch -> Mit Programmer hochladen ``` wird nun der ATtiny bespielt. Dabei sollten die LEDs das Arduinos hektisch blinken. Fertig.   
