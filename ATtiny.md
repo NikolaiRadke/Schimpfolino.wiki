@@ -59,7 +59,7 @@ Nach einigen Sekunden ist der Bootloader gebrannt und der ATtiny kann mit eigene
 
 ## Fehlende Bibliothek installieren  
   
-Schimpfolino benötigt **TinyWireM**, um über **I2C** mit dem Display und dem EEPROM zu kommunizieren. MOMENT! ATTinyCore unterstützt doch bereits I2C über die Wire-Bibliothek! Ja, das ist richtig. Aber leider auf Kosten von fast 400 Bytes Flashspeicher, und langsam ist es auch. Also gönnt sich Schimpfolino eine Bibliothek mehr. Die ist schnell installiert:
+Schimpfolino benötigt **TinyWireM**, um über **I2C** mit dem Display und dem EEPROM zu kommunizieren. MOMENT! ATTinyCore unterstützt doch bereits I2C über die Wire-Bibliothek! Ja, das ist richtig. Aber leider auf Kosten von fast **500 Bytes** Flashspeicher! Also gönnt sich Schimpfolino eine Bibliothek mehr. Die ist schnell installiert:
 
 1. ``` Sketch > Bibliothek einbinden > Bibliotheken verwalten ``` auswählen, oder das dritte Symbol von oben anklicken.
 2. ``` TinyWireM ``` in das Suchfeld eingeben.  
