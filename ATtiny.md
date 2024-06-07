@@ -73,7 +73,7 @@ Die Software ist mit meines Erachtens monstertypisch böse genug und muss nicht 
     
 Das Hochladen funktioniert natürlich auch mit jedem anderen Sketch. Wer mag, kann sich auch an dem AtmelL-Winzling austoben und z.B. einen mächtigen Blink-Sketch (mit entsprechender Hardware) ausprobieren. Ansonsten kann die Verbindung nun getrennt und der ATtiny entfernt werden. 
   
-### Hinweise für Linux-Nutzer
+## Hinweise für Linux-Nutzer
 Bei einigen Debian-basierten Distributionen wie Ubuntu oder Mint kann eine Fehlermeldung beim Hochladen des Sketches auf den Attiny auftreten:  
 ``` avrdude: ser_open(): can't open device "/dev/ttyUSB0": Permission denied. ```  
 Das Problem kann behoben werden, indem der eigene User zur dialout-Gruppe hinzugefügt wird. Dazu muss ein Terminal geöffnet und folgendes eingegeben werden:  
