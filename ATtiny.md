@@ -69,11 +69,16 @@ Schimpfolino benötigt **TinyWireM**, um über **I2C** mit dem Display und dem E
 
 ## Schimpfolino-Firmware flashen
 
-Jetzt fehlt noch der entsprechende Sketch, der jetzt installiert werden soll. Dazu wird **Schimpfolino.ino** in der IDE geöffnet. Soll auf ein EEPROM verzichtet werden, so soll **Schimpfolino_noeeprom.ino** die richtige Wahl sein. Mit ``` Sketch -> Mit Programmer hochladen ``` wird nun der ATtiny bespielt. Dabei sollten die LEDs das Arduinos hektisch blinken. Fertig.   
+Jetzt fehlt noch der entsprechende Sketch, der jetzt installiert werden soll:
+* **Schimpfolino.ino**: Der Standardsketch mit für ATtiny45/85 mit EEPROM **(empfohlen)**.
+* **Schimpfolino_wire.ino**: Der selbe Funktionsumfang, etwas größe und kommt **ohne TinyWireM** aus.
+* **Schimpfolino_noeeprom.ino**: Nur für ATtiny85 mit 4kByte großen Wortschatz **ohne EEPROM**. 
+
+Den Sketch des Vertrauens in der IDE öffnen. Mit ``` Sketch -> Mit Programmer hochladen ``` wird nun der ATtiny bespielt. Dabei sollten die LEDs das Arduinos hektisch blinken. Fertig.   
     
 Die Software ist mit meines Erachtens monstertypisch böse genug und muss nicht verändert oder angepasst werden.  
     
-Das Hochladen funktioniert natürlich auch mit jedem anderen Sketch. Wer mag, kann sich auch an dem AtmelL-Winzling austoben und z.B. einen mächtigen Blink-Sketch (mit entsprechender Hardware) ausprobieren. Ansonsten kann die Verbindung nun getrennt und der ATtiny entfernt werden. 
+Das Hochladen funktioniert natürlich auch mit jedem anderen Sketch. Wer mag, kann sich auch an dem Atmel-Winzling austoben und z.B. einen mächtigen Blink-Sketch (mit entsprechender Hardware) ausprobieren. Ansonsten kann die Verbindung nun getrennt und der ATtiny entfernt werden. 
   
 ## Hinweise für Linux-Nutzer
 Bei einigen Debian-basierten Distributionen wie Ubuntu oder Mint kann eine Fehlermeldung beim Hochladen des Sketches auf den Attiny auftreten:  
