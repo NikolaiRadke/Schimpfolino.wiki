@@ -16,7 +16,7 @@ Zunächst muss die ATtiny-Unterstützung installiert werden.
 2. Mit *OK* bestätigen.  
 3. IDE neu starten.  
 4. Im Menü ``` Werkzeuge > Board > Board-Verwaltung... ``` den Boardverwalter starten.  
-5. ``` ATTinyCore von Spenvce Konde ``` suchen und auf ``` Installieren ``` klicken.  
+5. ``` ATTinyCore von Spence Konde ``` suchen und auf ``` Installieren ``` klicken.  
 
 Nun ist die ATtiny-Unterstützung installiert. Jetzt muss der Arduino vorbereitet werden.  
 
@@ -46,16 +46,24 @@ Bei manchen **Klonen** wird *Pin 1* nicht mit *Pin 53* verbunden, sondern mit *P
 
 ### Bootloader flashen  
   
-Der ATtiny benötigt einen Bootloader, um richtig laufen zu können. Naja, eigentlich ist es gar kein Bootloader, die IDE nennt es nur so. Rein technisch werden nur die Fuses (interne Sicherungen) gesetzt bzw. "programmiert". Dabei wird auch die Taktfrequenz festgelegt. Nokolinos ATtiny läuft mit 8 Mhz und dem internen Taktgeber.  
+Naja, eigentlich ist es gar kein Bootloader, die IDE nennt es nur so. Rein technisch werden nur die Fuses (interne Sicherungen) gesetzt bzw. "programmiert". Dabei wird auch die Taktfrequenz festgelegt. Schimpfolinos ATtiny läuft mit 8 Mhz und dem internen Taktgeber.  Ein echter Bootloader wird benötigt, um Software über einen anderen Weg auf den ATTiny zu spielen. Brauchen wir aber nicht, nimmt nur Platz weg.
 
 1. Den Arduino wieder mit dem PC verbinden. Unter ``` Werkzeuge > Port ``` ggf. wieder den verbundenen Port anpassen.
 2. Unter ``` Werkzeuge > Programmer > Arduino as ISP ``` einstellen.  
-3. Unter ``` Werkzeuge > Board > ATtiny25/45/85 ``` einstellen.
-4. Unter ``` Werkzeuge > Prozessor ``` nun ``` ATtiny85 ``` bzw. ``` ATtiny45 ``` auswählen.  
-5. Unter ``` Werkzeuge > Clock > 8 MHz (internal) ``` auswählen.  
+3. Unter ``` Werkzeuge > Board > ATTinyCore > ATtiny25/45/85 (No bootloader) ``` einstellen.
+5. Unter ``` Werkzeuge > B.O.D. Level [...] B.O.D. Disabled (saves power) ``` auswählen.  
+4. Unter ``` Werkzeuge > Chip ``` nun ``` ATtiny85 ``` bzw. ``` ATtiny45 ``` auswählen.  
 4. Unter ``` Werkzeuge > Bootloader brennen ``` starten.  
   
 Nach einigen Sekunden ist der Bootloader gebrannt und der ATtiny kann mit eigenen Sketchen bespielt werden.  
+
+## Fehlende Bibliothek installieren  
+  
+Schimpfolino benötigt **TinyWireM**, um über **I2C** mit dem Display und dem EEPROM zu kommunizieren. MOMENT! ATTinyCore unterstützt doch bereits I2C über die Wire-Bibliothek! Ja, das ist richtig. Aber leider auf Kosten von fast 400 Bytes Flashspeicher, und langsam ist es auch. Also Gönnt sich Schimpfolingo eine Bibliothek mehr. Die ist schnell installiert:
+
+1. ``` Sketch > Bibliothek einbinden > Bibliotheken verwalten ``` auswählen, oder links das dritte Symbol von oben anklicken.
+2. ``` TinyWireM ``` in das Suchfeld eingeben.  
+3. ``` TinyWireM von Adafruit ``` auswählen und auf ``` Installiern ``` klicken.
   
 ## Schimpfolino-Firmware flashen
 
