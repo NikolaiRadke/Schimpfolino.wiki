@@ -1,7 +1,7 @@
 Das ist das Wiki zu Schimpfolino, dem handlichen und völlig unnützen Beleidigungs-Gadget.
 
 Was ist neu?  
-**07.06.2024** Verwendet wird nun **ATTinyCore** von Spence Konde.  
+**07.06.2024** Alternative Firmware **Schimpfolino_wire** hinzugefügt.  
 Mehr Neues? [Hier.](https://github.com/NikolaiRadke/Schimpfolino/wiki/Neues-im-Wiki)   
 
 # Erschaffe eine mächtige Waffe!
