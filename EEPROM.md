@@ -18,7 +18,7 @@ Benötigt wird also:
 
 1. Den Arduino mit dem Computer verbinden.
 2. den Sketch **eeprom_writer.ino** in der Arduino IDE öffnen und auf den Arduino laden.
-3. Die Terminalsoftware öffnen mit folgenden Einstellungen: **9600 Baud, 8-N-1** und ein Delay von **10ms** nach jedem Zeichen. EEPROMs sind langsam. Kein Linefeed (LF) oder Carriage Return (CR).
+3. Die Terminalsoftware öffnen mit folgenden Einstellungen: **9600 Baud, 8-N-1** und ein Delay von **5ms** nach jedem Zeichen. EEPROMs sind langsam. Kein Linefeed (LF) oder Carriage Return (CR).
 4. Der Verbindung mit dem Arduino am angeschlossenen Port öffnen (COM? unter Windows, wird im Gerätemanager oder der IDE angezeigt | /dev/ttyACM0 for Arduino Uno oder /dev/ttyUSB? unter Linux).  
 5. Der Arduino sagt über den seriellen Terminal, was eeprom_writer tut. Nun sollen die Dateien **eeprom1.txt** bis **eeprom5.txt** aus dem Verzeichnis ``` src/eeprom/ ``` nacheinander hochgeladen werden. 
 6. Verbindung trennen und das EEPROM entnehmen.  
