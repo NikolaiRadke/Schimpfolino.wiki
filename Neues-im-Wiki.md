@@ -4,7 +4,7 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2024  
   
-* **11.06.2024** Schimpfoline_wire** ist nun **Schimpfolino**. 
+* **11.06.2024** **Schimpfoline_wire** ist nun **Schimpfolino**. 
 * **07.06.2024** Alternative Firmwware **Schimpfolino_wire** hinzugefügt.  
 * **07.06.2024** Umzug von Attiny Core zu ATTinyCore von Spence Konde. Schnellerbesserneuer.  
 * **02.06.2024** Fertig! Zumindest, bis ich wieder was finde...
