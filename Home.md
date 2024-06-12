@@ -27,7 +27,6 @@ Natürlich ist es möglich, zunächst alle relevanten Teile gemäß Schaltplan *
 * Linux oder Windows (Mac kann mangels Mac nicht getestet werden)  
 * Arduino IDE 1.6.6 oder neuer 
 * ATTinyCore von Spence Konde    
-* TinyWireM Library von Adafruit (über die IDE installierbar)
 * Serial Terminal Software, z.B. Tera Term (Windows) oder CuteCom (Linux)
 * Optional: Cura (oder anderen Slicer) zum Drucken des Gehäuses
 
