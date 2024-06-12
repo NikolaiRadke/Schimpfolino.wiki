@@ -1,7 +1,7 @@
 Das ist das Wiki zu Schimpfolino, dem handlichen und völlig unnützen Beleidigungs-Gadget.
 
 Was ist neu?  
-**07.06.2024** **Schimpfoline_wire** ist nun **Schimpfolino**.  
+**11.06.2024** **Schimpfoline_wire** ist nun **Schimpfolino**.  
 Mehr Neues? [Hier.](https://github.com/NikolaiRadke/Schimpfolino/wiki/Neues-im-Wiki)   
 
 # Erschaffe eine mächtige Waffe!
