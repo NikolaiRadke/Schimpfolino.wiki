@@ -4,6 +4,7 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2024  
   
+* **16.06.2024** Ein **Editor** für die Wortdateien wurde hinzugefügt.  
 * **14.06.2024** **Schimpfolino_noeeprom** ist fertig und kann verwendet werden.  
 * **11.06.2024** **Schimpfoline_wire** ist nun **Schimpfolino**. 
 * **07.06.2024** Alternative Firmwware **Schimpfolino_wire** hinzugefügt.  
