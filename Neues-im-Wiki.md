@@ -4,7 +4,7 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2024  
   
-* **24.06.2024** Ein Hinweis zu Pull-up Widerständen für das EEPROM mit Arduino wurde hinzugefügt.  
+* **26.06.2024** Ein Hinweis zu Pull-up Widerständen für das EEPROM mit Arduino wurde hinzugefügt.  
 * **16.06.2024** Ein **Editor** für die Wortdateien wurde hinzugefügt.  
 * **14.06.2024** **Schimpfolino_noeeprom** ist fertig und kann verwendet werden.  
 * **11.06.2024** **Schimpfoline_wire** ist nun **Schimpfolino**. 
