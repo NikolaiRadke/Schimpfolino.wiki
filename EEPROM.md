@@ -13,6 +13,9 @@ Benötigt wird also:
 2. Den Arduino mit dem EEPROM wie unten dargestellt verbinden. Das ganze ist eine **I2C**-Verbindung. Wer ein anderes Board verwenden will, verbindet **SDA** mit **Pin 5** und **SCL** mit **Pin 6** des EEPROMs.  
   
 ![EEPROM verbinden](https://www.nikolairadke.de/schimpfolino/eeprom_verbinden.jpg)  
+  
+**Moment mal!** Fehlt da nicht ein Pull-up Widerstand?  
+Ja, das stimmt. I2C 
 
 ### Den Inhalt flashen
 
