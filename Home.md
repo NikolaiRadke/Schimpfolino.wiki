@@ -1,4 +1,4 @@
-Das ist das Wiki zu Schimpfolino, dem handlichen und völlig unnützen Beleidigungs-Gadget. Hier sind alle Informationen und Anleitungen, wieder eigene Schimpfolino gebaut werden kann, zu finden.  
+Das ist das Wiki zu **Schimpfolino**, dem handlichen und völlig unnützen Beleidigungs-Gadget. Hier sind alle Informationen und Anleitungen, wieder eigene Schimpfolino gebaut werden kann, zu finden.  
 
 Was ist neu?  
 **24.06.2024** Ein Hinweis zu Pull-up Widerständen für das EEPROM mit Arduino wurde hinzugefügt.  
