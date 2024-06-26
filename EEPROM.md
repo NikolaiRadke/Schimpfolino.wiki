@@ -15,8 +15,8 @@ Benötigt wird also:
 ![EEPROM verbinden](https://www.nikolairadke.de/schimpfolino/eeprom_verbinden.jpg)  
   
 **Moment mal!** Fehlt da nicht ein Pull-up Widerstand?  
-Ja, das stimmt. I2C 
-
+Ja, das stimmt. I2C benötigt einen Pull-up Widerstand mit **4,7k** zwischen **SDA** und **VCC**. Aber: Der Arduino hat einen **20k** Pull-up Widerstand an jedem I/O-Pin. Diese werden bei I2C-Verbindungen hochgezogen, sofern die Bibliothek **Wire.h** verwendet wird. Das ist zwar nicht der korrekte Wert, aber arbeitet dennoch zuverlässig bei langsamen Verbindungen. Und das hier ist ene sehr langsame Verbindung. Wer unsicher ist, kann natürlich gerne einen externen Pull-up hinzufügen. Bei Schimpfolino bring das Display diese Widerstände bereits auf dem Board mit.  
+  
 ### Den Inhalt flashen
 
 1. Den Arduino mit dem Computer verbinden.
