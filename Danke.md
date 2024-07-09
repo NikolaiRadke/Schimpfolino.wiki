@@ -10,7 +10,7 @@ Verwenderte Ressourcen:
   
 - **Arduino IDE 2.3.2** - [Arduino](http://www.arduino.cc)  
 - **ATTinyCore 1.5.2** - [GitHub](https://github.com/SpenceKonde/ATTinyCore)  
-- **SD1306_nimimal library** - [GitHub](https://github.com/kirknorthrop/SSD1306_minimal)
+- **SD1306_minimal library** - [GitHub](https://github.com/kirknorthrop/SSD1306_minimal)
 - **CuteCom 0.30.3** - [Sourceforge](https://cutecom.sourceforge.net/)
 - **KiCad 8.0** - [KiCad](https://www.kicad.org)
 - **Tinkercad** - [Tinkercad](https://www.tinkercad.com)
