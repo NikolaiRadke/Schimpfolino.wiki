@@ -12,9 +12,9 @@ Ja, das geht und wird im Kapitel [EEPROM](https://github.com/NikolaiRadke/Schimp
 
 ### Und die Batterie?
   
-Im Schimpfolino verrichtet eine CR2032-Batterie (ca. 200mAh) den Dienst. Im Standby braucht Schimpfolino ca. 7 uA. Da hält die Batterie alleine schon ca. 3 Jahre. Im Betrieb braucht er 2,2 mA, er kann also fast 4 Tage pausenlos schimpfen.  
+Im Schimpfolino verrichtet eine CR2032-Batterie (ca. 200 mAh) den Dienst. Im Standby braucht Schimpfolino ca. 7 uA. Da hält die Batterie alleine schon ca. 3 Jahre. Im Betrieb braucht er 2,2 mA, er kann also fast 4 Tage pausenlos schimpfen.  
   
-Ja, die Batterie. Sie würde lange halten, wenn da nicht die Selbstentladung wäre. Etwas teurere Modelle haben eine Selbstenladungsrate von weniger als 1% pro Jahr, günstige Batterien vom Discounter geben nach zwei Jahren auf. Diese Wahl wird gerne weitergereicht.  
+Ja, die Batterie. Sie würde lange halten, wenn da nicht die Selbstentladung wäre. Etwas teurere Modelle haben eine Selbstenladungsrate von weniger als 1 % pro Jahr, günstige Batterien vom Discounter geben nach zwei Jahren auf. Diese Wahl wird gerne weitergereicht.  
   
 ## Weiter geht's
   
