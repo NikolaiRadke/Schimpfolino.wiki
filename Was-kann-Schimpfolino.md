@@ -4,7 +4,7 @@ Ein Schimpfwortgenerator in einer beliebigen Hülle. Ein ATtiny, der auf Knopfdr
   
 ### Was ist daran so besonders?
   
-Berechtigte Frage. Display, ATtiny, EEPROM und ein Knopf - das ist in der Tat nichts besonderes. Aaaaaber: Die Idee macht es. Ein witziges, bei zig Probanden getestetes und als toll befundenes Gerät, das leicht zu bauen ist. Der wahre Schatz aber liegt im EEPROM: 8kb seltsame Wörter, das sind 800 Worte a zehn Zeichen, die allesamt witzig und dennoch jugendfrei und somit stilvoll sind. Wenige Bauteile, viele Wörter. Das konzentrierte Böse.
+Berechtigte Frage. Display, ATtiny, EEPROM und ein Knopf - das ist in der Tat nichts besonderes. Aaaaaber: Die Idee macht es. Ein witziges, bei zig Probanden getestetes und als toll befundenes Gerät, das leicht zu bauen ist. Der wahre Schatz aber liegt im EEPROM: 8 kByte seltsame Wörter, das sind 800 Worte a zehn Zeichen, die allesamt witzig und dennoch jugendfrei und somit stilvoll sind. Wenige Bauteile, viele Wörter. Das konzentrierte Böse.
 
 ### Kann ich eigene Worte hinzufügen oder ganz neue verwenden?
 
