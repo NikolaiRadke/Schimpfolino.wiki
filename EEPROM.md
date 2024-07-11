@@ -15,13 +15,13 @@ Benötigt wird also:
 ![EEPROM verbinden](https://www.nikolairadke.de/schimpfolino/eeprom_verbinden.jpg)  
   
 **Moment mal!** Fehlt da nicht ein Pull-up Widerstand?  
-Ja, das stimmt. I2C benötigt einen Pull-up Widerstand mit **4,7k** zwischen **SDA** und **VCC**. Aber: Der Arduino hat einen **20k** Pull-up Widerstand an jedem I/O-Pin. Diese werden bei I2C-Verbindungen hochgezogen, sofern die Bibliothek **Wire.h** verwendet wird. Das ist zwar nicht der korrekte Wert, aber arbeitet dennoch zuverlässig bei langsamen Verbindungen. Und das hier ist ene sehr langsame Verbindung. Wer unsicher ist, kann natürlich gerne einen externen Pull-up hinzufügen. Bei Schimpfolino bringt das Display diese Widerstände bereits auf dem Board mit.  
+Ja, das stimmt. I2C benötigt einen Pull-up Widerstand mit **4,7 kOhm** zwischen **SDA** und **VCC**. Aber: Der Arduino hat einen **20 kOhm** Pull-up Widerstand an jedem I/O-Pin. Diese werden bei I2C-Verbindungen hochgezogen, sofern die Bibliothek **Wire.h** verwendet wird. Das ist zwar nicht der korrekte Wert, aber arbeitet dennoch zuverlässig bei langsamen Verbindungen. Und das hier ist ene sehr langsame Verbindung. Wer unsicher ist, kann natürlich gerne einen externen Pull-up hinzufügen. Bei Schimpfolino bringt das Display diese Widerstände bereits auf dem Board mit.  
   
 ### Den Inhalt flashen
 
 1. Den Arduino mit dem Computer verbinden.
 2. den Sketch **eeprom_writer.ino** in der Arduino IDE öffnen und auf den Arduino laden.
-3. Die Terminalsoftware öffnen mit folgenden Einstellungen: **9600 Baud, 8-N-1** und ein Delay von **5ms** nach jedem Zeichen. EEPROMs sind langsam. Kein Linefeed (LF) oder Carriage Return (CR).
+3. Die Terminalsoftware öffnen mit folgenden Einstellungen: **9600 Baud, 8-N-1** und ein Delay von **5 ms** nach jedem Zeichen. EEPROMs sind langsam. Kein Linefeed (LF) oder Carriage Return (CR).
 4. Der Verbindung mit dem Arduino am angeschlossenen Port öffnen (COM? unter Windows, wird im Gerätemanager oder der IDE angezeigt | /dev/ttyACM0 for Arduino Uno oder /dev/ttyUSB? unter Linux).  
 5. Der Arduino sagt über den seriellen Terminal, was eeprom_writer tut. Nun sollen die Dateien **eeprom1.txt** bis **eeprom5.txt** aus dem Verzeichnis ``` src/eeprom/ ``` nacheinander hochgeladen werden. 
 6. Verbindung trennen und das EEPROM entnehmen.  
