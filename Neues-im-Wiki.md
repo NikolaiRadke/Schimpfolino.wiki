@@ -4,6 +4,7 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2024  
   
+* **28.07.2024** Ein Hinweis für Probleme mit fehlenden USB-Ports unter Linux wurde hinzugefügt.  
 * **09.07.2024** Ein Hinweis zur Selbstentladung der Batterien wurde hinzugefügt.  
 * **26.06.2024** Ein Hinweis zu Pull-up Widerständen für das EEPROM mit Arduino wurde hinzugefügt.  
 * **16.06.2024** Ein **Editor** für die Wortdateien wurde hinzugefügt.  
