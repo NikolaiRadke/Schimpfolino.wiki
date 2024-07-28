@@ -75,7 +75,10 @@ Bei einigen Debian-basierten Distributionen wie Ubuntu oder Mint kann eine Fehle
 Das Problem kann behoben werden, indem der eigene User zur dialout-Gruppe hinzugefügt wird. Dazu muss ein Terminal geöffnet und folgendes eingegeben werden:  
 ``` sudo usermod -a -G dialout $USERNAME ```.  
 Nun das Passwort eingeben und neu starten. Das Hochladen sollte nun funktionieren.  
-
+  
+Und wenn nicht: Wird ein **Arduino Nano Klon** mit **CH340 Chip** verwendet, zeigt die IDE bei manchen Distributionen nicht den Port an. Das liegt an einem Konflikt mit dem Braille Treiber. Wird dieser nicht benötigt kann er mit  
+``` sudo apt-get remove brltty ```  
+entfernt werden. Die IDE sollte den Port nach einem Neustart nun finden.    
 
 ## Weiter  
   
