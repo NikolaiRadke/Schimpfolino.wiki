@@ -22,7 +22,7 @@ Um Herz und Hirn der 10 Millionen Beschimpfungen einzubauen, braucht es nur eine
 
 1. Batterie entnehmen. (Wegen der Sicherheit, ja ja!)
 2. In die vier Ecken einen kleinen Tropfen Hießkleber setzten.
-3. Innenleben so einstecken, dass der Taster gut aus dem Gehäuse schaut und das Display (ungefähr) mit dem Gehäuse abschließt.
+3. Innenleben so einstecken, dass der Taster gut aus dem Gehäuse schaut und das Display (ungefähr) mit dem Gehäuse abschließt. Wenn der Taster klemmt, die Platine an die richtige Postion schieben und eventuell das Loch mit einem Messer etwas erweitern.  
 4. Die Ränder verkleben, so dass das Innenleben gut fest sitzt. Zumindest in meinem Falle gilt das Pfuschergesetz *mehr ist mehr*. Darauf achten, dass die Klappenränder frei bleiben und Batterie und Chips noch entnehmbar sind.
 5. Batterie einsetzen, testen.  
 6. Deckel drauf. Und zwar so, dass die Aussparung über dem Batteriefach liegt, es ist nämlich etwas zu hoch. Fertig ist die Laube.  
