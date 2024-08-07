@@ -22,7 +22,7 @@ Jetzt wird nun der **Taster** eingelötet.
 
 Jetzt werden die Chips in die Sockel mit **Markierung** nach **unten** gesetzt. **Links** der **ATtiny**, **rechts** das **EEPROM**. Dann **Batterie** einsetzen, umdrehen, Knöpfle drücken und... sich zur Begrüßung angemessen beleidigen lassen.  
 
-![Oben](https://www.nikolairadke.de/schimpfolino/schimpfolino_nackt.png) ![Hinten](https://www.nikolairadke.de/schimpfolino/schimpfolino_hinten.png)  
+![Oben](https://www.nikolairadke.de/schimpfolino/schimpfolino_nackt_2.png) ![Hinten](https://www.nikolairadke.de/schimpfolino/schimpfolino_hinten.png)  
 
 **Fertig.**  
 
