@@ -5,7 +5,7 @@ Zunächst werden alle Bauteile vorgestellt, um Schimpfolinos Innenleben losschim
 Gar nicht mal so viel, was?
   
 ### Platine
-![Platine](https://www.nikolairadke.de/schimpfolino/platinen.jpg)  
+![Platine](https://www.nikolairadke.de/schimpfolino/platinen_2.jpg)  
   
 Die Grundlage das Schimpfolinos. Auf der **Vorderseite** werden das Display und der Taster verlötet, auf der **Rückseite** der ATtiny und das EEPROM mit den Sockeln sowie das Batteriefach.
   
