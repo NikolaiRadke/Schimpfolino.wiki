@@ -4,7 +4,7 @@ Es darf gelötet werden. Nun werden die einzelnen Bauteile auf und unter die Pla
   
 ### Rückseite
 
-Die **Sockel** sind leicht mithilfe einer **Kreuzpinzette** anzulöten. Die **Sockelkerbe** zeigt dabei nach **oben**. Das Batteriefach ist noch schneller verlötet. Darauf achten, dass es **flach aufsitzt** und die **Pole** stimmen. Wer auf die beiden **100 nF Stützkondensatoren** wert legt, kann diese vor die Sockel einlöten
+Die **Sockel** sind leicht mithilfe einer **Kreuzpinzette** anzulöten. Die **Sockelkerbe** zeigt dabei nach **oben**. Das Batteriefach ist noch schneller verlötet. Darauf achten, dass es **flach aufsitzt** und die **Pole** stimmen. Wer auf die beiden **100 nF Stützkondensatoren** wert legt, kann diese vor die Sockel einlöten.  
 ![Untereite](https://www.nikolairadke.de/schimpfolino/roh_unten_2.jpg)  
 
 ### Oberseite
