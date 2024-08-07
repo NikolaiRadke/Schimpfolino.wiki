@@ -1,7 +1,6 @@
 Das ist das Wiki zu **Schimpfolino**, dem handlichen und völlig unnützen Beleidigungs-Gadget. Hier sind alle Informationen und Anleitungen, wieder eigene Schimpfolino gebaut werden kann, zu finden.  
 
-Was ist neu?  
-**07.08.2024** * **07.08.2024** Das Wiki wurde für die finale Platinenversion angepasst.  
+**07.08.2024** Das Wiki wurde für die finale Platinenversion angepasst.  
 -- Mehr Neues? [Hier.](https://github.com/NikolaiRadke/Schimpfolino/wiki/Neues-im-Wiki)   
 
 # Erschaffe eine mächtige Waffe!
