@@ -7,7 +7,7 @@ Gar nicht mal so viel, was?
 ### Platine
 ![Platine](https://www.nikolairadke.de/schimpfolino/platinen_2.jpg)  
   
-Die Grundlage das Schimpfolinos. Auf der **Vorderseite** werden das Display und der Taster verlötet, auf der **Rückseite** der ATtiny und das EEPROM mit den Sockeln sowie das Batteriefach. Wer sich damit sicherer fühlt, kann noch zwei 100 nF Stützkondensatoren einlöten.  
+Die Grundlage das Schimpfolinos. Auf der **Vorderseite** werden das Display und der Taster verlötet, auf der **Rückseite** der ATtiny und das EEPROM mit den Sockeln sowie das Batteriefach. Wer sich damit sicherer fühlt, kann noch zwei 100 nF Stützkondensatoren einlöten. Schimpfolino funktioniert problemlos ohne, daher werden sie in dieser Anleitung weggelassen.  
   
 Wo gibt es die Platinen? Wer ein wenig Zeit hat, bekommt für sehr wenig Geld einen kleinen Satz Platinen in China, z.B. bei [JLCPB](http://jlcpcb.com). Der Versand dauert natürlich einer Weile. Heimische Anbieter können natürlich nicht mit solchen Preisen konkurrieren, einige sind aber dennoch günstig und schnell, z.B. [Aisler](https://aisler.net/). 
   
