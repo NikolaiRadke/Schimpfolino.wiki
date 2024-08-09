@@ -16,6 +16,6 @@ Nein. Schimpfolino ist ein externes Gerät mit eigener Haptik und schneller Verf
 Sehr gerne. Aber bitte nicht einzeln, sondern gesammelt und nachgeprüft, ob es schon sie schon in den Listen existieren. Unter 5 x 2 nehme ich nichts an. Oder nur höchst ungern.  
 
 ### Wäre es nicht toll, wenn er wie Nokolino sprechen könnte?
-Ja klar - aber unfassbar aufwändig. Sprachmodule klingen furchtbar und mit menschlicher Sprache müsste alles von menschlichen SprecherInnen eingesprochen werden, was teuer ist. Es wäre andere Hardware nötig und es wäre damit ein vollkommen anderes Gerät. Und nein, KI-Sprache ist KEIN gleichwertiger Ersatz. 
+Ja klar - aber unfassbar aufwändig. Sprachmodule klingen furchtbar und mit menschlicher Sprache müsste alles von professionellen SprecherInnen eingesprochen werden, was teuer ist. Es wäre andere Hardware nötig und es wäre damit ein vollkommen anderes Gerät. Und nein, KI-Sprache ist KEIN gleichwertiger Ersatz. 
   
 Aber bauen würde ich sowas schon gerne... Vielleicht in Zukunft.  
