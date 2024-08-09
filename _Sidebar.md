@@ -1,6 +1,5 @@
 ![NOKO](http://www.nikolairadke.de/Nokolino/nokolino_sidebar.png)
 
-
 **Navigation**
 
 [Home](Home)  
