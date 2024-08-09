@@ -10,7 +10,7 @@ Oftmals werden bei Online-Händlern auch Displays mit SH1106-Chipsatz verkauft, 
 Gegenfrage: warum wird kein Macbook Pro verwendet? Minimalismus ist der Schlüssel zur Antwort.    
   
 ### Gibt es Schimpfolino auch als App?
-Nein. Schimpfolino ist ein externes Gerät mit eigener Haptik und schneller Verfügbarkeit. Als App verliert er sehr schnell seinen Reiz. Kuscheltiere machen als App ja auch wenig Sinn ;-)
+Nein. Schimpfolino ist ein externes Gerät mit eigener Haptik und schneller Verfügbarkeit. Als App verliert er sehr schnell seinen Reiz. Kuscheltiere machen als App ja auch wenig Sinn und selbst Armbanduhren und Einkaufslisten aus Papier haben trotz Smartphone überlebt ;-)
 
 ### Ich habe Ideen für Schimpfwörter. Kann ich die einreichen?
 Sehr gerne. Aber bitte nicht einzeln, sondern gesammelt und nachgeprüft, ob es schon sie schon in den Listen existieren. Unter 5 x 2 nehme ich nichts an. Oder nur höchst ungern.  
