@@ -4,6 +4,7 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2024  
   
+* **09.08.2024** Eine FAQ-Seite wurde hinzugefügt.  
 * **07.08.2024** Das Wiki wurde für die finale Platinenversion angepasst.  
 * **28.07.2024** Ein Hinweis für Probleme mit fehlenden USB-Ports unter Linux wurde hinzugefügt.  
 * **09.07.2024** Ein Hinweis zur Selbstentladung der Batterien wurde hinzugefügt.  
