@@ -11,7 +11,7 @@ Die Grundlage das Schimpfolinos. Auf der **Vorderseite** werden das Display und 
   
 Wo gibt es die Platinen? Wer ein wenig Zeit hat, bekommt für sehr wenig Geld einen kleinen Satz Platinen in China, z.B. bei [JLCPB](http://jlcpcb.com). Der Versand dauert natürlich einer Weile. Heimische Anbieter können natürlich nicht mit solchen Preisen konkurrieren, einige sind aber dennoch günstig und schnell, z.B. [Aisler](https://aisler.net/). 
   
-Die Bestellung ist leicht: die Datei **gerber.zip** aus dem Verzeichnis ``` schematics/ ``` auf der jeweiligen Webseite hochladen und es folgt prompt ein Angebot. Wer sich damit schwer tut, kann mich auch kontaktieren. Ich habe immer eine andvoll Platinen auf Vorrat.  
+Die Bestellung ist leicht: die Datei **gerber.zip** aus dem Verzeichnis ``` schematics/ ``` auf der jeweiligen Webseite hochladen und es folgt prompt ein Angebot. Wer sich damit schwer tut, kann mich auch kontaktieren. Ich habe immer eine Handvoll Platinen auf Vorrat.  
 
 ### ATtiny, EEPROM, Sockel
 ![Chips](https://www.nikolairadke.de/schimpfolino/chips.jpg)  
