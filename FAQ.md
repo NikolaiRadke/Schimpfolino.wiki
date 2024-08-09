@@ -1,5 +1,11 @@
 # FAQ - Häufig gestellte Fragen
 
+### Ich habe manchmal komische Zeichen statt Wörter! Was ist da los?  
+Selten kommt es beim Beschreiben des EEPROMs zu fehlern. Einfach nochmal neu beschreiben.  
+
+### Er geht einfach so aus oder manchmal nicht an.  
+Das Batteriefach ist nicht übermäßig stabil und kann ausleiern. Am besten die Batterie mit einem Streifen transparenten Klebefilm fixieren. Deckel drauf, sieht keiner.  
+
 ### Das Display ist quadratisch. Es gibt auch schmalere Displays, die zweizeilig sind.
 Das ist richtig, die sind aber schwerer verfügbar und oftmals zu verschieden. Das verwendete SSD1306 0,96 Zoll Display ist schnell und einfach zu bekommen.  
   
