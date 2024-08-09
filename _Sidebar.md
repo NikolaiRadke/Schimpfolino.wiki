@@ -12,6 +12,7 @@
 [Gehäuse](Gehaeuse)  
 [Mitmachen!](Mitmachen)  
 [Danke](Danke)  
+[FAQ](FAQ)  
 
 *Fotos: Nikolai Radke*  
   
