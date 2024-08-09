@@ -1,0 +1,21 @@
+#FAQ - Häufig gestellte Fragen
+
+### Das Display ist viereckig. Es gibt auch schmalere Displays, die zweizeilig sind.
+Das ist richtig, die sind aber schwerer verfügbar und oftmals zu verschieden. Das verwendete SSD1306 0,96 Zoll Display ist schnell und einfach zu bekommen.  
+  
+### Mein Display funktioniert nicht. Warum?
+Oftmals werden bei Online-Händlern auch Displays mit SH1106-Chipsatz verkauft, obwohl sie anders beschrieben sind. Das ist ärgerlich, kann aber passieren.  
+
+### Warum wird kein ESP32 miit Wifi und Farbdisplay verwendet?
+Gegenfrage: Warum wurde kein Macbook Pro verwendet?  
+  
+### Gibt es Schimpfolino auch als App?
+Nein. Schimpfolino ist ein externes Gerät mit eigener Haptik und schneller Verfügbarkeit. Als App verliert er sehr schnell seinen Reiz. Kuscheltiere machen als App ja auch wenig Sinn ;-)
+
+### Ich habe Ideen für Schimpfwörter. Kann ich die einreichen?
+Sehr gerne. Aber bitte nicht einzeln, sondern gesammelt und nachgeprüft, ob es schon sie schon in den Listen existieren. Unter 5 x 2 nehme ich nichts an. Oder nur höchst ungern.  
+
+### Wäre es nicht toll, wenn er wie Nokolino sprechen könnte?
+Ja klar - aber unfassbar aufwändig. Sprachmodule klingen furchtbar und mit menschlicher Sprache müsste alles von menschlichen SprecherInnen eingesprochen werden, was teuer ist. Es wäre andere Hardware nötig und es wäre damit ein vollkommen anderes Gerät. Und nein, KI-Sprache ist KEIN gleichwertiger Ersatz. 
+  
+Aber bauen würde ich sowas schon gerne... Vielleicht in Zukunft.  
