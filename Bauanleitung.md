@@ -23,7 +23,7 @@ Jetzt werden die Chips in die Sockel mit **Markierung** nach **unten** gesetzt. 
 
 ![Oben](https://www.nikolairadke.de/schimpfolino/schimpfolino_nackt_3.png) ![Hinten](https://www.nikolairadke.de/schimpfolino/schimpfolino_hinten_3.png)  
 
-**Fertig.**  
+**Fertig.** Schick, nicht wahr?  
 
 ## Weiter?
 
