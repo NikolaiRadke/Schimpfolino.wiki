@@ -1,6 +1,6 @@
 # FAQ - Häufig gestellte Fragen
 
-### Das Display ist viereckig. Es gibt auch schmalere Displays, die zweizeilig sind.
+### Das Display ist quadratisch. Es gibt auch schmalere Displays, die zweizeilig sind.
 Das ist richtig, die sind aber schwerer verfügbar und oftmals zu verschieden. Das verwendete SSD1306 0,96 Zoll Display ist schnell und einfach zu bekommen.  
   
 ### Mein Display funktioniert nicht. Warum?
