@@ -7,7 +7,7 @@ Das ist richtig, die sind aber schwerer verfügbar und oftmals zu verschieden. D
 Oftmals werden bei Online-Händlern auch Displays mit SH1106-Chipsatz verkauft, obwohl sie anders beschrieben sind. Das ist ärgerlich, kann aber passieren.  
 
 ### Warum wird kein ESP32 miit Wifi und Farbdisplay verwendet?
-Gegenfrage: Warum wird kein Macbook Pro verwendet? Minimalismus ist der Schlüssel zur Antwort.    
+Gegenfrage: warum wird kein Macbook Pro verwendet? Minimalismus ist der Schlüssel zur Antwort.    
   
 ### Gibt es Schimpfolino auch als App?
 Nein. Schimpfolino ist ein externes Gerät mit eigener Haptik und schneller Verfügbarkeit. Als App verliert er sehr schnell seinen Reiz. Kuscheltiere machen als App ja auch wenig Sinn ;-)
