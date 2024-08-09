@@ -13,7 +13,7 @@ Gegenfrage: warum wird kein Macbook Pro verwendet? Minimalismus ist der Schlüss
 Nein. Schimpfolino ist ein externes Gerät mit eigener Haptik und schneller Verfügbarkeit. Als App verliert er sehr schnell seinen Reiz. Kuscheltiere machen als App ja auch wenig Sinn und selbst Armbanduhren und Einkaufslisten aus Papier haben trotz Smartphone überlebt ;-)
 
 ### Ich habe Ideen für Schimpfwörter. Kann ich die einreichen?
-Sehr gerne. Aber bitte nicht einzeln, sondern gesammelt und nachgeprüft, ob sie schon in den Listen existieren. Unter 5 x 2 nehme ich nichts an. Oder nur höchst ungern.  
+Sehr gerne. Aber bitte nicht einzeln, sondern gesammelt und nachgeprüft, ob sie schon in den Listen existieren. Unter 5 x 2, also mindestens zwei Wörter für jede der fünf Listen, nehme ich nichts an. Oder nur höchst ungern.  
   
 ### Kann Schimpfolino auch eine Schimpfolina oder ganz anders sein?   
 Natürlich. Namen und Pronomen sind frei wählbar. Ich habe mich für Schimpfolino entschieden, analog zu Nokolino. 
