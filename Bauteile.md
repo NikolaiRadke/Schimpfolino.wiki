@@ -46,7 +46,7 @@ Zur Bedienung braucht Schimpfolino einen **6 x 6 mm Kurzhubtaster**. Sollte er i
 ### Batterie und Fach
 ![Batterie](https://www.nikolairadke.de/schimpfolino/batterie.jpg)  
   
-Das Batteriefach ist ein preisgünstiges Standardbauteil mit **20 mm* Pinabstand. Darauf achten, dass es sich leicht befüllen lässt, sollte Schimpfolino eine harte Haut bekommen. Die passende Batterie ist eine **CR2032**, die es wirklich überall zu kaufen gibt und lange hält.  
+Das Batteriefach ist ein preisgünstiges Standardbauteil mit **20 mm** Pinabstand. Darauf achten, dass es sich leicht befüllen lässt, sollte Schimpfolino eine harte Haut bekommen. Die passende Batterie ist eine **CR2032**, die es wirklich überall zu kaufen gibt und lange hält.  
 
 ### Klebepad
 Ein Foto spare ich mir - weißes Pad auf weißen Grund. Ein doppelseitiges Klebepad, z.B. von einer bekannten Firma mit drei M im Namen. Braucht eine Stärke von **3 mm**, die Maße können mit einer Schere auf ca. **25 mm x 15 mm** gestutzt werden. Natürlich geht auch Montageband o.ä., es kann aber auch etwas anderes sein. Es soll zur Abstützung des Displays zur Platine und zum Isolieren der Lötpins des Batteriefaches, das sonst die Displayrückseite berührt, dienen.
