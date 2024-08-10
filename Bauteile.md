@@ -41,7 +41,7 @@ Es sind auch Displays mit dem **SH1106**-Chipsatz erhältlich, die äußerlich n
 ### Taster  
 ![Taster](https://www.nikolairadke.de/schimpfolino/taster.jpg)
   
-Zur Bedienung braucht Schimpfolino einen **6x6mm Kurzhubtaster**. Sollte er in einem Gehäuse stecken, wie z.B. in der Variante in diesem Wiki mit Nokolino-Gehäuse, so sollte der Taster lang genug sein, um auch aus dem Gehäue ragen zu können. Dafür braucht es eine Höhe von **9,5 mm**. Ohne Gehäuse reicht auch ein flacher Taster.  
+Zur Bedienung braucht Schimpfolino einen **6 x 6 mm Kurzhubtaster**. Sollte er in einem Gehäuse stecken, wie z.B. in der Variante in diesem Wiki mit Nokolino-Gehäuse, so sollte der Taster lang genug sein, um auch aus dem Gehäue ragen zu können. Dafür braucht es eine Höhe von **9,5 mm**. Ohne Gehäuse reicht auch ein flacher Taster.  
 
 ### Batterie und Fach
 ![Batterie](https://www.nikolairadke.de/schimpfolino/batterie.jpg)  
