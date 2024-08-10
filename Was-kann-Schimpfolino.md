@@ -4,11 +4,11 @@ Ein Schimpfwortgenerator in einer beliebigen Hülle. Ein ATtiny, der auf Knopfdr
   
 ### Was ist daran so besonders?
   
-Berechtigte Frage. Display, ATtiny, EEPROM und ein Knopf - das ist in der Tat nichts besonderes. Aaaaaber: Die Idee macht es. Ein witziges, bei zig Probanden getestetes und als toll befundenes Gerät, das leicht zu bauen ist. Der wahre Schatz aber liegt im EEPROM: 8 kByte seltsame Wörter, das sind 800 Worte a zehn Zeichen, die allesamt witzig und dennoch jugendfrei und somit stilvoll sind. Wenige Bauteile, viele Wörter. Das konzentrierte Böse.
+Berechtigte Frage. Display, ATtiny, EEPROM und ein Knopf - das ist in der Tat nichts besonderes. Aaaaaber: Die Idee macht es. Ein witziges, bei zig Probanden getestetes und als toll befundenes Gerät, das leicht zu bauen ist. Der wahre Schatz aber liegt im EEPROM: rund 8 KByte seltsame Wörter, das sind 800 Worte a zehn Zeichen, die allesamt witzig und dennoch jugendfrei und somit stilvoll sind. Wenige Bauteile, viele Wörter. Das konzentrierte Böse.
 
 ### Kann ich eigene Worte hinzufügen oder ganz neue verwenden?
 
-Ja, das geht und wird im Kapitel [EEPROM](https://github.com/NikolaiRadke/Schimpfolino/wiki/EEPROM) beschrieben. Vorweg: Alles passt in einen 64kBit-Chip (8kb). Unterstützt werden bis zu 512kBit (64kb). Soviel passt in einen C64 und entspricht einer Kapazität von 6553 Wörtern. Eine ganze Menge, da ist Kreativität gefragt...
+Ja, das geht und wird im Kapitel [EEPROM](https://github.com/NikolaiRadke/Schimpfolino/wiki/EEPROM) beschrieben. Vorweg: Alles passt in einen 64 KBit-Chip (8 KB). Unterstützt werden bis zu 512 KBit (64 KB). Soviel passt in einen C64 und entspricht einer Kapazität von 6553 Wörtern. Eine ganze Menge, da ist Kreativität gefragt...
 
 ### Und die Batterie?
   
