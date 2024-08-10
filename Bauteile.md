@@ -24,7 +24,7 @@ Wer sich dafür interessiert oder ein paar Änderungen vornehmen möchte, kann d
 **24LC64**  
 Das Gehirn des Schimpfolinos. Ein **EEPROM**-Speicherchip, der über den **I2C-Bus** an an ATtiny angebunden wird. Das ist technisch zwar interessant, aber in erster Linie praktisch, da nur zwei Pins benötigt werden. Ein EEPROM kann wiederbeschrieben werden und behält auch ohne Strom den Speicher. Diese Art von Speicher wird auch z.B. in USB-Sticks verwendet.  
 
-Der 24LC64 besitzt **64 Kilobit** = 8 Kilobyte Speicher, das sind 8192 Byte. Schimpfolino benötigt 8000 Bytes für die Schimpfwörter plus 10 weitere Bytes, um Adressen zu speichern. Alles passt also hervorragend hinein. Wer mehr Wörter möchte (und alle 10 Millionen Kombinationen durchgeklickt hat), benötigt einen größeren Speicher, also einen 24LC128, 24LC256 oder gar einen 24LC512, was 32KByte Speicher entspricht. Es sind auch noch größere EEPROMs erhältlich, allerdings werden diese nicht von Schimpfolino unterstützt, da sie eine andere Adressierung benötigen. Zudem müssen den geneigten ErbauerInnen auch so viele Wörter einfallen.
+Der 24LC64 besitzt **64 Kilobit** = 8 Kilobyte Speicher, das sind 8192 Byte. Schimpfolino benötigt 8000 Bytes für die Schimpfwörter plus 10 weitere Bytes, um Adressen zu speichern. Alles passt also hervorragend hinein. Wer mehr Wörter möchte (und alle 10 Millionen Kombinationen durchgeklickt hat), benötigt einen größeren Speicher, also einen 24LC128, 24LC256 oder gar einen 24LC512, was 32 KByte Speicher entspricht. Es sind auch noch größere EEPROMs erhältlich, allerdings werden diese nicht von Schimpfolino unterstützt, da sie eine andere Adressierung benötigen. Zudem müssen den geneigten ErbauerInnen auch so viele Wörter einfallen.
 
 **Sockel**  
 Handelsübliche **DIP-8** Sockel mit, ja richtig geraten, acht Pins. Warum? Wenn die Software geändert werden oder die Schimpfwörter getauscht oder ergänzt werden sollen, geht das aufgelötet nur sehr sehr schlecht. Ca. 4 Cent pro Stück eröffnen ungeahnte Möglichkeiten.  
@@ -41,15 +41,15 @@ Es sind auch Displays mit dem **SH1106**-Chipsatz erhältlich, die äußerlich n
 ### Taster  
 ![Taster](https://www.nikolairadke.de/schimpfolino/taster.jpg)
   
-Zur Bedienung braucht Schimpfolino einen **6x6mm Kurzhubtaster**. Sollte er in einem Gehäuse stecken, wie z.B. in der Variante in diesem Wiki mit Nokolino-Gehäuse, so sollte der Taster lang genug sein, um auch aus dem Gehäue ragen zu können. Dafür braucht es eine Höhe von **9,5mm**. Ohne Gehäuse reicht auch ein flacher Taster.  
+Zur Bedienung braucht Schimpfolino einen **6x6mm Kurzhubtaster**. Sollte er in einem Gehäuse stecken, wie z.B. in der Variante in diesem Wiki mit Nokolino-Gehäuse, so sollte der Taster lang genug sein, um auch aus dem Gehäue ragen zu können. Dafür braucht es eine Höhe von **9,5 mm**. Ohne Gehäuse reicht auch ein flacher Taster.  
 
 ### Batterie und Fach
 ![Batterie](https://www.nikolairadke.de/schimpfolino/batterie.jpg)  
   
-Das Batteriefach ist ein preisgünstiges Standardbauteil mit **20mm* Pinabstand. Darauf achten, dass es sich leicht befüllen lässt, sollte Schimpfolino eine harte Haut bekommen. Die passende Batterie ist eine **CR2032**, die es wirklich überall zu kaufen gibt und lange hält.  
+Das Batteriefach ist ein preisgünstiges Standardbauteil mit **20 mm* Pinabstand. Darauf achten, dass es sich leicht befüllen lässt, sollte Schimpfolino eine harte Haut bekommen. Die passende Batterie ist eine **CR2032**, die es wirklich überall zu kaufen gibt und lange hält.  
 
 ### Klebepad
-Ein Foto spare ich mir - weißes Pad auf weißen Grund. Ein doppelseitiges Klebepad, z.B. von einer bekannten Firma mit drei M im Namen. Braucht eine Stärke von **3mm**, die Maße können mit einer Schere auf ca. **25mm x 15mm** gestutzt werden. Natürlich geht auch Montageband o.ä., es kann aber auch etwas anderes sein. Es soll zur Abstützung des Displays zur Platine und zum Isolieren der Lötpins des Batteriefaches, das sonst die Displayrückseite berührt, dienen.
+Ein Foto spare ich mir - weißes Pad auf weißen Grund. Ein doppelseitiges Klebepad, z.B. von einer bekannten Firma mit drei M im Namen. Braucht eine Stärke von **3 mm**, die Maße können mit einer Schere auf ca. **25 mm x 15 mm** gestutzt werden. Natürlich geht auch Montageband o.ä., es kann aber auch etwas anderes sein. Es soll zur Abstützung des Displays zur Platine und zum Isolieren der Lötpins des Batteriefaches, das sonst die Displayrückseite berührt, dienen.
 
 ## Auf geht's in die Monsterwerkstatt!
 Zunächst sollen ATtiny und das EEPROM beschrieben werden. Begonnen wird mit dem ATtiny [hier](ATtiny).
