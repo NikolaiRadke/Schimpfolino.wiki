@@ -17,7 +17,7 @@ Die Bestellung ist leicht: die Datei **gerber.zip** aus dem Verzeichnis ``` sche
 ![Chips](https://www.nikolairadke.de/schimpfolino/chips.jpg)  
 
 **ATtiny45/85**  
-Ein Microcontroller aus dem Hause Atmel, eng verwandt mit den **Arduinos**: Ebenso einfach zu programmieren, robust, stromsparend und sehr SEHR klein - ideal für ein kleines Monster oder andere kleinere Projekte. Schimpfolino braucht den **ATtiny85** (8kb Flash, 512 Bytes RAM, 512 Bytes EEPROM), oder den kleineren Bruder, der **ATtiny45** (4kb Flash, 256 Bytes RAM, 256 Bytes EEPROM). Der preisliche Unterschied liegt bei wenigen Cent. Wird auf ein EEPROM verzichtet (und somit auf viele Pöbelleien), wird ein ATtiny85 benötigt, da der Flashspeicher einen 4kB großen Wortschatz aufnehmen kann.  
+Ein Microcontroller aus dem Hause Atmel, eng verwandt mit den **Arduinos**: Ebenso einfach zu programmieren, robust, stromsparend und sehr SEHR klein - ideal für ein kleines Monster oder andere kleinere Projekte. Schimpfolino braucht den **ATtiny85** (8 KB Flash, 512 Bytes RAM, 512 Bytes EEPROM), oder den kleineren Bruder, der **ATtiny45** (4 KB Flash, 256 Bytes RAM, 256 Bytes EEPROM). Der preisliche Unterschied liegt bei wenigen Cent. Wird auf ein EEPROM verzichtet (und somit auf viele Pöbelleien), wird ein ATtiny85 benötigt, da der Flashspeicher einen 4 KB großen Wortschatz aufnehmen kann.  
   
 Wer sich dafür interessiert oder ein paar Änderungen vornehmen möchte, kann dies gerne (auf eigene Gefahr!) tun. Die Kompilierung der Schimpfolino-Software und das Flashen wird ausführlich auch für Programmierunkundige im späteren Kapitel [ATtiny programmieren](Attiny_programmieren) beschrieben. 
   
