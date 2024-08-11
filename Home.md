@@ -6,7 +6,7 @@ Das ist das Wiki zu **Schimpfolino**, dem handlichen und völlig unnützen Belei
 
 # Erschaffe eine mächtige Waffe!
   
-Wieder eine sachliche Debatte verloren, weil du kein Schimpfwort parat hattest? Oder blamiert, weil *Du Doofding* oder *Du Dingsääähm* einfach nicht zünden wollten? Ja, das ist schlimm. Schlimm schlimm schlimm. Vor allem, wenn der Konter umso mehr sitzt. Zeit, den Spieß umzudrehen! Werde unbesiegbar und habe immer eine Beleidung parat!  
+Wieder eine sachliche Debatte verloren, weil du kein Schimpfwort parat hattest? Oder blamiert, weil *Du Doofding* oder *Du Dingsääähm* einfach nicht zünden wollten? Ja, das ist schlimm. Schlimm schlimm schlimm. Vor allem, wenn der Konter umso mehr sitzt. Zeit, den Spieß umzudrehen! Werde unbesiegbar und habe immer von **12.288.000** möglichen Kombinationen eine Beleidung parat!  
 
 Schimpfolino besteht aus einem Display und einem Knopf und ist sofort einsatzbereit. Kein Schnicknack. Handlich, klein, batteriesparend und sehr leicht zu bauen. Und **kindgerecht** sind seine Beleidigungen auch, obwohl er so ein Halunke ist!  
 
