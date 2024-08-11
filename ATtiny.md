@@ -9,7 +9,7 @@ Wer sich nicht auskennt und keinen entsprechenden Programmer zur Hand hat, dem o
   
 Zunächst muss die ATtiny-Unterstützung installiert werden.  
   
-1. Unter ``` Datei > Einstellungen ``` im Feld ``` Zusätzliche Bordverwalter-URLs ``` folgende URL eingetragen werden:
+1. Unter ``` Datei > Einstellungen ``` soll im Feld ``` Zusätzliche Bordverwalter-URLs ``` folgende URL eingetragen werden:
   
 ``` http://drazzy.com/package_drazzy.com_index.json ```  
   
