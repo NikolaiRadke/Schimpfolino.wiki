@@ -67,7 +67,7 @@ Den Sketch des Vertrauens in der IDE öffnen. Mit ``` Sketch -> Mit Programmer h
     
 Die Software ist mit meines Erachtens monstertypisch böse genug und muss nicht verändert oder angepasst werden.  
     
-Das Hochladen funktioniert natürlich auch mit jedem anderen Sketch. Wer mag, kann sich auch an dem Atmel-Winzling austoben und z.B. einen mächtigen Blink-Sketch (mit entsprechender Hardware) ausprobieren. Ansonsten kann die Verbindung nun getrennt und der ATtiny entfernt werden. 
+Das Hochladen funktioniert natürlich auch mit jedem anderen Sketch. Wer mag, kann sich auch an dem AVR-Winzling austoben und z.B. einen mächtigen Blink-Sketch (mit entsprechender Hardware) ausprobieren. Ansonsten kann die Verbindung nun getrennt und der ATtiny entfernt werden. 
   
 ## Hinweise für Linux-Nutzer
 Bei einigen Debian-basierten Distributionen wie Ubuntu oder Mint kann eine Fehlermeldung beim Hochladen des Sketches auf den Attiny auftreten:  
