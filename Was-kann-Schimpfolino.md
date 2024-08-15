@@ -14,7 +14,7 @@ Ja, das geht und wird im Kapitel [EEPROM](https://github.com/NikolaiRadke/Schimp
   
 Im Schimpfolino verrichtet eine CR2032-Batterie (ca. 230 mAh) den Dienst. Im Standby braucht Schimpfolino ca. 300 nA. Da hält die Batterie alleine schon ca. 87 Jahre. Im Betrieb braucht er 1,7 mA. Knopfzellen sind für kleine Ströme ausgelegt. Bei einer CR2032 sind es 0,2 mA. Mit stärkerer Belasting sinkt die Kapiztät. Bei 1,7 mA sind es noch etwa 140 mAh. Schimpfolino kann also fast 3 1/2 Tage pausenlos schimpfen.  
   
-Ja, die Batterie. Sie würde lange halten, wenn da nicht die Selbstentladung wäre. Etwas teurere Modelle haben eine Selbstenladungsrate von weniger als 1 % pro Jahr, günstige Batterien vom Discounter geben nach zwei bis fünf Jahren auf. Diese Wahl wird gerne weitergereicht.  
+Ja, die Batterie. Sie würde lange halten, wenn da nicht die Selbstentladung wäre. Etwas teurere Modelle haben eine Selbstenladungsrate von weniger als 1 % pro Jahr, günstige Batterien vom Discounter geben deutlich früher auf. Diese Wahl wird gerne weitergereicht.  
   
 ## Weiter geht's
   
