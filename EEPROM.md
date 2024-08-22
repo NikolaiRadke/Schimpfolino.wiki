@@ -1,6 +1,6 @@
 # EEPROM flashen
 
-Nachdem Schimpfolinos ATtiny-Hirn programmiert wurde, soll nun das EEPROM, also sein Gedächnis, gefüllt werden, mit 800 völlig sinnfreien Wörtern. Dazu muss der **24LC64** mit dem **Arduino** aus dem vorherigen Kapitel verbunden werden. Also genau wie eben, nur ganz anders. Und ohne Elko.  
+Nachdem Schimpfolinos ATtiny-Hirn programmiert wurde, soll nun das EEPROM, also sein Gedächnis, gefüllt werden, mit 800 völlig sinnfreien Wörtern. Dazu muss der **24AA64** mit dem **Arduino** aus dem vorherigen Kapitel verbunden werden. Also genau wie eben, nur ganz anders. Und ohne Elko.  
 
 Benötigt wird also:
 * Der Sketch **eeprom_writer.ino**.
@@ -30,7 +30,7 @@ Fertig. So einfach ist das.
 
 ### Dateistruktur von eeprom?.txt
 
-Wer eigene Wörter erstellen oder hinzufügen will, sofern das EEPROM Platz hat und groß genug ist, geht wie folgt vor: Jedes Wort hat genau **zehn Zeichen**, bei kürzeren Wörtern ist das Auffüllen mit Leerzeichen Pflicht! Einfach alle hintereinander wegschreiben. der Sketch wird die Anzahl automatisch berechnen und diese im EEPROM speichern. Das letzte Zeichen einer Datei muss ein **!** sein. Die Bearbeitung muss mit einem Texteditor erfolgen, eine Textverarbeitung geht nicht.    
+Wer eigene Wörter erstellen oder hinzufügen will, sofern das EEPROM Platz hat und groß genug ist, geht wie folgt vor: Jedes Wort hat genau **zehn Zeichen**, bei kürzeren Wörtern ist das Auffüllen mit Leerzeichen Pflicht! Einfach alle hintereinander weg schreiben. der Sketch wird die Anzahl automatisch berechnen und diese im EEPROM speichern. Das letzte Zeichen einer Datei muss ein **!** sein. Die Bearbeitung muss mit einem Texteditor erfolgen, eine Textverarbeitung geht nicht.    
   
 Deutsche Umlaute müssen umgewandelt werden. Es sind nur Kleinbuchstaben möglich:
 **ä** -> **#** | **ö** -> **$** | **ü** -> **%** | **ß** -> *  
