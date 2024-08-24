@@ -1,6 +1,6 @@
 # EEPROM flashen
 
-Nachdem Schimpfolinos ATtiny-Hirn programmiert wurde, soll nun das EEPROM, also sein Gedächnis, gefüllt werden, mit 800 völlig sinnfreien Wörtern. Dazu muss der **24AA64** (alternativ 24LC64, woe im Bild) mit dem **Arduino** aus dem vorherigen Kapitel verbunden werden. Also genau wie eben, nur ganz anders. Und ohne Elko.  
+Nachdem Schimpfolinos ATtiny-Hirn programmiert wurde, soll nun das EEPROM, also sein Gedächnis, gefüllt werden, mit 800 völlig sinnfreien Wörtern. Dazu muss der **24AA64** (alternativ 24LC64, wie im Bild) mit dem **Arduino** aus dem vorherigen Kapitel verbunden werden. Also genau wie eben, nur ganz anders. Und ohne Elko.  
 
 Benötigt wird also:
 * Der Sketch **eeprom_writer.ino**.
