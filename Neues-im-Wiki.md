@@ -4,6 +4,7 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2024  
   
+* **24.08.2024** Als EEPROM wird nun ein **24AAXX** verwendet, um die Batteriekapazität besser zu nutzen.  
 * **15.08.2024** Ergänzungen zur Batterieentladung wurden hinzugefügt.
 * **09.08.2024** Eine FAQ-Seite wurde hinzugefügt.  
 * **07.08.2024** Das Wiki wurde für die finale Platinenversion angepasst.  
