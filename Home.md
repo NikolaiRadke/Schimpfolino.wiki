@@ -1,7 +1,7 @@
 # ![Schimpfolino](http://www.nikolairadke.de/schimpfolino/schimpfolino_back.jpg)  
 Das ist das Wiki zu **Schimpfolino**, dem handlichen und völlig unnützen Beleidigungs-Gadget. Hier sind alle Informationen und Anleitungen, wie ein eigener Schimpfolino gebaut werden kann, zu finden.  
 
-**24.08.2024** Als EEPROM wird nun ein **24AAXX** verwendet, um die Batteriekapazität besser zu nutzen.  
+**06.09.2024** Es werden nun große Umlaute unterstützt.  
 -- Mehr Neues? [Hier.](https://github.com/NikolaiRadke/Schimpfolino/wiki/Neues-im-Wiki)   
 
 # Erschaffe eine mächtige Waffe!
