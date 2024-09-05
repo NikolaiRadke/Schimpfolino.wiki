@@ -5,7 +5,7 @@ Nachdem Schimpfolinos ATtiny-Hirn programmiert wurde, soll nun das EEPROM, also 
 Benötigt wird also:
 * Der Sketch **eeprom_writer.ino**.
 * Ein Arduino Uno/Nano/Wasauchimmer.
-* Eine serielle Terminalsoftware, z.B. *Tera Term* (Windows) oder *CuteCom* (Linux).
+* Eine serielle Terminalsoftware, z.B. *RealTerm* (Windows) oder *CuteCom* (Linux).
 
 ### Den Arduino mit dem EEPROM verbinden
 
