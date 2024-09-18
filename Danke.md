@@ -20,5 +20,5 @@ Verwenderte Ressourcen:
 - **Gimp 2.10.32** - [Gimp](https://www.gimp.org) 
 - **Fritzing 0.9.6** - [Fritzing](https://fritzing.org)  
 
-### Offene Fragen?
+## Offene Fragen?
 Hier gibt es Antworten: [FAQ](FAQ)  
