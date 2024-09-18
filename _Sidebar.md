@@ -13,7 +13,7 @@
 [Mitmachen!](Mitmachen)  
 [Danke](Danke)  
 [FAQ](FAQ)  
-[Schimpfolino in der Make](Make)
+[Schimpfolino im Make Magazin](Make)
 
 *Fotos: Nikolai Radke*  
   
