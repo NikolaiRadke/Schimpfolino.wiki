@@ -31,3 +31,5 @@ Natürlich. Namen und Pronomen sind frei wählbar. Ich habe mich für Schimpfoli
 Ja klar - aber unfassbar aufwändig. Sprachmodule klingen furchtbar und mit menschlicher Sprache müsste alles von professionellen SprecherInnen eingesprochen werden, was teuer ist. Es wäre andere Hardware nötig und es wäre damit ein vollkommen anderes Gerät. Und nein, KI-Sprache ist KEIN gleichwertiger Ersatz. Texte ohne innere Haltung gesprochen sind leer.  
   
 Aber bauen würde ich sowas schon gerne... Vielleicht in Zukunft.  
+  
+Lust auf mehr? Gibt es hier: [Schimpfolino im Make Magazin](Make)
