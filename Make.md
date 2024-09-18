@@ -1,4 +1,4 @@
-#Schimpfolino im Make Magazin
+# Schimpfolino im Make Magazin
 
 In drei Ausgaben erscheint Schimpfolino in Deutschlands gefährlichstem DIY-Magazin. Dort wird näher ins Detail gegangen und Techniken für eigene Projekte vorgestellt, z.B. der Schimpfwortgenerator und das Einrichten eines Schimpfolinos auf dem Steckbrett. Schimpfolino folgt also seinem Bruder im Geiste, dem Noko in die Welt der Fachliteratur für Freunde ungewöhnlicher (und mitunter unnützer) Erfindungen.
   
