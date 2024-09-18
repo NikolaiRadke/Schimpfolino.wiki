@@ -12,7 +12,7 @@ Das ist richtig, die sind aber schwerer verfügbar und oftmals zu verschieden. D
 ### Mein Display funktioniert nicht. Warum?
 Oftmals werden bei Online-Händlern auch Displays mit SH1106-Chipsatz verkauft, obwohl sie anders beschrieben sind. Das ist ärgerlich, kann aber passieren.  
 
-### Warum wird kein ESP32 miit Wifi und Farbdisplay verwendet?
+### Warum wird kein ESP32 mit Wifi und Farbdisplay verwendet?
 Gegenfrage: warum wird kein Macbook Pro verwendet? Minimalismus ist der Schlüssel zur Antwort.  
   
 ### Warum gibt es zwei Programmversionen, wenn die größere Variante mit eigenen Wortlisten auch mit EEPROM läuft?  
