@@ -5,7 +5,7 @@ Ein Danke geht an:
 * **Elise Lindner** - für lustige Wörter.
 * **Elisabeth Seidl** - für Grafiken.  
 * **Jan Fanslau** - Filament und ein paar Ideen.
-* **Marcus Hansson** - vom Make-Magazin, Schimpfolinos begleitender Redakteur.
+* **Marcus Hansson** - vom Make Magazin, Schimpfolinos begleitender Redakteur.
   
 Verwenderte Ressourcen:  
   
