@@ -44,7 +44,7 @@ Natürlich ist es möglich, zunächst alle relevanten Teile gemäß Schaltplan *
 * Ein Steckbrett (Breadboard)
 * Dupond-Stecker
 * Ein 10 uF Elko
-* Optional: Ein 4,7 kOhm Widerstand  
+* Optional: Ein 2 kOhm Widerstand  
 
 Und hier gehts [los](Was-kann-Schimpfolino).  
 
