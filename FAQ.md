@@ -32,4 +32,5 @@ Ja klar - aber unfassbar aufwändig. Sprachmodule klingen furchtbar und mit mens
   
 Aber bauen würde ich sowas schon gerne... Vielleicht in Zukunft.  
   
-Lust auf mehr? Gibt es hier: [Schimpfolino im Make Magazin](Make)
+## Lust auf mehr? 
+Gibt es hier: [Schimpfolino im Make Magazin](Make)
