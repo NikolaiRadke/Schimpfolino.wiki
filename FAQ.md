@@ -1,7 +1,7 @@
 # FAQ - Häufig gestellte Fragen
 
 ### Ich habe manchmal komische Zeichen statt Wörter! Was ist da los?  
-Selten kommt es beim Beschreiben des EEPROMs zu fehlern. Einfach nochmal neu beschreiben.  
+Selten kommt es beim Beschreiben des EEPROMs zu Fehlern. Einfach nochmal neu beschreiben.  
 
 ### Er geht einfach so aus oder manchmal nicht an.  
 Das Batteriefach ist nicht übermäßig stabil und kann ausleiern. Am besten die Batterie mit einem Streifen transparenten Klebefilm fixieren. Deckel drauf, sieht keiner.  
