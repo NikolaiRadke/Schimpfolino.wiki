@@ -60,5 +60,7 @@ Und hier gehts [los](Was-kann-Schimpfolino).
 [Mitmachen!](Mitmachen)  
 [Danke](Danke)  
 [FAQ](FAQ)  
+[Schimpfolino im Make Magazin](Make)  
+
 
   
