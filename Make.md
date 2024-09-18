@@ -4,4 +4,10 @@ In drei Ausgaben erscheint Schimpfolino in Deutschlands gefährlichstem DIY-Maga
   
 ### (5/2024) Der Schimpfroboter 
 ![Make 5/2024](http://www.nikolairadke.de/schimpfolino/schimpfolino_make_1.jpg)![Make 5/2024](http://www.nikolairadke.de/schimpfolino/schimpfolino_make_1_cover.jpg)  
+* Schimpfolino wird vorgestellt  
+* Der Schimpfwortgenerator  
+* Zufallszahlen  
+* Einen ATtiny25/45/85 flashen  
+* Schimpfolino auf dem Steckbrett  
+
     
