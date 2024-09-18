@@ -4,7 +4,7 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2024  
   
-* **18.09.2024** Artikel 1 von 3 erscheint am 18.09.2024 in der Make 5/2024.  
+* **18.09.2024** Artikel 1 von 3 erscheint heute in der Make 5/2024.  
 * **06.09.2024** Es werden nun große Umlaute unterstützt.  
 * **24.08.2024** Als EEPROM wird nun ein **24AAXX** verwendet, um die Batteriekapazität besser zu nutzen.  
 * **15.08.2024** Ergänzungen zur Batterieentladung wurden hinzugefügt.
