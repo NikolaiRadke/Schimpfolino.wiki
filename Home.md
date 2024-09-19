@@ -27,7 +27,7 @@ Natürlich ist es möglich, zunächst alle relevanten Teile gemäß Schaltplan *
 * Linux oder Windows (Mac kann mangels Mac nicht getestet werden)  
 * Arduino IDE 1.6.6 oder neuer 
 * ATTinyCore von Spence Konde    
-* Serial Terminal Software, z.B. RealTerm (Windows) oder CuteCom (Linux)
+* Serial Terminal Software, z.B. CoolTerm (Windows) oder CuteCom (Linux)
 * Optional: Cura (oder anderen Slicer) zum Drucken des Gehäuses
 
 ### Benötigtes Werkzeug:
