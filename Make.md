@@ -9,5 +9,7 @@ In drei Ausgaben erscheint Schimpfolino in Deutschlands gefährlichstem DIY-Maga
 * Zufallszahlen  
 * Einen ATtiny25/45/85 flashen  
 * Schimpfolino auf dem Steckbrett  
+  
+Artikel 2 erscheint in **Make 6/2024**, Artikel 3 in **Make 1/2025**
 
     
