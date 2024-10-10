@@ -51,9 +51,10 @@ Naja, eigentlich ist es gar kein Bootloader, die IDE nennt es nur so. Rein techn
 1. Den Arduino wieder mit dem PC verbinden. Unter ``` Werkzeuge > Port ``` ggf. wieder den verbundenen Port anpassen.
 2. Unter ``` Werkzeuge > Programmer > Arduino as ISP ``` einstellen.  
 3. Unter ``` Werkzeuge > Board > ATTinyCore > ATtiny25/45/85 (No bootloader) ``` einstellen.
-5. Unter ``` Werkzeuge > B.O.D. Level [...] B.O.D. Disabled (saves power) ``` auswählen.  
-4. Unter ``` Werkzeuge > Chip ``` nun ``` ATtiny85 ``` bzw. ``` ATtiny45 ``` auswählen.  
-4. Unter ``` Werkzeuge > Bootloader brennen ``` starten.  
+4. Unter ``` Werkzeuge > B.O.D. Level [...] > B.O.D. Disabled (saves power) ``` auswählen.  
+5. Unter ``` Werkzeuge > Chip ``` nun ``` ATtiny85 ``` bzw. ``` ATtiny45 ``` auswählen.  
+6. **Für V1.0X**: Unter ``` Werkzeuge > millis()/micros() > Disabled (saves flash) ``` auswählen.
+7. Unter ``` Werkzeuge > Bootloader brennen ``` starten.  
   
 Nach einigen Sekunden ist der Bootloader gebrannt und der ATtiny kann mit eigenen Sketchen bespielt werden.  
 
