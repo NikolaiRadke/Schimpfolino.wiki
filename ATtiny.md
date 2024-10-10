@@ -63,7 +63,7 @@ Nach einigen Sekunden ist der Bootloader gebrannt und der ATtiny kann mit eigene
 Jetzt fehlt noch der entsprechende Sketch, der jetzt installiert werden soll:
 * **Schimpfolino.ino**: Der Standardsketch mit für ATtiny45/85 mit EEPROM **(empfohlen)**.
 * **Schimpfolino_noeeprom.ino**: Nur für ATtiny85 mit 4,5 kByte großem Wortschatz **mit oder ohne EEPROM**.
-* **Schimpfolino_new.ino**: Neue Version für neue Techniken, kompatibel zur den alten Version.
+* **Schimpfolino_new.ino**: Neue Version für neue Techniken, kompatibel zur alten Version.
 * **Schimpfolono_eeprom_new.ino**: Das Gleiche mit Wortschatz.      
 
 Den Sketch des Vertrauens in der IDE öffnen. Mit ``` Sketch -> Mit Programmer hochladen ``` wird nun der ATtiny bespielt. Dabei sollten die LEDs das Arduinos hektisch blinken. Fertig.   
