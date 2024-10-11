@@ -18,7 +18,7 @@ Gegenfrage: warum wird kein Macbook Pro verwendet? Minimalismus ist der Schlüss
 ### Warum gibt es zwei Programmversionen, wenn die größere Variante mit eigenen Wortlisten auch mit EEPROM läuft?  
 Weil es dann nicht mehr in einen ATtiny45 passt. Geneigte NutzerInnen können so nicht im unteren zweistelligen Centbereich sparen. Darum. Sehr nerdy, ich weiß.  
 
-#### Und warum gibt es jetzt noch zwei weitere, neue Programmversionen?
+### Und warum gibt es jetzt noch zwei weitere, neue Programmversionen?
 V1.0 ist auf dem Stand der Make-Artikel. In V1.01 gibt es Änderungen, die vom Artikel abweichen, So wurde z.B. der Zufallsgenerator geändert. Die Funktion millis() wurde durch eine Timerabfrage ersetzt. So konnten über 180 Bytes eingespart werden.  
   
 ### Gibt es Schimpfolino auch als App?
