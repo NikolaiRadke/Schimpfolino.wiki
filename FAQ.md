@@ -17,9 +17,13 @@ Gegenfrage: warum wird kein Macbook Pro verwendet? Minimalismus ist der Schlüss
   
 ### Warum gibt es zwei Programmversionen, wenn die größere Variante mit eigenen Wortlisten auch mit EEPROM läuft?  
 Weil es dann nicht mehr in einen ATtiny45 passt. Geneigte NutzerInnen können so nicht im unteren zweistelligen Centbereich sparen. Darum. Sehr nerdy, ich weiß.  
+
+#### Und warum gibt es jetzt noch zwei weitere, neue Programmversionen?
+V1.0 ist auf dem Stand der Make-Artikel. In V1.01 gibt es Änderungen, die vom Artikel abweichen, So wurde z.B. der Zufallsgenerator geändert. Die Funktion millis() wurde durch eine Timerabfrage ersetzt. So konnten über 180 Bytes eingespart werden.  
   
 ### Gibt es Schimpfolino auch als App?
-Nein. Schimpfolino ist ein externes Gerät mit eigener Haptik und schneller Verfügbarkeit. Als App verliert er sehr schnell seinen Reiz. Kuscheltiere machen als App ja auch wenig Sinn und selbst Armbanduhren und Einkaufslisten aus Papier haben trotz Smartphone überlebt ;-)
+Nein. Schimpfolino ist ein externes Gerät mit eigener Haptik und schneller Verfügbarkeit. Als App verliert er sehr schnell seinen Reiz. Kuscheltiere machen als App ja auch wenig Sinn und selbst Armbanduhren und Einkaufslisten aus Papier haben trotz Smartphone überlebt ;-)  
+**EDIT:** Doch! Gibt es! Mehr dazu bald.  
 
 ### Ich habe Ideen für Schimpfwörter. Kann ich die einreichen?
 Sehr gerne. Aber bitte nicht einzeln, sondern gesammelt und nachgeprüft, ob sie schon in den Listen existieren. Unter 5 x 2, also mindestens zwei Wörter für jede der fünf Listen, nehme ich nichts an. Oder nur höchst ungern.  
