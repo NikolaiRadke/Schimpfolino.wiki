@@ -4,6 +4,7 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2024  
   
+* **16.10.2024** Hinweis: Schimpfolino_noeeprom.ino **mit EEPROM** funktioniert wieder korrekt!  
 * **11.10.2024** Die FAQ wurden aktualisiert.  
 * **10.10.2024** Unterstützung für **V1.0X** Nach-Make-Versionen, die aber kompatibel sind.  
 * **18.09.2024** Artikel 1 von 3 erscheint heute in der Make 5/2024.  
