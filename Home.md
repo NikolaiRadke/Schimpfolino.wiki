@@ -1,7 +1,8 @@
 # ![Schimpfolino](http://www.nikolairadke.de/schimpfolino/schimpfolino_back.jpg)  
 Das ist das Wiki zu **Schimpfolino**, dem handlichen und völlig unnützen Beleidigungs-Gadget. Hier sind alle Informationen und Anleitungen, wie ein eigener Schimpfolino gebaut werden kann, zu finden.  
 
-* **16.10.2024** Hinweis: Schimpfolino_noeeprom.ino **mit EEPROM** funktioniert wieder korrekt!  
+* **17.10.2024** Hinweis: Die neuen V1.01 Versionen arbeiten nicht richtig. Es scheint ein Fehler in ATTinyCore oder sogar
+in der Hardware zu sein.  
 -- Mehr Neues? [Hier.](https://github.com/NikolaiRadke/Schimpfolino/wiki/Neues-im-Wiki)   
 
 # Erschaffe eine mächtige Waffe!
