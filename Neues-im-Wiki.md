@@ -4,8 +4,8 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2024  
   
-* **17.10.2024** Hinweis: Die neuen V1.01 Versionen arbeiten nicht richtig. Es scheint ein Fehler in ATTinyCore oder sogar
-in der Hardware zu sein.  
+* **18.10.2024** Die V1.01 Versionen funktionieren jetzt.
+* **17.10.2024** Hinweis: Die neuen V1.01 Versionen arbeiten nicht richtig.
 * **16.10.2024** Hinweis: Schimpfolino_noeeprom.ino **mit EEPROM** funktioniert wieder korrekt!  
 * **11.10.2024** Die FAQ wurden aktualisiert.  
 * **10.10.2024** Unterstützung für **V1.0X** Nach-Make-Versionen, die aber kompatibel sind.  
