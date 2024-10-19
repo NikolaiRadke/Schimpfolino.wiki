@@ -27,4 +27,4 @@ Jetzt werden die Chips in die Sockel mit **Markierung** nach **unten** gesetzt. 
 
 ## Weiter?
 
-Schimpfolino ist nun einsatzbereit. Momentan ist er klein, handlich, böse und somit alltagstauglich. Wenn es noch eine Hülle sein soll, um ihn noch gemeiner zu machen, so soll es [weitergehen](Gehaeuse).
+Schimpfolino ist nun einsatzbereit. Momentan ist er klein, handlich, böse und somit alltagstauglich. Wenn es noch eine Hülle sein soll, um ihn noch gemeiner zu machen, soll es so [weitergehen](Gehaeuse).
