@@ -6,6 +6,7 @@ Ein Danke geht an:
 * **Elisabeth Seidl** - für Grafiken.  
 * **Jan Fanslau** - Filament und ein paar Ideen.
 * **Marcus Hansson** - vom Make Magazin, Schimpfolinos begleitender Redakteur.
+* **MDecker** - Rechtschreibfehlerkorrekturen.  
   
 Verwenderte Ressourcen:  
   
