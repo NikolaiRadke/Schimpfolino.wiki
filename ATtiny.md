@@ -63,12 +63,16 @@ Nach einigen Sekunden ist der Bootloader gebrannt und der ATtiny kann mit eigene
 Jetzt fehlt noch der entsprechende Sketch, der jetzt installiert werden soll:
 * **Schimpfolino.ino**: Der Standardsketch mit für ATtiny45/85 mit EEPROM **(empfohlen)**.
 * **Schimpfolino_noeeprom.ino**: Nur für ATtiny85 mit 4,5 kByte großem Wortschatz **mit oder ohne EEPROM**.
-* **Schimpfolino_new.ino**: Neue Version für neue Techniken und 5x5 mehr Wörtern, kompatibel zur alten Version.
-* **Schimpfolono_eeprom_new.ino**: Das Gleiche mit Wortschatz.      
+* **Schimpfolino_new.ino**: Neue Version für neue Techniken, kompatibel zur alten Version.
+* **Schimpfolono_eeprom_new.ino**: Das Gleiche mit 5,5 kByte Wortschatz.      
 
 Den Sketch des Vertrauens in der IDE öffnen. Mit ``` Sketch -> Mit Programmer hochladen ``` wird nun der ATtiny bespielt. Dabei sollten die LEDs das Arduinos hektisch blinken. Fertig.   
     
-Die Software ist mit meines Erachtens monstertypisch böse genug und muss nicht verändert oder angepasst werden.  
+## Konfiguration
+  
+Die Software ist mit meines Erachtens monstertypisch böse genug und muss nicht verändert oder angepasst werden, außer es wird ein **SH1106 Display** verwendet. Dazu muss in der Datei **oled.h** 
+``` #define OLED_CS_SSD1306 ``` zu ``` //#define OLED_CS_SSD1306 ``` kommentiert und    
+``` //#define OLED_CS_SH1106 ``` zu ``` #define OLED_CS_SH1106 ``` unkommentiert werden.     
     
 Das Hochladen funktioniert natürlich auch mit jedem anderen Sketch. Wer mag, kann sich auch an dem AVR-Winzling austoben und z.B. einen mächtigen Blink-Sketch (mit entsprechender Hardware) ausprobieren. Ansonsten kann die Verbindung nun getrennt und der ATtiny entfernt werden. 
   
