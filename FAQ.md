@@ -10,7 +10,7 @@ Das Batteriefach ist nicht übermäßig stabil und kann ausleiern. Am besten die
 Das ist richtig, die sind aber schwerer verfügbar und oftmals zu verschieden. Das verwendete SSD1306 0,96 Zoll Display ist schnell und einfach zu bekommen.  
   
 ### Mein Display funktioniert nicht. Warum?
-Oftmals werden bei Online-Händlern auch Displays mit SH1106-Chipsatz verkauft, obwohl sie anders beschrieben sind. Das ist ärgerlich, kann aber passieren.  
+Oftmals werden bei Online-Händlern auch Displays mit SH1106-Chipsatz verkauft, obwohl sie anders beschrieben sind. Das ist ärgerlich, kann aber passieren. Ab V1.03 werden diese Displays unterstützt, dazu muss nur die Library oled.h angepasst werden.    
 
 ### Warum wird kein ESP32 mit Wifi und Farbdisplay verwendet?
 Gegenfrage: warum wird kein Macbook Pro verwendet? Minimalismus ist der Schlüssel zur Antwort.  
