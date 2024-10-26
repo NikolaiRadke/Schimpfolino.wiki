@@ -4,6 +4,7 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2024  
   
+* **26.10.2024** V1.03 unterstützt nun SH1106 Displays. Danke an Sebastian Völke.    
 * **18.10.2024** Die V1.01 Versionen funktionieren jetzt.
 * **17.10.2024** Hinweis: Die neuen V1.01 Versionen arbeiten nicht richtig.
 * **16.10.2024** Hinweis: Schimpfolino_noeeprom.ino **mit EEPROM** funktioniert wieder korrekt!  
