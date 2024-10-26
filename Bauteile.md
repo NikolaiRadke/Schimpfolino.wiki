@@ -38,7 +38,7 @@ Das **SD1306** Display ist 0,96 Zoll groß und leuchtet, dank **OLED**-Technik, 
 Auch dieses Bauteil wird, wie das EEPROM, über den **I2C-Bus** mit dem ATtiny verbunden, und zwar an den selben beiden Pins. Sie sind auch hierzulande preisgünstig zu bekommen.  
   
 **Achtung:**  
-Es sind auch Displays mit dem **SH1106**-Chipsatz erhältlich, die äußerlich nicht von denen mit **SDD1306** zu unterscheiden sind, aber nicht mit Schimpfolino funktionieren. Also genau hinschauen beim Kauf!  
+Es sind auch Displays mit dem **SH1106**-Chipsatz erhältlich, die äußerlich nicht von denen mit **SDD1306** zu unterscheiden sind. Sie werden mittlerweile unterstütz, allerdings muss die Konfiguration leicht angepasst werden. Siehe nächstes Kapitel.  
  
 ### Taster  
 ![Taster](https://www.nikolairadke.de/schimpfolino/taster.jpg)
