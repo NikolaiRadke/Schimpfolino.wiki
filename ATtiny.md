@@ -70,7 +70,7 @@ Den Sketch des Vertrauens in der IDE öffnen. Mit ``` Sketch -> Mit Programmer h
     
 ## Konfiguration
   
-Die Software ist mit meines Erachtens monstertypisch böse genug und muss nicht verändert oder angepasst werden, außer es wird ein **SH1106 Display** verwendet. Dazu muss in der Datei **oled.h** 
+Die Software ist mit meines Erachtens monstertypisch böse genug und muss nicht verändert oder angepasst werden, außer es wird ein **SH1106 Display** verwendet. Dazu muss in der Datei **oled.h**  
 ``` #define OLED_CS_SSD1306 ``` zu ``` //#define OLED_CS_SSD1306 ``` kommentiert und    
 ``` //#define OLED_CS_SH1106 ``` zu ``` #define OLED_CS_SH1106 ``` unkommentiert werden.     
     
