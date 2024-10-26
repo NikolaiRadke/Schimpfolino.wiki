@@ -7,7 +7,7 @@ Ein Danke geht an:
 * **Jan Fanslau** - Filament und ein paar Ideen.
 * **Marcus Hansson** - vom Make Magazin, Schimpfolinos begleitender Redakteur.
 * **MDecker** - Rechtschreibfehlerkorrekturen.  
-* **Sebastial Völke** - SH1106 Unterstützung.  
+* **Sebastian Völke** - SH1106 Unterstützung.  
   
 Verwenderte Ressourcen:  
   
