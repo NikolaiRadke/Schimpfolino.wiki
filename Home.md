@@ -1,7 +1,7 @@
 # ![Schimpfolino](http://www.nikolairadke.de/schimpfolino/schimpfolino_back.jpg)  
 Das ist das Wiki zu **Schimpfolino**, dem handlichen und völlig unnützen Beleidigungs-Gadget. Hier sind alle Informationen und Anleitungen, wie ein eigener Schimpfolino gebaut werden kann, zu finden.  
 
-* **26.10.2024** V1.03 unterstützt nun SH1106 Displays. Danke an Sebastian Völke.    
+* **27.10.2024** V1.1 unterstützt jetzt SH1106 Displays automatisch.  
   -- Mehr Neues? [Hier.](https://github.com/NikolaiRadke/Schimpfolino/wiki/Neues-im-Wiki)   
 
 # Erschaffe eine mächtige Waffe!
