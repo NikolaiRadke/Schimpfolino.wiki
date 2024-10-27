@@ -67,13 +67,9 @@ Jetzt fehlt noch der entsprechende Sketch, der jetzt installiert werden soll:
 * **Schimpfolono_eeprom_new.ino**: Das Gleiche mit 5,5 kByte Wortschatz.      
 
 Den Sketch des Vertrauens in der IDE öffnen. Mit ``` Sketch -> Mit Programmer hochladen ``` wird nun der ATtiny bespielt. Dabei sollten die LEDs das Arduinos hektisch blinken. Fertig.   
-    
-## Konfiguration
   
-Die Software ist mit meines Erachtens monstertypisch böse genug und muss nicht verändert oder angepasst werden, außer es wird ein **SH1106 Display** verwendet. Dazu muss in der Datei **oled.h**  
-``` #define OLED_CS_SSD1306 ``` zu ``` //#define OLED_CS_SSD1306 ``` kommentiert und    
-``` //#define OLED_CS_SH1106 ``` zu ``` #define OLED_CS_SH1106 ``` unkommentiert werden.     
-    
+Die Software ist mit meines Erachtens monstertypisch böse genug und muss nicht verändert oder angepasst werden.
+
 Das Hochladen funktioniert natürlich auch mit jedem anderen Sketch. Wer mag, kann sich auch an dem AVR-Winzling austoben und z.B. einen mächtigen Blink-Sketch (mit entsprechender Hardware) ausprobieren. Ansonsten kann die Verbindung nun getrennt und der ATtiny entfernt werden. 
   
 ## Hinweise für Linux-Nutzer
