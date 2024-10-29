@@ -7,7 +7,7 @@ Ein Danke geht an:
 * **Jan Fanslau** - Filament und ein paar Ideen.
 * **Marcus Hansson** - vom Make Magazin, Schimpfolinos begleitender Redakteur.
 * **MDecker** - Rechtschreibfehlerkorrekturen.  
-* **Sebastian Völke** - SH1106 Unterstützung.  
+* **Sebastian Völke** - SH1106 Unterstützung und fette Schrift.  
   
 Verwenderte Ressourcen:  
   
@@ -21,7 +21,8 @@ Verwenderte Ressourcen:
 - **Cura 5.7.1** - [UltiMaker](https://ultimaker.com/de/software/ultimaker-cura)
 - **Inkscape 1.1** - [Inkscape](https://inkscape.org)
 - **Gimp 2.10.32** - [Gimp](https://www.gimp.org) 
-- **Fritzing 0.9.6** - [Fritzing](https://fritzing.org)  
+- **Fritzing 0.9.6** - [Fritzing](https://fritzing.org)
+- **ChatGPT** - [OpenAi](https://chatopenai.de/)    
 
 ## Offene Fragen?
 Hier gibt es Antworten: [FAQ](FAQ)  
