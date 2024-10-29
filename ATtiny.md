@@ -58,18 +58,18 @@ Naja, eigentlich ist es gar kein Bootloader, die IDE nennt es nur so. Rein techn
   
 Nach einigen Sekunden ist der Bootloader gebrannt und der ATtiny kann mit eigenen Sketchen bespielt werden.  
 
-## Schimpfolino-Firmware flashen
+## Schimpfolino-Firmware einrichten und flashen
 
 Jetzt fehlt noch der entsprechende Sketch, der jetzt installiert werden soll:
 * **Schimpfolino.ino**: Der Standardsketch mit für ATtiny45/85 mit EEPROM **(empfohlen)**.
 * **Schimpfolino_noeeprom.ino**: Nur für ATtiny85 mit 4,5 kByte großem Wortschatz **mit oder ohne EEPROM**.
 * **Schimpfolino_new.ino**: Neue Version für neue Techniken, kompatibel zur alten Version.
 * **Schimpfolono_eeprom_new.ino**: Das Gleiche mit 5,5 kByte Wortschatz.      
-
+  
+Die Software ist mit meines Erachtens monstertypisch böse genug und muss nicht verändert oder angepasst werden. Wer allerdings eine **fette Schriftart** bevorzugt, entfernt bei ´´´ // #define bold ´´´ die Kommentarstriche am Angang der Zeile.  
+  
 Den Sketch des Vertrauens in der IDE öffnen. Mit ``` Sketch -> Mit Programmer hochladen ``` wird nun der ATtiny bespielt. Dabei sollten die LEDs das Arduinos hektisch blinken. Fertig.   
   
-Die Software ist mit meines Erachtens monstertypisch böse genug und muss nicht verändert oder angepasst werden.
-
 Das Hochladen funktioniert natürlich auch mit jedem anderen Sketch. Wer mag, kann sich auch an dem AVR-Winzling austoben und z.B. einen mächtigen Blink-Sketch (mit entsprechender Hardware) ausprobieren. Ansonsten kann die Verbindung nun getrennt und der ATtiny entfernt werden. 
   
 ## Hinweise für Linux-Nutzer
