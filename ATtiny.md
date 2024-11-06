@@ -1,8 +1,6 @@
 # Den ATtiny flashen
 Schimpfolinos böses, durchtriebenes Hirn, ein **ATtiny85** oder der (unwesentlich) preisgünstigere **ATtiny45**, muss natürlich vorher mit der Software beschrieben werden.  
-
-
-
+  
 Wer sich nicht auskennt und keinen entsprechenden Programmer zur Hand hat, dem oder der sei hier geholfen: Der ATtiny lässt sich mit Hilfe eines **Arduinos**, **Arduino-IDE** und eines **10 µF-Elkos** leicht programmieren.
 
 ### Arduino-IDE vorbereiten  
@@ -62,7 +60,7 @@ Nach einigen Sekunden ist der Bootloader gebrannt und der ATtiny kann mit eigene
 
 Jetzt fehlt noch der entsprechende Sketch, der jetzt installiert werden soll:
 * **Schimpfolino.ino**: Der Standardsketch mit für ATtiny45/85 mit EEPROM aus dem Make Artikel. 
-* **Schimpfolino_noeeprom.ino**: Wie oben aber nur für ATtiny85 mit 4,5 kByte großem Wortschatz **mit oder ohne EEPROM**.
+* **Schimpfolino_noeeprom.ino**: Wie oben für ATtiny85 mit 4,5 kByte großem Wortschatz **mit oder ohne EEPROM**.
 * **Schimpfolino_new.ino**: Neue Version für neue Techniken, kompatibel zur alten Version **(empfohlen)**.
 * **Schimpfolono_eeprom_new.ino**: Das Gleiche mit 5,5 kByte Wortschatz.      
   
