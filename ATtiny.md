@@ -61,8 +61,8 @@ Nach einigen Sekunden ist der Bootloader gebrannt und der ATtiny kann mit eigene
 ## Schimpfolino-Firmware einrichten und flashen
 
 Jetzt fehlt noch der entsprechende Sketch, der jetzt installiert werden soll:
-* **Schimpfolino.ino**: Der Standardsketch mit für ATtiny45/85 mit EEPROM, wie er im Make Artikel behandelt wurde. 
-* **Schimpfolino_noeeprom.ino**: Nur für ATtiny85 mit 4,5 kByte großem Wortschatz **mit oder ohne EEPROM**.
+* **Schimpfolino.ino**: Der Standardsketch mit für ATtiny45/85 mit EEPROM aus dem Make Artikel. 
+* **Schimpfolino_noeeprom.ino**: Wie oben aber nur für ATtiny85 mit 4,5 kByte großem Wortschatz **mit oder ohne EEPROM**.
 * **Schimpfolino_new.ino**: Neue Version für neue Techniken, kompatibel zur alten Version **(empfohlen)**.
 * **Schimpfolono_eeprom_new.ino**: Das Gleiche mit 5,5 kByte Wortschatz.      
   
