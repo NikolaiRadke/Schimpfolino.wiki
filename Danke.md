@@ -8,6 +8,7 @@ Ein Danke geht an:
 * **Marcus Hansson** - vom Make Magazin, Schimpfolinos begleitender Redakteur.
 * **MDecker** - Rechtschreibfehlerkorrekturen.  
 * **Sebastian Völke** - SH1106 Unterstützung und fette Schrift.  
+* **Michael Kussmaul** - Lösung eines nervigen Problems mit manchen Displays.  
   
 Verwenderte Ressourcen:  
   
