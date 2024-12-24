@@ -13,7 +13,7 @@ Ein Danke geht an:
   
 Verwenderte Ressourcen:  
   
-- **Arduino IDE 2.3.2** - [Arduino](http://www.arduino.cc)  
+- **Arduino IDE 2.3.4** - [Arduino](http://www.arduino.cc)  
 - **ATTinyCore 1.5.2** - [GitHub](https://github.com/SpenceKonde/ATTinyCore)  
 - **SD1306_minimal library** - [GitHub](https://github.com/kirknorthrop/SSD1306_minimal)
 - **Tiny-I2C library** (V1.0x) - [GitHub](https://github.com/technoblogy/tiny-i2c)  
