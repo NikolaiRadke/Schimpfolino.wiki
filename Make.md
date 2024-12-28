@@ -12,6 +12,14 @@ In drei Ausgaben erscheint Schimpfolino in Deutschlands gefährlichstem DIY-Maga
 * Einen ATtiny25/45/85 flashen  
 * Schimpfolino auf dem Steckbrett  
   
-Artikel 2 erscheint in **Make 7/2024**, Artikel 3 in **Make 1/2025**
+### (7/2024) Mehr Hirn für Schimpfolino
+![Make 7/2024]http://www.nikolairadke.de/schimpfolino/schimpfolino_make_2.jpg)![Make 8/2024](http://www.nikolairadke.de/schimpfolino/schimpfolino_make_2_cover.jpg)  
+*Fotos: Make Magazin*  
+
+* Interne und externe EEPROMs
+* Flashen eines EEPROMs mit großen Datenmengen
+* Strom sparen mit dem ATtiny  
+  
+Artikel 3 erscheint **Make 1/2025**
 
     
