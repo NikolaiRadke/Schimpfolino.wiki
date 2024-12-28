@@ -8,7 +8,7 @@ Im Verzeichnis ``` case/ ``` liegen die Dateien **Schimpfolino_Case_Nokolino.stl
 
 Es ist bei weitem keine Meisterleistung, da ich CAD schlicht und ergreifend nicht kann. Dafür kann ich 800 beknackte Wörter finden. Aber es reicht für ein Schimpfemonster-Design.  
 
-In diesem Verzeichnis befinden sich weitere Hüllenvorschläge mir Erläuterungen im README. Hier soll sich aber auf die Nokolino-Variante beschränkt werden.  
+In diesem Verzeichnis befinden sich weitere Hüllenvorschläge mit Erläuterungen im README. Hier soll sich aber auf die Nokolino-Variante beschränkt werden.  
 
 ## 3D-Druck
   
