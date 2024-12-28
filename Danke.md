@@ -9,7 +9,7 @@ Ein Danke geht an:
 * **MDecker** - Rechtschreibfehlerkorrekturen.  
 * **Sebastian Völke** - SH1106 Unterstützung und fette Schrift.  
 * **Birger Töpelmann** - Ideen für Wortlisten  
-* **Michael Kussmaul** - Lösung eines nervigen Problems mit manchen Displays.  
+* **Michael Kussmaul** - Lösung eines nervigen Problems mit manchen Displays und die 'Boring'-Hülle.  
   
 Verwenderte Ressourcen:  
   
