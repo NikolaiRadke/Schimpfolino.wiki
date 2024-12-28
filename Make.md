@@ -13,7 +13,7 @@ In drei Ausgaben erscheint Schimpfolino in Deutschlands gefährlichstem DIY-Maga
 * Schimpfolino auf dem Steckbrett  
   
 ### (7/2024) Mehr Hirn für Schimpfolino
-![Make 7/2024]http://www.nikolairadke.de/schimpfolino/schimpfolino_make_2.jpg)![Make 8/2024](http://www.nikolairadke.de/schimpfolino/schimpfolino_make_2_cover.jpg)  
+![Make 7/2024](http://www.nikolairadke.de/schimpfolino/schimpfolino_make_2.jpg)![Make 8/2024](http://www.nikolairadke.de/schimpfolino/schimpfolino_make_2_cover.jpg)  
 *Fotos: Make Magazin*  
 
 * Interne und externe EEPROMs
