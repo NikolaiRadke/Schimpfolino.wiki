@@ -13,13 +13,20 @@ In drei Ausgaben erscheint Schimpfolino in Deutschlands gefährlichstem DIY-Maga
 * Schimpfolino auf dem Steckbrett  
   
 ### (7/2024) Mehr Hirn für Schimpfolino
-![Make 7/2024](http://www.nikolairadke.de/schimpfolino/schimpfolino_make_2.jpg)![Make 8/2024](http://www.nikolairadke.de/schimpfolino/schimpfolino_make_2_cover.jpg)  
+![Make 7/2024](http://www.nikolairadke.de/schimpfolino/schimpfolino_make_2.jpg)![Make 7/2024](http://www.nikolairadke.de/schimpfolino/schimpfolino_make_2_cover.jpg)  
 *Fotos: Make Magazin*  
 
 * Interne und externe EEPROMs
 * Flashen eines EEPROMs mit großen Datenmengen
 * Strom sparen mit dem ATtiny  
   
-Artikel 3 erscheint **Make 1/2025**
+### (Make 1/2025) Vom Steckbrett zur Platine
+![Make 1/2025](http://www.nikolairadke.de/schimpfolino/schimpfolino_make_3.jpg)![Make 1/2025](http://www.nikolairadke.de/schimpfolino/schimpfolino_make_4_cover.jpg) 
+
+* Entwurf eines Schaltplanes
+* Entwurf und Druck einer Platine mit KCad 
+* Entwurf und Druck eines Gehäuses
+* Der fertige Schimpfolino
+
 
     
