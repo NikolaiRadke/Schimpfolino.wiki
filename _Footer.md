@@ -1,1 +1,1 @@
-Letzte Änderung: 28.12.2024 | [www.monstermaker.de](http://www.monstermaker.de)
+Letzte Änderung: 06.02.2025 | [www.monstermaker.de](http://www.monstermaker.de)
