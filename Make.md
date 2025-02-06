@@ -21,7 +21,7 @@ In drei Ausgaben erscheint Schimpfolino in Deutschlands gefährlichstem DIY-Maga
 * Strom sparen mit dem ATtiny  
   
 ### (Make 1/2025) Vom Steckbrett zur Platine
-![Make 1/2025](http://www.nikolairadke.de/schimpfolino/schimpfolino_make_3.jpg)![Make 1/2025](http://www.nikolairadke.de/schimpfolino/schimpfolino_make_4_cover.jpg) 
+![Make 1/2025](http://www.nikolairadke.de/schimpfolino/schimpfolino_make_3.jpg)![Make 1/2025](http://www.nikolairadke.de/schimpfolino/schimpfolino_make_3_cover.jpg) 
 
 * Entwurf eines Schaltplanes
 * Entwurf und Druck einer Platine mit KCad 
