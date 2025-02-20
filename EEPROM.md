@@ -24,7 +24,8 @@ Ja, das stimmt. I2C benötigt einen Pull-up Widerstand mit **2 kOhm** zwischen *
 3. Die Terminalsoftware öffnen mit folgenden Einstellungen: **9600 Baud, 8-N-1** und ein Delay von **5 ms** nach jedem Zeichen. EEPROMs sind langsam. Kein Linefeed (LF) oder Carriage Return (CR).
 4. Der Verbindung mit dem Arduino am angeschlossenen Port öffnen (COM? unter Windows, wird im Gerätemanager oder der IDE angezeigt | /dev/ttyACM0 for Arduino Uno oder /dev/ttyUSB? unter Linux).  
 5. Der Arduino sagt über den seriellen Terminal, was eeprom_writer tut. Nun sollen die Dateien **eeprom1.txt** bis **eeprom5.txt** aus dem Verzeichnis ``` src/eeprom/ ``` nacheinander hochgeladen werden. 
-6. Verbindung trennen und das EEPROM entnehmen.  
+6. Nach jeder Datei wird das letzte geschriebene Wort aus dem EEPROM ausgegeben. So kann geprüft werden, ob der Vorgang erfolgreich war. 
+7. Verbindung trennen und das EEPROM entnehmen.  
   
 Fertig. So einfach ist das.  
 
