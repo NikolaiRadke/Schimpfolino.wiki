@@ -4,11 +4,12 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2024  
   
+* **13.03.2025** V1.3 unterstützt jetzt auch 1,3"-Displays-  
 * **05.02.2025** Artilel 3 von 3 erscheint heute in der Make 1/2025.  
 * **27.11.2024** Artikel 2 von 3 erscheint heute in der Make 7/2024.
 * **29.10.2024** V1.2 bietet eine alternative fette Schrift.      
-* **27.10.2024** V1.1 unterstützt jetzt SH1106 Displays automatisch.  
-* **26.10.2024** V1.03 unterstützt nun SH1106 Displays. Danke an Sebastian Völke.    
+* **27.10.2024** V1.11 unterstützt jetzt SH1106 Displays automatisch.  
+* **26.10.2024** V1.1 unterstützt nun SH1106 Displays. Danke an Sebastian Völke.    
 * **18.10.2024** Die V1.01 Versionen funktionieren jetzt.
 * **17.10.2024** Hinweis: Die neuen V1.01 Versionen arbeiten nicht richtig.
 * **16.10.2024** Hinweis: Schimpfolino_noeeprom.ino **mit EEPROM** funktioniert wieder korrekt!  
