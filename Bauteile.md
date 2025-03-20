@@ -33,7 +33,7 @@ Handelsübliche **DIP-8** Sockel mit, ja richtig geraten, acht Pins. Warum? Wenn
 
 ### Display
 ![Display](https://www.nikolairadke.de/schimpfolino/display.jpg)  
-Das **SD1306** Display ist 0,96 Zoll groß und leuchtet, dank **OLED**-Technik, im Dunkeln und ist auch draußen ablesbar, um immer bei jeder Witterung ein Spruch parat zu haben. Es ist mittlerweile zu einem echten Bastler-Standardteil geworden, das Internet (ja, DAS Internet) ist voll von Bauanleitungen und Maker-Ideen, die sich dieses Displays bedienen. Da darf Schimpfolino nicht fehlen. Die Auflösung von **128 x 64** Pixeln reicht für die Textdarstellung wunderbar aus. 
+Das **SD1306** Display ist **0,96 Zoll** groß und leuchtet, dank **OLED**-Technik, im Dunkeln und ist auch draußen ablesbar, um immer bei jeder Witterung ein Spruch parat zu haben. Es ist mittlerweile zu einem echten Bastler-Standardteil geworden, das Internet (ja, DAS Internet) ist voll von Bauanleitungen und Maker-Ideen, die sich dieses Displays bedienen. Da darf Schimpfolino nicht fehlen. Die Auflösung von **128 x 64** Pixeln reicht für die Textdarstellung wunderbar aus. 
   
 Auch dieses Bauteil wird, wie das EEPROM, über den **I2C-Bus** mit dem ATtiny verbunden, und zwar an den selben beiden Pins. Sie sind auch hierzulande preisgünstig zu bekommen.  
   
