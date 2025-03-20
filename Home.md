@@ -1,7 +1,7 @@
 # ![Schimpfolino](http://www.nikolairadke.de/schimpfolino/schimpfolino_back.jpg)  
 Das ist das Wiki zu **Schimpfolino**, dem handlichen und völlig unnützen Beleidigungs-Gadget. Hier sind alle Informationen und Anleitungen, wie ein eigener Schimpfolino gebaut werden kann, zu finden.  
 
-* **05.02.2025** Artilel 3 von 3 erscheint heute in der Make 1/2025.  
+* **13.03.2025** V1.3 unterstützt jetzt auch 1,3"-Displays-  
   -- Mehr Neues? [Hier.](https://github.com/NikolaiRadke/Schimpfolino/wiki/Neues-im-Wiki)   
 
 # Erschaffe eine mächtige Waffe!
