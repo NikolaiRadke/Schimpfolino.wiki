@@ -4,7 +4,7 @@ Ein Danke geht an:
   
 * **Elise Lindner** - für lustige Wörter.
 * **Elisabeth Seidl** - für Grafiken.  
-* **Jan Fanslau** - Filament und ein paar Ideen.
+* **[falsanu](https://github.com/falsanu)** - CuteVader-Hülle, Filament und ein paar Ideen.
 * **Marcus Hansson** - vom Make Magazin, Schimpfolinos begleitender Redakteur.
 * **MDecker** - Rechtschreibfehlerkorrekturen.  
 * **Sebastian Völke** - SH1106 Unterstützung und fette Schrift.  
