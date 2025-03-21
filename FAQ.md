@@ -22,7 +22,7 @@ Gegenfrage: warum wird kein Macbook Pro verwendet? Minimalismus ist der Schlüss
 Weil es dann nicht mehr in einen ATtiny45 passt. Geneigte NutzerInnen können so nicht im unteren zweistelligen Centbereich sparen. Darum. Sehr nerdy, ich weiß.  
 
 ### Und warum gibt es jetzt noch zwei weitere, neue Programmversionen?
-V1.0 ist auf dem Stand der Make-Artikel. Ab V1.01 gibt es Änderungen, die vom Artikel abweichen, So wurde z.B. der Zufallsgenerator geändert, dabei die Funktion millis() wurde durch eine Timerabfrage ersetzt und auf die Library sleep.h verzichtet, eine neue I2C-Library wurde eingebunden. Das spart Flashspeicher und die Version ohne EEPROM bekommt so mehr Wörter. Zudem werden nun SH1106-Displays unterstützt.   
+V1.0 ist auf dem Stand der Make-Artikel. Ab V1.01 gibt es Änderungen, die vom Artikel abweichen, So wurde z.B. der Zufallsgenerator geändert, dabei die Funktion millis() wurde durch eine Timerabfrage ersetzt und auf die Library sleep.h verzichtet, eine neue I2C-Library wurde eingebunden. Das spart Flashspeicher und die Version ohne EEPROM bekommt so mehr Wörter. Zudem werden nun SH1106-Displays und Displays mit 1,3 Zoll unterstützt.   
   
 ### Gibt es Schimpfolino auch als App?
 Ja, gibt es, für Android im [Playstore](https://play.google.com/store/apps/details?id=de.mide.android.schimpfmeister&pli=1), erstellt von MDecker.    
