@@ -6,7 +6,7 @@ Ein Danke geht an:
 * **Elisabeth Seidl** - für Grafiken.  
 * **[falsanu](https://github.com/falsanu)** - CuteVader-Hülle, Filament und ein paar Ideen.
 * **Marcus Hansson** - vom Make Magazin, Schimpfolinos begleitender Redakteur.
-* **MDecker** - Rechtschreibfehlerkorrekturen.  
+* **[MDecker](https://github.com/MDecker-MobileComputing)** - Rechtschreibfehlerkorrekturen.  
 * **Sebastian Völke** - SH1106 Unterstützung und fette Schrift.  
 * **Birger Töpelmann** - Ideen für Wortlisten  
 * **Michael Kussmaul** - Lösung eines nervigen Problems mit manchen Displays und die 'Boring'-Hülle.  
