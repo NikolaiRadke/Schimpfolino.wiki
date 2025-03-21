@@ -25,7 +25,7 @@ Weil es dann nicht mehr in einen ATtiny45 passt. Geneigte NutzerInnen können so
 V1.0 ist auf dem Stand der Make-Artikel. Ab V1.01 gibt es Änderungen, die vom Artikel abweichen, So wurde z.B. der Zufallsgenerator geändert, dabei die Funktion millis() wurde durch eine Timerabfrage ersetzt und auf die Library sleep.h verzichtet, eine neue I2C-Library wurde eingebunden. Das spart Flashspeicher und die Version ohne EEPROM bekommt so mehr Wörter. Zudem werden nun SH1106-Displays unterstützt.   
   
 ### Gibt es Schimpfolino auch als App?
-Ja, gibt es, für Android im [Playstore](https://play.google.com/store/apps/details?id=de.mide.android.schimpfmeister&pli=1] erstellt von MDecker.    
+Ja, gibt es, für Android im [Playstore](https://play.google.com/store/apps/details?id=de.mide.android.schimpfmeister&pli=1), erstellt von MDecker.    
 
 ### Ich habe Ideen für Schimpfwörter. Kann ich die einreichen?
 Sehr gerne. Aber bitte nicht einzeln, sondern gesammelt und nachgeprüft, ob sie schon in den Listen existieren. Unter 5 x 2, also mindestens zwei Wörter für jede der fünf Listen, nehme ich nichts an. Oder nur höchst ungern.  
