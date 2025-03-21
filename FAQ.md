@@ -1,13 +1,13 @@
 # FAQ - Häufig gestellte Fragen
 
-### Ich habe manchmal komische Zeichen statt Wörter! Was ist da los?  
+### Ich habe manchmal komische Zeichen oder Rechtecke statt Wörter! Was ist da los?  
 Selten kommt es beim Beschreiben des EEPROMs zu Fehlern. Einfach nochmal neu beschreiben, ggf. das Delay leicht erhöhen.   
 
 ### Er geht einfach so aus oder manchmal nicht an.  
 Das Batteriefach ist nicht übermäßig stabil und kann ausleiern. Am besten die Batterie mit einem Streifen transparenten Klebefilm fixieren. Deckel drauf, sieht keiner.  
 
 ### Das Display ist quadratisch. Es gibt auch schmalere Displays, die zweizeilig sind.
-Das ist richtig, die sind aber schwerer verfügbar und oftmals zu verschieden. Das verwendete SSD1306 0,96 Zoll Display ist schnell und einfach zu bekommen.  
+Das ist richtig, die sind aber schwerer verfügbar und oftmals zu verschieden. Das verwendete SSD1306 0,96 Zoll Display ist schnell und einfach zu bekommen. Wer es gern größer hätte, kann aber zu 1,3 Zoll-Displays greifen. Dann müssen aber das Gehäuse und Platine angepasst werden.    
   
 ### Mein Display funktioniert nicht. Warum?
 Oftmals werden bei Online-Händlern auch Displays mit SH1106-Chipsatz verkauft, obwohl sie anders beschrieben sind. Das ist ärgerlich, kann aber passieren. Ab V1.2.1 werden auch diese Displays recht zuverlässig unterstützt. Natürlich gibt es immer Ausnahmen, da unzählige Varianten mit ihren Eigenheiten auf dem Markt sind - und, wohl aus Schlechtigkeit, alle gleich aussehen.     
@@ -25,8 +25,7 @@ Weil es dann nicht mehr in einen ATtiny45 passt. Geneigte NutzerInnen können so
 V1.0 ist auf dem Stand der Make-Artikel. Ab V1.01 gibt es Änderungen, die vom Artikel abweichen, So wurde z.B. der Zufallsgenerator geändert, dabei die Funktion millis() wurde durch eine Timerabfrage ersetzt und auf die Library sleep.h verzichtet, eine neue I2C-Library wurde eingebunden. Das spart Flashspeicher und die Version ohne EEPROM bekommt so mehr Wörter. Zudem werden nun SH1106-Displays unterstützt.   
   
 ### Gibt es Schimpfolino auch als App?
-Nein. Schimpfolino ist ein externes Gerät mit eigener Haptik und schneller Verfügbarkeit. Als App verliert er sehr schnell seinen Reiz. Kuscheltiere machen als App ja auch wenig Sinn und selbst Armbanduhren und Einkaufslisten aus Papier haben trotz Smartphone überlebt ;-)  
-**EDIT:** Doch! Gibt es! Mehr dazu bald.  
+Ja, gibt es, für Android im [Playstore](https://play.google.com/store/apps/details?id=de.mide.android.schimpfmeister&pli=1] erstellt von MDecker.    
 
 ### Ich habe Ideen für Schimpfwörter. Kann ich die einreichen?
 Sehr gerne. Aber bitte nicht einzeln, sondern gesammelt und nachgeprüft, ob sie schon in den Listen existieren. Unter 5 x 2, also mindestens zwei Wörter für jede der fünf Listen, nehme ich nichts an. Oder nur höchst ungern.  
