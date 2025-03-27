@@ -2,6 +2,7 @@
 Das ist das Wiki zu **Schimpfolino**, dem handlichen und völlig unnützen Beleidigungs-Gadget. Hier sind alle Informationen und Anleitungen, wie ein eigener Schimpfolino gebaut werden kann, zu finden.  
 
 * **27.03.2025** Besucht die Maker Faire Ruhr in Dortmund! Mit Schimpfolino-Bausätzen, erhältlich am Heise-Stand und Schimpferator, dem XXL-Schimpfolino!  
+-- Mehr [Neuigkeiten](Neues-im-Wiki)  
 
 # Erschaffe eine mächtige Waffe!
   
