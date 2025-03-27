@@ -2,6 +2,9 @@
 
 In drei Ausgaben erscheint Schimpfolino in Deutschlands gefährlichstem DIY-Magazin. Dort wird näher ins Detail gegangen und Techniken für eigene Projekte vorgestellt, z.B. der Schimpfwortgenerator und das Einrichten eines Schimpfolinos auf dem Steckbrett. Schimpfolino folgt also seinem Bruder im Geiste, dem Noko, in die Welt der Fachliteratur für Freunde ungewöhnlicher (und mitunter unnützer) Erfindungen.
   
+### Maker Faire Ruhr 2025
+Am 28. und 29.04.2025 war Schimpfolino auf der Maker Faire Ruhr in Dortmund dabei: Mit Bausätzen im Heise-Shop und **Schimpferator**, der XXL-Version! Fotos folgen. [Mehr](https://www.heise.de/news/Triff-das-Make-Team-auf-der-Maker-Faire-Ruhr-10329409.html)  
+  
 ### (5/2024) Der Schimpfroboter 
 ![Make 5/2024](http://www.nikolairadke.de/schimpfolino/schimpfolino_make_1.jpg)![Make 5/2024](http://www.nikolairadke.de/schimpfolino/schimpfolino_make_1_cover.jpg)  
 *Fotos: Make Magazin*  
