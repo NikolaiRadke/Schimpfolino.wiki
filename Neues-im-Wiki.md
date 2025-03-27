@@ -2,10 +2,14 @@ Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, od
 
 Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://github.com/NikolaiRadke/Schimpfolino/blob/master/NEWS.md)  
 
-## 2024  
+## 2025 
   
+* **27.03.2025** Besucht die Maker Faire Ruhr in Dortmund! Mit Schimpfolino-Bausätzen, erhältlich am Heise-Stand und Schimpferator, dem XXL-Schimpfolino!  
 * **13.03.2025** V1.3 unterstützt jetzt auch 1,3"-Displays-  
 * **05.02.2025** Artilel 3 von 3 erscheint heute in der Make 1/2025.  
+  
+## 2024
+  
 * **27.11.2024** Artikel 2 von 3 erscheint heute in der Make 7/2024.
 * **29.10.2024** V1.2 bietet eine alternative fette Schrift.      
 * **27.10.2024** V1.11 unterstützt jetzt SH1106 Displays automatisch.  
