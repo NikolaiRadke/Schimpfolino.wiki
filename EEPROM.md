@@ -35,9 +35,9 @@ Fertig. So einfach ist das.
 
 Wer eigene Wörter erstellen oder hinzufügen will, sofern das EEPROM Platz hat und groß genug ist, geht wie folgt vor: Jedes Wort hat genau **zehn Zeichen**, bei kürzeren Wörtern ist das Auffüllen mit Leerzeichen Pflicht! Einfach alle hintereinander weg schreiben. der Sketch wird die Anzahl automatisch berechnen und diese im EEPROM speichern. Das letzte Zeichen einer Datei muss ein **!** sein. Die Bearbeitung muss mit einem Texteditor erfolgen, eine Textverarbeitung geht nicht.    
   
-Deutsche Umlaute müssen umgewandelt werden:
+Deutsche Umlaute müssen umgewandelt werden:  
 **ä** -> **[** | **ö** -> **]** | **ü** -> **^** | **ß** -> **_** | **Ä** -> **{** | **Ö** -> **|** | **Ü** -> **}**  
-Versionen <= V1.3:
+Versionen <= V1.3:  
 **ä** -> **#** | **ö** -> **$** | **ü** -> **%** | **ß** -> **|** | **Ä** -> **&** | **Ö** -> **'** | **Ü** -> **(**
 
 In den selben Verzeichnissen gibt es einen offline-**Editor** (Achtung: beta und noch recht unschön) **eeprom.html**, mit dem leicht eeprom?.txt-Dateien erstellt oder bearbeitet werden können. Umlaute werden automatisch konvertiert sowie Leerzeichen und das abschließende ! hinzugefügt.  
