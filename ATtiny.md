@@ -1,5 +1,5 @@
 # Den ATtiny flashen
-Schimpfolinos böses, durchtriebenes Hirn, ein **ATtiny85** oder der (unwesentlich) preisgünstigere **ATtiny45**, muss natürlich vorher mit der Software beschrieben werden.  
+Schimpfolinos böses, durchtriebenes Hirn, ein **ATtiny85** oder die (unwesentlich) preisgünstigeren **ATtiny25/45**, muss natürlich vorher mit der Software beschrieben werden.  
   
 Wer sich nicht auskennt und keinen entsprechenden Programmer zur Hand hat, dem oder der sei hier geholfen: Der ATtiny lässt sich mit Hilfe eines **Arduinos**, **Arduino-IDE** und eines **10 µF-Elkos** leicht programmieren.
 
@@ -50,7 +50,7 @@ Naja, eigentlich ist es gar kein Bootloader, die IDE nennt es nur so. Rein techn
 2. Unter ``` Werkzeuge > Programmer > Arduino as ISP ``` einstellen.  
 3. Unter ``` Werkzeuge > Board > ATTinyCore > ATtiny25/45/85 (No bootloader) ``` einstellen.
 4. Unter ``` Werkzeuge > B.O.D. Level [...] > B.O.D. Disabled (saves power) ``` auswählen.  
-5. Unter ``` Werkzeuge > Chip ``` nun ``` ATtiny85 ``` bzw. ``` ATtiny45 ``` auswählen.  
+5. Unter ``` Werkzeuge > Chip ``` nun ``` ATtiny85 ``` bzw. ``` ATtiny45 ``` oder  ``` ATtiny45 ``` auswählen.  
 6. **Für V1.X**: Unter ``` Werkzeuge > millis()/micros() > Disabled (saves flash) ``` auswählen.
 7. Unter ``` Werkzeuge > Bootloader brennen ``` starten.  
   
@@ -61,8 +61,8 @@ Nach einigen Sekunden ist der Bootloader gebrannt und der ATtiny kann mit eigene
 Jetzt fehlt noch der entsprechende Sketch, der jetzt installiert werden soll:
 * **Schimpfolino.ino**: Der Standardsketch mit für ATtiny45/85 mit EEPROM aus dem Make Artikel. 
 * **Schimpfolino_noeeprom.ino**: Wie oben für ATtiny85 mit 4,8 kByte großem Wortschatz **mit oder ohne EEPROM**.
-* **Schimpfolino_new.ino**: Neue Version für neue Techniken und Displays, kompatibel zur alten Version **(empfohlen)**.
-* **Schimpfolono_eeprom_new.ino**: Das Gleiche mit 5,9 kByte Wortschatz.      
+* **Schimpfolino_new.ino**: Neue Version für neue Techniken und Displays, passt auch in den ATtiny25 **(empfohlen)**.
+* **Schimpfolono_eeprom_new.ino**: Das Gleiche mit 5,95 kByte Wortschatz.      
   
 Die Software ist mit meines Erachtens monstertypisch böse genug und muss nicht verändert oder angepasst werden. Wer allerdings eine **fette Schriftart** bevorzugt, entfernt in der Datei **oled.h** bei ```  // #define bold ``` die Kommentarstriche ``` // ``` am Angang der Zeile.  
   
