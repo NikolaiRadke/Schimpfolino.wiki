@@ -4,9 +4,10 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2025 
   
+* **08.03.2025** V1.4 ist wesentlich schlanker, benötigt aber neue EEPROM-Dateien.  
 * **27.03.2025** Besucht die Maker Faire Ruhr in Dortmund! Mit Schimpfolino-Bausätzen, erhältlich am Heise-Stand und Schimpferator, dem XXL-Schimpfolino!  
 * **13.03.2025** V1.3 unterstützt jetzt auch 1,3"-Displays-  
-* **05.02.2025** Artilel 3 von 3 erscheint heute in der Make 1/2025.  
+* **05.02.2025** Artikel 3 von 3 erscheint heute in der Make 1/2025.  
   
 ## 2024
   
