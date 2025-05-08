@@ -1,7 +1,7 @@
 # ![Schimpfolino](http://www.nikolairadke.de/schimpfolino/schimpfolino_back.jpg)  
 Das ist das Wiki zu **Schimpfolino**, dem handlichen und völlig unnützen Beleidigungs-Gadget. Hier sind alle Informationen und Anleitungen, wie ein eigener Schimpfolino gebaut werden kann, zu finden.  
-
-* **27.03.2025** Besucht die Maker Faire Ruhr in Dortmund! Mit Schimpfolino-Bausätzen, erhältlich am Heise-Stand und Schimpferator, dem XXL-Schimpfolino!  
+  
+* **08.03.2025** V1.4 ist wesentlich schlanker, benötigt aber neue EEPROM-Dateien.  
 -- Mehr [Neuigkeiten](Neues-im-Wiki)  
 
 # Erschaffe eine mächtige Waffe!
