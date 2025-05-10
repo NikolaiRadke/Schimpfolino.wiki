@@ -43,7 +43,7 @@ Natürlich ist es möglich, zunächst alle relevanten Teile gemäß Schaltplan *
 * Ein Arduino Uno/Nano/Wasauchimmer mit USB-Kabel
 * Ein Steckbrett (Breadboard)
 * Dupond-Stecker
-* Ein 10 uF Elko
+* Ein 10 µF Elko
 * Optional: Ein 2 kOhm Widerstand  
 
 Und hier gehts [los](Was-kann-Schimpfolino).  
