@@ -66,7 +66,7 @@ Jetzt fehlt noch der entsprechende Sketch, der jetzt installiert werden soll:
   
 Die Software ist mit meines Erachtens monstertypisch böse genug und muss nicht verändert oder angepasst werden. Wer allerdings eine **fette Schriftart** bevorzugt, entfernt in der Datei **oled.h** bei ```  // #define bold ``` die Kommentarstriche ``` // ``` am Angang der Zeile. Das geht allerdings nur für bei **_new**-Versionen (V1.X).  
   
-Den Sketch des Vertrauens in der IDE öffnen. Mit ``` Sketch -> Mit Programmer hochladen ``` (IDE < 2.3.3) bzw einem Druck auf den Upload-Button (IDE 1.X oder IDE => 2.3.3) wird nun der ATtiny bespielt. Dabei sollten die LEDs das Arduinos hektisch blinken. Fertig.   
+Den Sketch des Vertrauens in der IDE öffnen. Mit ``` Sketch -> Mit Programmer hochladen ``` (IDE < 2.3.3) bzw. einem Klick auf den Upload-Button (IDE 1.X oder IDE => 2.3.3) wird nun der ATtiny bespielt. Dabei sollten die LEDs das Arduinos hektisch blinken. Fertig.   
   
 Das Hochladen funktioniert natürlich auch mit jedem anderen Sketch. Wer mag, kann sich auch an dem AVR-Winzling austoben und z.B. einen mächtigen Blink-Sketch (mit entsprechender Hardware) ausprobieren. Ansonsten kann die Verbindung nun getrennt und der ATtiny entfernt werden. 
   
