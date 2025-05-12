@@ -64,7 +64,7 @@ Jetzt fehlt noch der entsprechende Sketch, der jetzt installiert werden soll:
 * **Schimpfolino_new.ino**: Neue Version für neue Techniken und Displays, passt auch in den ATtiny25 **(empfohlen)**.
 * **Schimpfolono_eeprom_new.ino**: Das Gleiche mit 5,95 kByte Wortschatz.      
   
-Die Software ist mit meines Erachtens monstertypisch böse genug und muss nicht verändert oder angepasst werden. Wer allerdings eine **fette Schriftart** bevorzugt, entfernt in der Datei **oled.h** bei ```  // #define bold ``` die Kommentarstriche ``` // ``` am Angang der Zeile.  
+Die Software ist mit meines Erachtens monstertypisch böse genug und muss nicht verändert oder angepasst werden. Wer allerdings eine **fette Schriftart** bevorzugt, entfernt in der Datei **oled.h** bei ```  // #define bold ``` die Kommentarstriche ``` // ``` am Angang der Zeile. Das geht allerdings nur für bei *_new*-Versionen (V1.X).  
   
 Den Sketch des Vertrauens in der IDE öffnen. Mit ``` Sketch -> Mit Programmer hochladen ``` wird nun der ATtiny bespielt. Dabei sollten die LEDs das Arduinos hektisch blinken. Fertig.   
   
