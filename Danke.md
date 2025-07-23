@@ -2,8 +2,8 @@
 
 Ein Danke geht an:
   
-* **Elise Lindner** - für lustige Wörter.
-* **Elisabeth Seidl** - für Grafiken.  
+* **Elise Lindner** - lustige Wörter.
+* **Elisabeth Seidl** - Grafiken.  
 * **[falsanu](https://github.com/falsanu)** - CuteVader-Hülle, Filament und ein paar Ideen.
 * **Marcus Hansson** - vom Make Magazin, Schimpfolinos begleitender Redakteur.
 * **[MDecker](https://github.com/MDecker-MobileComputing)** - Rechtschreibfehlerkorrekturen.  
