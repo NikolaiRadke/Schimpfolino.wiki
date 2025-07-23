@@ -9,7 +9,8 @@ Ein Danke geht an:
 * **[MDecker](https://github.com/MDecker-MobileComputing)** - Rechtschreibfehlerkorrekturen.  
 * **Sebastian Völke** - SH1106 Unterstützung und fette Schrift.  
 * **Birger Töpelmann** - Ideen für Wortlisten  
-* **Michael Kussmaul** - Lösung eines nervigen Problems mit manchen Displays und die 'Boring'-Hülle.  
+* **Michael Kussmaul** - Lösung eines nervigen Problems mit manchen Displays und die 'Boring'-Hülle. 
+* **Make Magazin** - Platz für eine dreitilige Artikelreihe.   
   
 Verwenderte Ressourcen:  
   
