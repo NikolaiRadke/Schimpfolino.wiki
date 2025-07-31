@@ -4,6 +4,7 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2025 
   
+* **31.07.2025** Hinweise zum **UNO R4** wurden hinzugefügt.  
 * **08.03.2025** V1.4 ist wesentlich schlanker, benötigt aber neue EEPROM-Dateien.  
 * **27.03.2025** Besucht die Maker Faire Ruhr in Dortmund! Mit Schimpfolino-Bausätzen, erhältlich am Heise-Stand und Schimpferator, dem XXL-Schimpfolino!  
 * **13.03.2025** V1.3 unterstützt jetzt auch 1,3"-Displays-  
