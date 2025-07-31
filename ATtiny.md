@@ -48,7 +48,7 @@ Bei manchen **Klonen** wird *Pin 1* nicht mit *Pin 53* verbunden, sondern mit *P
 Naja, eigentlich ist es gar kein Bootloader, die IDE nennt es nur so. Rein technisch werden nur die Fuses (interne Sicherungen) gesetzt bzw. "programmiert". Dabei wird auch die Taktfrequenz festgelegt. Schimpfolinos ATtiny läuft mit 8 Mhz und dem internen Taktgeber.  Ein echter Bootloader wird benötigt, um Software über einen anderen Weg auf den ATTiny zu spielen. Brauchen wir aber nicht, nimmt nur Platz weg.
 
 1. Den Arduino wieder mit dem PC verbinden. Unter ``` Werkzeuge > Port ``` ggf. wieder den verbundenen Port anpassen.
-2. Unter ``` Werkzeuge > Programmer > Arduino as ISP ``` einstellen. Für den **UNO R4** ist die Einstellung ``` Arduino Leo/Micro as ISP (ATmega32U4) ```. 
+2. Unter ``` Werkzeuge > Programmer > Arduino as ISP ``` einstellen. Für den **UNO R4** ist die Einstellung ``` Werkzeuge > Programmer > Arduino Leo/Micro as ISP (ATmega32U4) ```. 
 3. Unter ``` Werkzeuge > Board > ATTinyCore > ATtiny25/45/85 (No bootloader) ``` einstellen.
 4. Unter ``` Werkzeuge > B.O.D. Level [...] > B.O.D. Disabled (saves power) ``` auswählen.  
 5. Unter ``` Werkzeuge > Chip ``` nun ``` ATtiny85 ``` bzw. ``` ATtiny45 ``` oder  ``` ATtiny45 ``` auswählen.  
