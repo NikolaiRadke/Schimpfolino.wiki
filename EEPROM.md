@@ -17,6 +17,8 @@ Benötigt wird also:
 **Moment mal!** Fehlt da nicht ein Pull-up Widerstand?  
 Ja, das stimmt. I2C benötigt einen Pull-up Widerstand mit **2 kOhm** zwischen **SDA** und **VCC**. Aber: Der Arduino hat einen **20 kOhm** Pull-up Widerstand an jedem I/O-Pin. Diese werden bei I2C-Verbindungen hochgezogen, sofern die Bibliothek **Wire.h** verwendet wird. Das ist zwar nicht der korrekte Wert, aber arbeitet dennoch zuverlässig bei langsamen Verbindungen. Und das hier ist ene sehr langsame Verbindung. Wer unsicher ist, kann natürlich gerne einen externen Pull-up hinzufügen. Bei Schimpfolino bringt das Display diese Widerstände bereits auf dem Board mit.  
   
+Beim **UNO R4** ist der Pullup zwingend notwendig!  
+  
 ### Den Inhalt flashen
 
 Seit V1.4 werden neue EEPROM-Dateien benötigt. die liegen im Verzeichnis *files_new*, die alten Dateien im Verzeichnes *files*.
