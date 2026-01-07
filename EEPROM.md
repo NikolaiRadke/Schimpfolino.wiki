@@ -3,7 +3,7 @@
 Nachdem Schimpfolinos ATtiny-Hirn programmiert wurde, soll nun das EEPROM, also sein Gedächnis, gefüllt werden, mit 800 völlig sinnfreien Wörtern. Dazu muss der **24AA64** (alternativ 24LC64, wie im Bild) mit dem **Arduino** aus dem vorherigen Kapitel verbunden werden. Also genau wie eben, nur ganz anders. Und ohne Elko. 
 
 > [!NOTE]
-> Die neue **Schimpfolino_noeeprom_new.ino** enthält dank eines neuen Algorithmus die **komplette** Wortliste. Ein EEPROM ist also nicht mehr notwendig, um in den vollen Schimpfgenuss zu kommen!  
+> Die neue **Schimpfolino_noeeprom_new.ino** enthält dank eines neuen Algorithmus die **komplette** Wortliste. Ein EEPROM ist also nicht mehr notwendig, um in den vollen Schimpfgenuss zu kommen, sofern ein ATTiny85 verwendet wird!  
 
 Benötigt wird also:
 * Der Sketch **eeprom_writer.ino**.
