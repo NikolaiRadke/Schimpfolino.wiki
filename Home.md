@@ -1,7 +1,7 @@
 # ![Schimpfolino](http://www.nikolairadke.de/schimpfolino/schimpfolino_back.jpg)  
 Das ist das Wiki zu **Schimpfolino**, dem handlichen und völlig unnützen Beleidigungs-Gadget. Hier sind alle Informationen und Anleitungen, wie ein eigener Schimpfolino gebaut werden kann, zu finden.  
   
-* **31.07.2025** Hinweise zum **UNO R4** wurden hinzugefügt.  
+* **07.01.2025** Für EEPROM-Hasser: **Schimpfolino_noeeprom_new.ino** enthält jetzt die komplette Wordliste!    
 -- Mehr [Neuigkeiten](Neues-im-Wiki)  
 
 # Erschaffe eine mächtige Waffe!
