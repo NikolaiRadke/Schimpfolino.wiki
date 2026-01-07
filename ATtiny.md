@@ -63,7 +63,7 @@ Jetzt fehlt noch der entsprechende Sketch, der jetzt installiert werden soll:
 * **Schimpfolino.ino**: Der Standardsketch mit für ATtiny45/85 mit EEPROM aus dem Make Artikel. 
 * **Schimpfolino_noeeprom.ino**: Wie oben für ATtiny85 mit 4,85 kByte großem Wortschatz **mit oder ohne EEPROM**.
 * **Schimpfolino_new.ino**: Neue Version für neue Techniken und Displays, passt auch in den ATtiny25 **(empfohlen)**.
-* **Schimpfolono_eeprom_new.ino**: Das Gleiche mit 6 kByte Wortschatz.      
+* **Schimpfolono_eeprom_new.ino**: Das Gleiche mit 6 kByte Wortschatz, seit V1.5 ist der Wortschatz komplett!      
   
 Die Software ist mit meines Erachtens monstertypisch böse genug und muss nicht verändert oder angepasst werden. Wer allerdings eine **fette Schriftart** bevorzugt, entfernt in der Datei **oled.h** bei ```  // #define bold ``` die Kommentarstriche ``` // ``` am Angang der Zeile. Das geht allerdings nur für bei **_new**-Versionen (V1.X).  
   
@@ -84,4 +84,4 @@ entfernt werden. Die IDE sollte den Port nach einem Neustart nun finden.
 
 ## Weiter  
   
-Nun ist das EEPROM dran, Schimpfolinos Gedächnis. Hier geht es [weiter](EEPROM).
+Nun ist das EEPROM dran, Schimpfolinos Gedächnis. Sofern nicht Schimpfolino_noeeprom_new.ino verwendet wird, geht es hier [weiter](EEPROM).
