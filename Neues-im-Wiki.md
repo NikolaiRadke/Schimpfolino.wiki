@@ -4,7 +4,7 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2026
 
-* **07.01.2025** Für EEPROM-Hasser: **Schimpfolino_noeeprom_new.ino** enthält jetzt die komplette Wordliste!
+* **07.01.2025** Für EEPROM-Hasser: **Schimpfolino_noeeprom_new.ino** enthält jetzt die komplette Wortliste!
 
 ## 2025 
   
