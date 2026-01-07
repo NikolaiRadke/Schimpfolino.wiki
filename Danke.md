@@ -11,6 +11,7 @@ Ein Danke geht an:
 * **Birger Töpelmann** - Ideen für Wortlisten  
 * **Michael Kussmaul** - Lösung eines nervigen Problems mit manchen Displays und die 'Boring'-Hülle. 
 * **Tilman Beck** - Hinweise zur Verwendung des UNO R4.
+* **Markus Fölling** - Mehrspaltiger EEPROM-Editor.  
 * **Make Magazin** - Platz für eine dreitilige Artikelreihe.   
   
 Verwenderte Ressourcen:  
