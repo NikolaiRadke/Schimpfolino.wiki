@@ -31,9 +31,9 @@ In drei Ausgaben erscheint Schimpfolino in Deutschlands gefährlichstem DIY-Maga
 ### Maker Faire Ruhr 2025
 Am 28. und 29.04.2025 war Schimpfolino auf der Maker Faire Ruhr in Dortmund dabei: Mit Bausätzen im Heise-Shop und **Schimpferator**, der XXL-Version, die ich (Technik) gemeinsam Mit Marcus Hansson (Gehäuse) vom Make Magazin gebaut habe:  
   
-![Schimprerator](http://www.nikolairadke.de/schimpfolino/schimpferator.png)
-Die Hardware unterscheidet sich deutlich von Schimpfolino: 
-Zwei P2.5 LED-Panele mit einer Gesamtauflösung wie bei Schimpfolino von 128 x 64 Pixeln werden über ein Patrix Portal S3 mit ESP32 gesteuert. Den Stromhunger bewältigt eine 20.000 mAh Powerbank. Maximalismus statt Minimalismus. Verpackt wird alles einem mit Epoxidharz veredelten Gehäuse.  
+![Schimprerator](http://www.nikolairadke.de/schimpfolino/schimpferator.png)  
+Die Hardware unterscheidet sich deutlich von Schimpfolino:   
+Zwei P2.5 LED-Panele mit einer Gesamtauflösung wie bei Schimpfolino von 128 x 64 Pixeln werden über ein Patrix Portal S3 mit ESP32 gesteuert. Den Stromhunger bewältigt eine 20.000 mAh Powerbank. Maximalismus statt Minimalismus. Verpackt wird alles einem mit Epoxidharz veredelten Gehäuse.    
   
 Schimpferator wird nun ein treuer und rüpeliger Begleiter des Make Magazins auf den kommenden Maker Faires bleiben.  
 
