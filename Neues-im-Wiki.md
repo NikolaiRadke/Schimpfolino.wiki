@@ -2,6 +2,10 @@ Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, od
 
 Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://github.com/NikolaiRadke/Schimpfolino/blob/main/NEWS.md)  
 
+## 2026
+
+* **07.01.2025** Für EEPROM-Hasser: **Schimpfolino_noeeprom_new.ino** e
+
 ## 2025 
   
 * **31.07.2025** Hinweise zum **UNO R4** wurden hinzugefügt.  
