@@ -1,13 +1,7 @@
 # Schimpfolino im Make Magazin
 
 In drei Ausgaben erscheint Schimpfolino in Deutschlands gefährlichstem DIY-Magazin. Dort wird näher ins Detail gegangen und Techniken für eigene Projekte vorgestellt, z.B. der Schimpfwortgenerator und das Einrichten eines Schimpfolinos auf dem Steckbrett. Schimpfolino folgt also seinem Bruder im Geiste, dem Noko, in die Welt der Fachliteratur für Freunde ungewöhnlicher (und mitunter unnützer) Erfindungen.
-  
-### Maker Faire Ruhr 2025
-Am 28. und 29.04.2025 war Schimpfolino auf der Maker Faire Ruhr in Dortmund dabei: Mit Bausätzen im Heise-Shop und **Schimpferator**, der XXL-Version, die ich (Technik) gemeinsam Mit Marcus Hansson (Gehäuse) vom Make Magazin gebaut habe:
-![Schimprerator](http://www.nikolairadke.de/schimpfolino/schimpferator.png)
-Die Hardware unterscheidet sich deutlich von Schimpfolino: 
-Zwei P2.5 LED-Panele mit einer Gesamtauflösung wie bei Schimpfolino von 128 x 64 Pixeln werden über ein Patrix Portal S3 mit ESP32 gesteuert. Den Stromhunger bewältigt eine 20.000 mAh Powerbank. Maximalismus statt Minimalismus. Verpackt wird alles einem mit Epoxidharz veredelten Gehäuse.  
-  
+    
 ### (5/2024) Der Schimpfroboter 
 ![Make 5/2024](http://www.nikolairadke.de/schimpfolino/schimpfolino_make_1.jpg)![Make 5/2024](http://www.nikolairadke.de/schimpfolino/schimpfolino_make_1_cover.jpg)  
 *Fotos: Make Magazin*  
@@ -33,6 +27,15 @@ Zwei P2.5 LED-Panele mit einer Gesamtauflösung wie bei Schimpfolino von 128 x 6
 * Entwurf und Druck einer Platine mit KCad 
 * Entwurf und Druck eines Gehäuses
 * Der fertige Schimpfolino
+  
+### Maker Faire Ruhr 2025
+Am 28. und 29.04.2025 war Schimpfolino auf der Maker Faire Ruhr in Dortmund dabei: Mit Bausätzen im Heise-Shop und **Schimpferator**, der XXL-Version, die ich (Technik) gemeinsam Mit Marcus Hansson (Gehäuse) vom Make Magazin gebaut habe:  
+  
+![Schimprerator](http://www.nikolairadke.de/schimpfolino/schimpferator.png)
+Die Hardware unterscheidet sich deutlich von Schimpfolino: 
+Zwei P2.5 LED-Panele mit einer Gesamtauflösung wie bei Schimpfolino von 128 x 64 Pixeln werden über ein Patrix Portal S3 mit ESP32 gesteuert. Den Stromhunger bewältigt eine 20.000 mAh Powerbank. Maximalismus statt Minimalismus. Verpackt wird alles einem mit Epoxidharz veredelten Gehäuse.  
+  
+Schimpferator wird nun ein treuer und rüpeliger Begleiter des Make Magazins auf den kommenden Maker Faires bleiben.  
 
 
     
