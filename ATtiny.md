@@ -84,4 +84,4 @@ entfernt werden. Die IDE sollte den Port nach einem Neustart nun finden.
 
 ## Weiter  
   
-Nun ist das EEPROM dran, Schimpfolinos Gedächnis. Sofern nicht Schimpfolino_noeeprom_new.ino verwendet wird, geht es hier [weiter](EEPROM).
+Nun ist das EEPROM dran, Schimpfolinos Gedächnis. Sofern nicht **Schimpfolino_noeeprom_new.ino** verwendet wird, geht es hier [weiter](EEPROM).
