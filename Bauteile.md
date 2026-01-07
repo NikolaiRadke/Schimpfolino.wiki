@@ -26,7 +26,11 @@ Das Gehirn des Schimpfolinos. Ein **EEPROM**-Speicherchip, der über den **I2C-B
 
 Der 24AA64 besitzt **64 Kilobit** = 8 Kilobyte Speicher, das sind 8192 Byte. Schimpfolino benötigt 8000 Bytes für die Schimpfwörter plus 10 weitere Bytes, um Adressen zu speichern. Alles passt also hervorragend hinein. Wer mehr Wörter möchte (und alle 10 Millionen Kombinationen durchgeklickt hat), benötigt einen größeren Speicher, also einen 24AA128, 24AA256 oder gar einen 24AA512, was 32 KByte Speicher entspricht. Es sind auch noch größere EEPROMs erhältlich, allerdings werden diese nicht von Schimpfolino unterstützt, da sie eine andere Adressierung benötigen. Zudem müssen den geneigten ErbauerInnen auch so viele Wörter einfallen.
 
-Sollte kein 24AA64 verfügbar oder der Geldbeutel schmal sein, tut es auch ein **24LC64** für rund 30 Cent weniger. Der benötigt jedoch eine höhere Spannung und macht eventuell im letzten Viertel der Batteriekapazität Fehler. 
+Sollte kein 24AA64 verfügbar oder der Geldbeutel schmal sein, tut es auch ein **24LC64** für rund 30 Cent weniger. Der benötigt jedoch eine höhere Spannung und macht eventuell im letzten Viertel der Batteriekapazität Fehler.
+
+> [!NOTE]
+> **Schimpfolino_noeeprom_new.ino V1.5** enthält dank eines neuen Algorithmus die **komplette** Wortliste. Ein EEPROM ist also nicht mehr notwendig, um in den vollen Schimpfgenuss zu kommen, sofern ein ATTiny85 verwendet wird!  
+ 
 
 **Sockel**  
 Handelsübliche **DIP-8** Sockel mit, ja richtig geraten, acht Pins. Warum? Wenn die Software geändert werden oder die Schimpfwörter getauscht oder ergänzt werden sollen, geht das aufgelötet nur sehr sehr schlecht. Ca. 4 Cent pro Stück eröffnen ungeahnte Möglichkeiten.  
