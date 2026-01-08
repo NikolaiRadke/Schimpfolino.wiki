@@ -33,6 +33,7 @@ Am 28. und 29.04.2025 war Schimpfolino auf der Maker Faire Ruhr in Dortmund dabe
   
 ![Schimprerator](http://www.nikolairadke.de/schimpfolino/schimpferator.png)  
 *Foto: Make Magazin 2025*  
+  
 Die Hardware unterscheidet sich deutlich von Schimpfolino:   
 Zwei P2.5 LED-Panele mit einer Gesamtauflösung wie bei Schimpfolino von 128 x 64 Pixeln werden über ein Patrix Portal S3 mit ESP32 gesteuert. Den Stromhunger bewältigt eine 20.000 mAh Powerbank. Maximalismus statt Minimalismus. Verpackt wird alles einem mit Epoxidharz veredelten Gehäuse.    
   
