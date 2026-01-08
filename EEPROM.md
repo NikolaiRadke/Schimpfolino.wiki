@@ -42,7 +42,7 @@ Deutsche Umlaute müssen umgewandelt werden:
 Versionen <= V1.3:  
 **ä** -> **#** | **ö** -> **$** | **ü** -> **%** | **ß** -> **|** | **Ä** -> **&** | **Ö** -> **'** | **Ü** -> **(**
 
-In den selben Verzeichnissen gibt es einen offline-**Editor** (Achtung: beta und noch recht unschön) **eeprom.html**, mit dem leicht eeprom?.txt-Dateien erstellt oder bearbeitet werden können. Umlaute werden automatisch konvertiert sowie Leerzeichen und das abschließende ! hinzugefügt.  
+In den selben Verzeichnissen gibt es einen offline-**Editor** **eeprom.html**, mit dem leicht eeprom?.txt-Dateien erstellt oder bearbeitet werden können. Umlaute werden automatisch konvertiert sowie Leerzeichen und das abschließende ! hinzugefügt.  
   
 ## Fortfahren
 Jetzt geht's ans Eingemachte. Die Software ist bereit, der Lötkolben wird geschwungen! Und zwar [hier](Bauanleitung).  
