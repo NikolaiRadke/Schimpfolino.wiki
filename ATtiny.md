@@ -9,7 +9,7 @@ Zunächst muss die ATtiny-Unterstützung installiert werden.
   
 1. Unter ``` Datei > Einstellungen ``` soll im Feld ``` Zusätzliche Bordverwalter-URLs ``` folgende URL eingetragen werden:
   
-``` http://drazzy.com/package_drazzy.com_index.json ```  
+``` https://drazzy.com/package_drazzy.com_index.json ```  
   
 2. Mit *OK* bestätigen.  
 3. IDE neu starten.  
