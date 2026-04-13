@@ -18,6 +18,10 @@ Zunächst muss die ATtiny-Unterstützung installiert werden.
 
 Nun ist die ATtiny-Unterstützung installiert. Jetzt muss der Arduino vorbereitet werden.  
 
+> [!NOTE]
+> Manchmal gibt die Installation einen Fehler zuück, weil die Quelle offline ist.  
+> Bitte hier [ATTinyCore GitHub](https://github.com/SpenceKonde/ATTinyCore/blob/v2.0.0-devThis-is-the-head-submit-PRs-against-this/ den ANweisungen zur manuellen Installation folgen.
+
 ### Arduino vorbereiten  
  
 1. Den Arduino mit dem PC verbinden.
